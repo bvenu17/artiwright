@@ -27,7 +27,7 @@
     "evals:offline": "pnpm -s evals:prepare && cd python && PYTHONPATH=../evals uv run --extra adk --extra langgraph --extra dev --with langchain-google-genai --with pyyaml --with pdfplumber --with python-pptx --with openpyxl pytest -q -c ../evals/pyproject.toml --rootdir ../evals ../evals/tests"
   },
   "devDependencies": {
-    "@biomejs/biome": "^1.9.4",
+    "@biomejs/biome": "^2.6.9",
     "@bufbuild/buf": "^1.75.0",
     "@bufbuild/protoc-gen-es": "^2.17.0",
     "@types/node": "^22.10.0",
