@@ -1,6 +1,6 @@
 [project]
 name = "artiwright"
-version = "0.13.17"
+version = "0.13.18"
 description = "Native, editable PowerPoint and Excel files for AI agents: Google ADK and LangGraph helpers over the Artiwright MCP server"
 readme = "README.md"
 # Apache-2.0 for Artiwright; the bundled fonts (inside the vendored tarball) are OFL-1.1.
