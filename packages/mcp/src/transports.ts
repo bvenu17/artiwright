@@ -3,11 +3,23 @@ import { type IncomingMessage, type Server, createServer as createHttpServer } f
 import { SessionStore } from "@artiwright/session";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
-import { type ServerOptions, createServer } from "./server.js";
+import { type ServerOptions, createServer, defaultExecutor } from "./server.js";
 
 /** Serves Artiwright over stdin/stdout, for MCP clients that start it as a subprocess. */
 export async function serveStdio(options: ServerOptions): Promise<void> {
-  const server = createServer(options);
+  const executor = options.executor ?? defaultExecutor();
+  const server = createServer({ ...options, executor });
+  // When stdin ends the client is gone: stop the sandbox processes too, so nothing keeps this
+  // process alive behind it (on Linux they did, and the server outlived its client).
+  let stopped = false;
+  const stop = () => {
+    if (stopped) return;
+    stopped = true;
+    void server.close().catch(() => undefined);
+    void executor.close().catch(() => undefined);
+  };
+  process.stdin.once("end", stop);
+  process.stdin.once("close", stop);
   await server.connect(new StdioServerTransport());
 }
 

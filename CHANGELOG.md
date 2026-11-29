@@ -19,6 +19,8 @@
 - **Finalize saves on Node 24.22 and later.** From 24.22, Node's permission model refuses
   `fsync` in the sandbox, and finalize stopped with "Publishing failed (ERR_ACCESS_DENIED)". The
   flush is now best-effort there; the file is still checked against its hash before it's saved.
+- **The stdio MCP server exits when its client does.** On Linux its sandbox processes kept it
+  running after the app closed the connection; it now stops them when stdin ends.
 - **Docker images** on GitHub's registry: `ghcr.io/bvenu17/artiwright-mcp` (Node.js 26) and
   `ghcr.io/bvenu17/artiwright-python` (Python 3.12), tagged with the version and `latest`.
 - **A session's status is read again after another process writes it.** The server and the

@@ -27,7 +27,7 @@ import * as status from "./tools/status.js";
 
 let shared: Executor | undefined;
 /** One sandbox pool per process, shared by every server (HTTP creates one per request). */
-function defaultExecutor(): Executor {
+export function defaultExecutor(): Executor {
   shared ??= process.env.ARTIWRIGHT_SANDBOX === "off" ? inlineExecutor() : sandboxExecutor();
   return shared;
 }
