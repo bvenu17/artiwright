@@ -91,7 +91,7 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm build && pnpm engine:wasm
       # The Python package carries the packed JavaScript package; its tests install it.
-      - run: pnpm pack:local && pnpm python:vendor
+      - run: pnpm pack:local && pnpm pack:smoke && pnpm python:vendor
       - name: Lint and format
         working-directory: python
         run: uv run --extra dev ruff check src tests && uv run --extra dev ruff format --check src tests
