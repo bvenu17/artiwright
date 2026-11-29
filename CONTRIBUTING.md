@@ -14,7 +14,7 @@ project under the Apache License 2.0.
 
 ## Building it yourself
 
-You need Node 24 LTS with pnpm 9, the .NET 10 SDK with the wasm-tools workload, and Python 3.10+
+You need Node 24 LTS with pnpm 9, the .NET 10 SDK with the wasm-tools workload, and Python 3.11+
 with uv. Then:
 
 ```bash

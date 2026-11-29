@@ -5,7 +5,7 @@
   "bugs": {
     "url": "https://github.com/bvenu17/artiwright/issues"
   },
-  "version": "0.13.18",
+  "version": "0.13.19",
   "private": true,
   "description": "Native, editable PowerPoint and Excel files for AI agents",
   "license": "Apache-2.0",
