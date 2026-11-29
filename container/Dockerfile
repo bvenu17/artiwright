@@ -34,7 +34,7 @@ EXPOSE 8765
 ENTRYPOINT ["artiwright"]
 CMD ["mcp", "--http", "--host", "0.0.0.0", "--port", "8765", "--root", "/data/sessions"]
 
-FROM python:3.12-slim-bookworm AS python
+FROM python:3.15-slim-bookworm AS python
 LABEL org.opencontainers.image.source="https://github.com/bvenu17/artiwright" \
       org.opencontainers.image.licenses="Apache-2.0" \
       org.opencontainers.image.description="Python 3.12 with artiwright[adk,langgraph] installed, for ADK and LangGraph agents"
