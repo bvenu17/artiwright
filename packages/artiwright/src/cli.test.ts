@@ -178,7 +178,11 @@ describe.runIf(ready)("artiwright CLI", () => {
         expect(existsSync(join(data, "claude-0c45b12c", "documents", "deck.ops.json"))).toBe(true);
         expect(existsSync(join(data, "claude-299ef811", "documents", "deck.ops.json"))).toBe(true);
         const saved = await two.call("artiwright_finalize", { file: "two.pptx" });
-        expect(saved).toMatchObject({ ok: true, path: join(work, "two.pptx") });
+        // On failure, say which check blocked the save.
+        expect(saved, JSON.stringify(saved.blocking ?? saved)).toMatchObject({
+          ok: true,
+          path: join(work, "two.pptx"),
+        });
       } finally {
         await one.client.close();
         await two.client.close();

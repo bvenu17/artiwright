@@ -11,7 +11,7 @@
 # python: Python 3.12 + the artiwright package, pre-installed, for ADK or LangGraph code
 #         executors and agents that start the server over stdio.
 
-FROM node:24-bookworm-slim AS mcp
+FROM node:26-bookworm-slim AS mcp
 LABEL org.opencontainers.image.source="https://github.com/bvenu17/artiwright" \
       org.opencontainers.image.licenses="Apache-2.0" \
       org.opencontainers.image.description="The Artiwright MCP server over HTTP on port 8765, sessions in /data"

@@ -22,7 +22,7 @@ OUT=$(call '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"arti
 echo "$OUT" | grep -q '\\"value\\": 1' || { echo "MCP run failed: $OUT"; exit 1; }
 echo "mcp image: ok"
 
-docker run --rm --network none artiwright-python:dev python - <<'PY'
+docker run --rm -i --network none artiwright-python:dev python - <<'PY'
 import asyncio, json, tempfile
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
