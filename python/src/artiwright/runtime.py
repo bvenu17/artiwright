@@ -102,7 +102,16 @@ def ensure_installed(quiet: bool = True) -> Path:
     env = {**os.environ, "PATH": f"{Path(node).parent}{os.pathsep}{os.environ.get('PATH', '')}"}
     result = subprocess.run(
         # The tarball's npm-shrinkwrap.json pins every dependency; none needs an install script.
-        [*_npm_cli(node), "install", str(tarball), "--no-audit", "--no-fund", "--omit=dev", "--ignore-scripts", *(["--silent"] if quiet else [])],
+        [
+            *_npm_cli(node),
+            "install",
+            str(tarball),
+            "--no-audit",
+            "--no-fund",
+            "--omit=dev",
+            "--ignore-scripts",
+            *(["--silent"] if quiet else []),
+        ],
         cwd=prefix,
         env=env,
         capture_output=quiet,
