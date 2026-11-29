@@ -25,6 +25,6 @@
     "@artiwright/fonts": "workspace:*",
     "@artiwright/formula": "workspace:*",
     "@artiwright/model": "workspace:*",
-    "skia-canvas": "4.0.0"
+    "skia-canvas": "4.0.1"
   }
 }

@@ -19,7 +19,7 @@
     "@artiwright/presentation": "workspace:*",
     "@artiwright/render": "workspace:*",
     "@artiwright/spreadsheet": "workspace:*",
-    "skia-canvas": "4.0.0"
+    "skia-canvas": "4.0.1"
   },
   "devDependencies": {
     "pixelmatch": "8.0.0"

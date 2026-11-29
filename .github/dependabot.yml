@@ -5,6 +5,11 @@ updates:
     schedule: { interval: weekly }
     groups:
       npm: { patterns: ["*"], update-types: [minor, patch] }
+    ignore:
+      # Types follow the oldest Node Artiwright supports (22), not the newest.
+      - { dependency-name: "@types/node", update-types: [version-update:semver-major] }
+      # Biome 2 reformats and re-sorts most of the repository: done on its own, not by a bot.
+      - { dependency-name: "@biomejs/biome", update-types: [version-update:semver-major] }
   - package-ecosystem: pip
     directory: /python
     schedule: { interval: weekly }
@@ -33,3 +38,6 @@ updates:
   - package-ecosystem: docker
     directories: [/container, /examples/business-review-app]
     schedule: { interval: weekly }
+    ignore:
+      # A new Python moves in once every dependency has wheels for it (3.15 lacks zstandard's).
+      - { dependency-name: python, update-types: [version-update:semver-minor] }
