@@ -7,7 +7,7 @@ see the documentation at [artiwright.com/docs](https://artiwright.com/docs/).
 
 - Node.js 24 LTS and pnpm 9 (`corepack enable`)
 - .NET 10 SDK, then `dotnet workload install wasm-tools` (the engine compiles to WebAssembly)
-- Python 3.10 or newer and [uv](https://docs.astral.sh/uv/), for the Python package
+- Python 3.11 or newer and [uv](https://docs.astral.sh/uv/), for the Python package
 - buf comes with `pnpm install` (the `@bufbuild/buf` dev dependency)
 
 ## Build and test

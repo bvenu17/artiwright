@@ -9,7 +9,7 @@ pip install "artiwright[adk]"        # Google ADK
 pip install "artiwright[langgraph]"  # LangGraph and LangChain
 ```
 
-Requires Python 3.10 or newer. The package brings the Artiwright JavaScript package and Node.js
+Requires Python 3.11 or newer. The package brings the Artiwright JavaScript package and Node.js
 with it, so `pip install` is all a Python sandbox needs; `artiwright-setup` prepares the
 JavaScript side ahead of the first run.
 

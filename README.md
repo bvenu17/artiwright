@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/package/artiwright"><img src="https://img.shields.io/npm/v/artiwright?label=npm" alt="npm"></a>
-  <a href="https://pypi.org/project/artiwright/"><img src="https://img.shields.io/pypi/v/artiwright?label=pypi" alt="PyPI"></a>
+  <a href="https://pypi.org/project/artiwright/"><img src="https://img.shields.io/pypi/v/artiwright?label=pypi&cacheSeconds=3600" alt="PyPI"></a>
   <a href="https://github.com/bvenu17/artiwright/actions/workflows/ci.yml"><img src="https://github.com/bvenu17/artiwright/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="License: Apache-2.0"></a>
 </p>
@@ -105,7 +105,7 @@ file is saved in the folder you're working in. Codex, Cursor and Antigravity are
 [quickstart](https://artiwright.com/docs/quickstart/); VS Code and other apps in the
 [MCP guide](https://artiwright.com/docs/integrations/mcp/).
 
-Node.js 22.13 or newer; Python 3.10 or newer. [Installation](https://artiwright.com/docs/installation/)
+Node.js 22.13 or newer; Python 3.11 or newer. [Installation](https://artiwright.com/docs/installation/)
 has every option, including the HTTP server and the Docker image.
 
 ## What your agent gets

@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.13.19 (2026-11-29): Python 3.11 or newer
+
+- **The Python package needs Python 3.11 or newer.** Python 3.10 reached its end of life in
+  October 2026, and Google ADK supports 3.11 and newer from 2.12. On 3.10, `artiwright[adk]` could
+  only install an ADK that holds `opentelemetry-api` below its security fix; on 3.11 and newer it
+  gets the current ADK and the fixed `opentelemetry-api`. On 3.10, pip keeps installing 0.13.18.
+
 ## v0.13.18 (2026-11-29): published from CI
 
 - **npm releases come from the release workflow**, through npm's trusted publishing, so each version

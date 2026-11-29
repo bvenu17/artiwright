@@ -2,7 +2,7 @@
 name = "artiwright-evals"
 version = "0.0.0"
 description = "Agent evals for Artiwright (run from this repository; not a published package)"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 classifiers = ["Private :: Do Not Upload"]
 
 [tool.pytest.ini_options]
