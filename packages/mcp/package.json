@@ -1,0 +1,36 @@
+{
+  "name": "@artiwright/mcp",
+  "author": "Venugopal Balaji",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Artiwright MCP server: build, render, inspect, lint and finalize decks from any MCP client",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "node ../../scripts/clean-dist.mjs && tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --testTimeout=60000"
+  },
+  "dependencies": {
+    "@artiwright/code": "workspace:*",
+    "@artiwright/compose": "workspace:*",
+    "@artiwright/diagram": "workspace:*",
+    "@artiwright/fonts": "workspace:*",
+    "@artiwright/math": "workspace:*",
+    "@artiwright/presentation": "workspace:*",
+    "@artiwright/session": "workspace:*",
+    "@artiwright/spreadsheet": "workspace:*",
+    "@artiwright/tokens": "workspace:*",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  }
+}

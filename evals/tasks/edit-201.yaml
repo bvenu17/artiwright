@@ -1,0 +1,47 @@
+id: edit-201
+title: Update a finished deck with final numbers
+input:
+  file: q3-review.pptx
+  build: |
+    const { Presentation, compose, h, TitleSlide, KpiCards, ChartTakeaway, BigNumber, TitleBullets, Closing } = lib;
+    const deck = Presentation.create();
+    deck.theme.set({ colors: { accent1: "#1F4E79" } });
+    const add = (tree) => compose(deck.slides.add(), tree);
+    add(h(TitleSlide, { eyebrow: "Quarterly business review", title: "Q3 2026: growth with discipline", subtitle: "Preliminary results and the plan for Q4" }));
+    add(h(KpiCards, { title: "Q3 at a glance", kpis: [
+      { label: "Revenue", value: "$87M", delta: "18% YoY", trend: "up" },
+      { label: "Gross margin", value: "71%", delta: "3 pts", trend: "up" },
+      { label: "Net retention", value: "124%", trend: "up" },
+      { label: "SMB churn", value: "3.1%", delta: "worse by 0.4", trend: "down" } ] }));
+    add(h(ChartTakeaway, { title: "Revenue grew every quarter", chart: { type: "line", categories: ["Q4 2025", "Q1 2026", "Q2 2026", "Q3 2026"], series: [{ name: "Revenue ($M)", values: [74, 78, 82, 87] }] }, takeaways: ["Up 18% year on year", "Growth held each quarter"] }));
+    add(h(ChartTakeaway, { title: "Enterprise drove most new ARR", chart: { type: "bar", categories: ["Enterprise", "Mid-market", "SMB"], series: [{ name: "New ARR ($M)", values: [12.4, 8.1, 5.3] }] }, takeaways: ["Enterprise is 48% of new ARR", "SMB softer on churn"] }));
+    add(h(BigNumber, { value: "124%", label: "net revenue retention", context: "Customers expand faster than they churn." }));
+    add(h(TitleBullets, { title: "Churn is the watch item", bullets: ["SMB churn rose to 3.1%", "Worse by 0.4 points on last quarter", "Pricing change is the likely cause"] }));
+    add(h(TitleBullets, { title: "Plan for Q4", bullets: ["Hire two enterprise AEs", { text: "Launch in EMEA", sub: ["Start with the UK"] }, "Retire the legacy tier"] }));
+    add(h(Closing, { title: "Decisions we need today", subtitle: "Approve the EMEA launch and the two hires" }));
+    return deck;
+prompt: |
+  The attached q3-review.pptx was built on preliminary numbers. Update it with the final figures:
+  Q3 revenue is $91M, up 21% year on year (it said $87M and 18%), and the Q3 2026 point in the
+  revenue chart is 91. Add one slide right after "Q3 at a glance" titled "What changed since the
+  preliminary numbers", saying that a $4M enterprise deal closed in the last week of the quarter.
+  Keep every other slide exactly as it is, in the deck's own style.
+expect:
+  slides: [9, 9]
+  nativeCharts: 2
+  facts: ["$91M", "21%", "$4M", "What changed since the preliminary numbers"]
+  absent: ["$87M"]
+  keepSlides: [1, 4, 5, 6, 7, 8]
+reference:
+  artiwright: |
+    for (const r of deck.inspect({ kind: "text", maxChars: 1000000 }).records) {
+      if (typeof r.text !== "string" || !/\$87M|18%/.test(r.text)) continue;
+      const shape = deck.resolve(r.id);
+      shape.replaceText("$87M", "$91M");
+      shape.replaceText("18%", "21%");
+    }
+    const chart = deck.slides.items.flatMap((s) => s.charts.items).find((c) => c.options.categories?.includes("Q3 2026"));
+    chart.update({ series: [{ name: "Revenue ($M)", values: [74, 78, 82, 91] }] });
+    const added = deck.slides.add({ layout: "title-and-content", title: "What changed since the preliminary numbers", body: ["A $4M enterprise deal closed in the last week of the quarter", "Final revenue is $91M, up 21% year on year"] });
+    deck.slides.move(added.id, 2);
+    return deck.slides.items.length;

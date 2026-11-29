@@ -1,0 +1,1821 @@
+Claim ID,Line,Accident quarter,Date,Transaction,Paid,Case reserve change
+HO-23Q4-017,Homeowners,2023-Q4,2023-10-01,Reported,1650,2250
+PA-23Q4-029,Personal Auto,2023-Q4,2023-10-02,Reported,1600,1870
+PA-23Q4-035,Personal Auto,2023-Q4,2023-10-05,Reported,6360,3350
+PA-23Q4-006,Personal Auto,2023-Q4,2023-10-06,Reported and closed,5230,0
+HO-23Q4-019,Homeowners,2023-Q4,2023-10-07,Reported,4230,13930
+PA-23Q4-011,Personal Auto,2023-Q4,2023-10-08,Reported,3980,2680
+HO-23Q4-005,Homeowners,2023-Q4,2023-10-14,Reported,9830,7330
+HO-23Q4-015,Homeowners,2023-Q4,2023-10-14,Reported and closed,17170,0
+PA-23Q4-018,Personal Auto,2023-Q4,2023-10-14,Reported,1870,2290
+HO-23Q4-002,Homeowners,2023-Q4,2023-10-15,Reported and closed,9200,0
+PA-23Q4-022,Personal Auto,2023-Q4,2023-10-16,Reported and closed,4440,0
+PA-23Q4-033,Personal Auto,2023-Q4,2023-10-21,Reported,12930,18610
+HO-23Q4-016,Homeowners,2023-Q4,2023-10-25,Reported and closed,4070,0
+HO-23Q4-001,Homeowners,2023-Q4,2023-10-28,Reported,8790,6090
+HO-23Q4-020,Homeowners,2023-Q4,2023-10-28,Reported,6100,6240
+PA-23Q4-026,Personal Auto,2023-Q4,2023-10-28,Reported,4320,5100
+PA-23Q4-032,Personal Auto,2023-Q4,2023-11-01,Reported,3260,6060
+PA-23Q4-012,Personal Auto,2023-Q4,2023-11-03,Reported and closed,8430,0
+HO-23Q4-012,Homeowners,2023-Q4,2023-11-06,Reported,27020,11580
+PA-23Q4-023,Personal Auto,2023-Q4,2023-11-07,Reported and closed,2770,0
+PA-23Q4-019,Personal Auto,2023-Q4,2023-11-09,Reported,640,6810
+PA-23Q4-004,Personal Auto,2023-Q4,2023-11-10,Reported and closed,5010,0
+PA-23Q4-025,Personal Auto,2023-Q4,2023-11-10,Reported,7460,3600
+HO-23Q4-011,Homeowners,2023-Q4,2023-11-12,Reported and closed,19170,0
+HO-23Q4-018,Homeowners,2023-Q4,2023-11-17,Reported,3160,3200
+HO-23Q4-003,Homeowners,2023-Q4,2023-11-19,Reported and closed,22990,0
+PA-23Q4-020,Personal Auto,2023-Q4,2023-11-20,Reported and closed,5580,0
+PA-23Q4-037,Personal Auto,2023-Q4,2023-11-22,Reported,570,1150
+HO-23Q4-013,Homeowners,2023-Q4,2023-11-23,Reported and closed,36620,0
+HO-23Q4-010,Homeowners,2023-Q4,2023-11-24,Reported,14350,12380
+PA-23Q4-008,Personal Auto,2023-Q4,2023-11-25,Reported,900,4770
+PA-23Q4-024,Personal Auto,2023-Q4,2023-11-27,Reported,4190,5660
+PA-23Q4-003,Personal Auto,2023-Q4,2023-12-05,Reported,2930,2190
+PA-23Q4-028,Personal Auto,2023-Q4,2023-12-07,Reported,6970,13890
+PA-23Q4-001,Personal Auto,2023-Q4,2023-12-09,Reported,2380,2200
+PA-23Q4-007,Personal Auto,2023-Q4,2023-12-10,Reported,2650,4350
+HO-23Q4-008,Homeowners,2023-Q4,2023-12-11,Reported,4130,17460
+PA-23Q4-009,Personal Auto,2023-Q4,2023-12-11,Reported,640,1760
+HO-23Q4-009,Homeowners,2023-Q4,2023-12-12,Reported,2770,5820
+PA-23Q4-013,Personal Auto,2023-Q4,2023-12-13,Reported,3460,4010
+PA-23Q4-005,Personal Auto,2023-Q4,2023-12-17,Reported and closed,20620,0
+HO-23Q4-004,Homeowners,2023-Q4,2023-12-18,Reported and closed,40580,0
+PA-23Q4-027,Personal Auto,2023-Q4,2023-12-19,Reported,2120,8230
+HO-23Q4-007,Homeowners,2023-Q4,2023-12-20,Reported and closed,8400,0
+PA-23Q4-031,Personal Auto,2023-Q4,2023-12-22,Reported,4040,2870
+PA-23Q4-034,Personal Auto,2023-Q4,2023-12-23,Reported and closed,20960,0
+PA-23Q4-036,Personal Auto,2023-Q4,2023-12-23,Reported,2750,5620
+PA-23Q4-015,Personal Auto,2023-Q4,2023-12-26,Reported and closed,26000,0
+CP-24Q1-011,Commercial Property,2024-Q1,2024-01-01,Reported,4260,11860
+PA-23Q4-029,Personal Auto,2023-Q4,2024-01-02,Final payment,2630,-1870
+PA-24Q1-014,Personal Auto,2024-Q1,2024-01-04,Reported and closed,10640,0
+PA-24Q1-002,Personal Auto,2024-Q1,2024-01-05,Reported,1290,15270
+PA-24Q1-034,Personal Auto,2024-Q1,2024-01-05,Reported,2620,1870
+CP-24Q1-008,Commercial Property,2024-Q1,2024-01-07,Reported,7660,6920
+HO-24Q1-011,Homeowners,2024-Q1,2024-01-07,Reported and closed,7100,0
+HO-24Q1-013,Homeowners,2024-Q1,2024-01-07,Reported,7320,7350
+PA-24Q1-033,Personal Auto,2024-Q1,2024-01-08,Reported and closed,18930,0
+HO-24Q1-003,Homeowners,2024-Q1,2024-01-10,Reported,6850,5730
+PA-24Q1-010,Personal Auto,2024-Q1,2024-01-11,Reported,2410,2270
+PA-24Q1-029,Personal Auto,2024-Q1,2024-01-11,Reported,8600,23750
+PA-23Q4-009,Personal Auto,2023-Q4,2024-01-12,Payment,480,-200
+PA-24Q1-015,Personal Auto,2024-Q1,2024-01-12,Reported and closed,5190,0
+HO-24Q1-019,Homeowners,2024-Q1,2024-01-13,Reported and closed,6660,0
+HO-24Q1-021,Homeowners,2024-Q1,2024-01-13,Reported,5670,7990
+HO-24Q1-002,Homeowners,2024-Q1,2024-01-15,Reported,10900,21610
+PA-24Q1-023,Personal Auto,2024-Q1,2024-01-15,Reported,2320,980
+HO-24Q1-016,Homeowners,2024-Q1,2024-01-16,Reported and closed,2590,0
+HO-24Q1-010,Homeowners,2024-Q1,2024-01-17,Reported and closed,9570,0
+PA-23Q4-007,Personal Auto,2023-Q4,2024-01-17,Payment,3440,-1550
+CP-24Q1-005,Commercial Property,2024-Q1,2024-01-18,Reported,39490,33410
+HO-24Q1-009,Homeowners,2024-Q1,2024-01-18,Reported,2530,2280
+PA-23Q4-014,Personal Auto,2023-Q4,2024-01-18,Reported,5170,3620
+PA-24Q1-019,Personal Auto,2024-Q1,2024-01-18,Reported,1340,700
+PA-23Q4-032,Personal Auto,2023-Q4,2024-01-19,Payment,3820,-2630
+HO-23Q4-012,Homeowners,2023-Q4,2024-01-20,Final payment,17160,-11580
+PA-24Q1-028,Personal Auto,2024-Q1,2024-01-20,Reported,21680,10650
+PA-23Q4-008,Personal Auto,2023-Q4,2024-01-22,Payment,1610,-1020
+HO-23Q4-019,Homeowners,2023-Q4,2024-01-26,Payment,2930,-1830
+HO-23Q4-008,Homeowners,2023-Q4,2024-02-01,Payment,6180,-4250
+HO-24Q1-014,Homeowners,2024-Q1,2024-02-02,Reported and closed,24920,0
+PA-23Q4-016,Personal Auto,2023-Q4,2024-02-03,Reported,5040,7880
+PA-24Q1-024,Personal Auto,2024-Q1,2024-02-03,Reported,5230,3610
+PA-24Q1-007,Personal Auto,2024-Q1,2024-02-04,Reported and closed,6750,0
+PA-24Q1-030,Personal Auto,2024-Q1,2024-02-04,Reported,9170,8570
+HO-24Q1-006,Homeowners,2024-Q1,2024-02-05,Reported and closed,27800,0
+PA-24Q1-008,Personal Auto,2024-Q1,2024-02-05,Reported,10290,10590
+HO-23Q4-014,Homeowners,2023-Q4,2024-02-06,Reported,2120,4130
+HO-24Q1-020,Homeowners,2024-Q1,2024-02-06,Reported,4370,9050
+CP-24Q1-002,Commercial Property,2024-Q1,2024-02-10,Reported,7560,27650
+HO-24Q1-004,Homeowners,2024-Q1,2024-02-10,Reported and closed,7140,0
+PA-23Q4-033,Personal Auto,2023-Q4,2024-02-12,Final payment,22870,-18610
+HO-24Q1-018,Homeowners,2024-Q1,2024-02-13,Reported and closed,6280,0
+PA-23Q4-010,Personal Auto,2023-Q4,2024-02-13,Reported,4130,23530
+PA-23Q4-025,Personal Auto,2023-Q4,2024-02-13,Final payment,5690,-3600
+PA-23Q4-027,Personal Auto,2023-Q4,2024-02-13,Payment,2970,-2090
+HO-23Q4-006,Homeowners,2023-Q4,2024-02-14,Reported and closed,5940,0
+HO-23Q4-010,Homeowners,2023-Q4,2024-02-14,Final payment,18910,-12380
+HO-24Q1-008,Homeowners,2024-Q1,2024-02-14,Reported and closed,26120,0
+PA-23Q4-035,Personal Auto,2023-Q4,2024-02-14,Final payment,5180,-3350
+CP-24Q1-009,Commercial Property,2024-Q1,2024-02-15,Reported,8330,9420
+CP-24Q1-010,Commercial Property,2024-Q1,2024-02-15,Reported,16680,73080
+PA-24Q1-021,Personal Auto,2024-Q1,2024-02-15,Reported,1890,9210
+HO-24Q1-012,Homeowners,2024-Q1,2024-02-16,Reported and closed,16270,0
+PA-23Q4-024,Personal Auto,2023-Q4,2024-02-16,Final payment,7220,-5660
+HO-24Q1-005,Homeowners,2024-Q1,2024-02-17,Reported and closed,154150,0
+PA-23Q4-021,Personal Auto,2023-Q4,2024-02-20,Reported and closed,20760,0
+PA-23Q4-002,Personal Auto,2023-Q4,2024-02-21,Reported and closed,14060,0
+HO-23Q4-017,Homeowners,2023-Q4,2024-02-22,Final payment,2930,-2250
+PA-23Q4-036,Personal Auto,2023-Q4,2024-02-22,Payment,4420,-1770
+PA-24Q1-001,Personal Auto,2024-Q1,2024-02-22,Reported and closed,34780,0
+HO-23Q4-018,Homeowners,2023-Q4,2024-02-23,Final payment,5750,-3200
+CP-24Q1-001,Commercial Property,2024-Q1,2024-02-24,Reported,6590,32080
+PA-24Q1-004,Personal Auto,2024-Q1,2024-02-25,Reported,7880,4990
+HO-24Q1-015,Homeowners,2024-Q1,2024-02-27,Reported,3980,10270
+PA-23Q4-001,Personal Auto,2023-Q4,2024-02-27,Payment,1880,-910
+PA-23Q4-017,Personal Auto,2023-Q4,2024-02-28,Reported,2910,2290
+CP-24Q1-003,Commercial Property,2024-Q1,2024-03-01,Reported,1990,12240
+HO-24Q1-007,Homeowners,2024-Q1,2024-03-02,Reported and closed,5130,0
+PA-23Q4-003,Personal Auto,2023-Q4,2024-03-02,Payment,1850,-990
+PA-24Q1-031,Personal Auto,2024-Q1,2024-03-02,Reported,2270,5450
+PA-23Q4-019,Personal Auto,2023-Q4,2024-03-03,Payment,1020,-540
+PA-24Q1-016,Personal Auto,2024-Q1,2024-03-04,Reported,270,3900
+HO-23Q4-001,Homeowners,2023-Q4,2024-03-05,Final payment,8110,-6090
+HO-23Q4-009,Homeowners,2023-Q4,2024-03-05,Payment,3960,-2220
+PA-24Q1-036,Personal Auto,2024-Q1,2024-03-05,Reported and closed,5810,0
+PA-23Q4-018,Personal Auto,2023-Q4,2024-03-06,Payment,1290,-660
+HO-23Q4-020,Homeowners,2023-Q4,2024-03-07,Final payment,10470,-6240
+PA-23Q4-030,Personal Auto,2023-Q4,2024-03-07,Reported,330,4660
+PA-24Q1-012,Personal Auto,2024-Q1,2024-03-07,Reported,10810,7870
+PA-24Q1-025,Personal Auto,2024-Q1,2024-03-08,Reported and closed,2030,0
+CP-24Q1-004,Commercial Property,2024-Q1,2024-03-09,Reported,16300,35590
+PA-24Q1-005,Personal Auto,2024-Q1,2024-03-10,Reported and closed,4800,0
+PA-24Q1-022,Personal Auto,2024-Q1,2024-03-11,Reported and closed,6300,0
+HO-24Q1-023,Homeowners,2024-Q1,2024-03-12,Reported and closed,25950,0
+PA-24Q1-006,Personal Auto,2024-Q1,2024-03-13,Reported,1810,3270
+PA-24Q1-013,Personal Auto,2024-Q1,2024-03-13,Reported and closed,2420,0
+PA-24Q1-017,Personal Auto,2024-Q1,2024-03-14,Reported,3000,3160
+PA-23Q4-031,Personal Auto,2023-Q4,2024-03-15,Final payment,4410,-2870
+HO-24Q1-017,Homeowners,2024-Q1,2024-03-16,Reported and closed,17330,0
+PA-23Q4-037,Personal Auto,2023-Q4,2024-03-16,Payment,510,-350
+PA-24Q1-035,Personal Auto,2024-Q1,2024-03-16,Reported and closed,14070,0
+PA-23Q4-013,Personal Auto,2023-Q4,2024-03-17,Final payment,6330,-4010
+PA-24Q1-027,Personal Auto,2024-Q1,2024-03-17,Reported and closed,8560,0
+PA-23Q4-011,Personal Auto,2023-Q4,2024-03-18,Final payment,3610,-2680
+HO-23Q4-005,Homeowners,2023-Q4,2024-03-19,Final payment,9160,-7330
+CP-24Q1-007,Commercial Property,2024-Q1,2024-03-20,Reported,6830,33980
+PA-24Q1-020,Personal Auto,2024-Q1,2024-03-21,Reported and closed,8090,0
+PA-23Q4-028,Personal Auto,2023-Q4,2024-03-22,Payment,5190,-2120
+PA-24Q1-018,Personal Auto,2024-Q1,2024-03-23,Reported,2340,3120
+CP-24Q1-006,Commercial Property,2024-Q1,2024-03-25,Reported,9080,7010
+HO-24Q1-001,Homeowners,2024-Q1,2024-03-25,Reported,1460,3230
+PA-24Q1-003,Personal Auto,2024-Q1,2024-03-25,Reported and closed,37940,0
+PA-23Q4-026,Personal Auto,2023-Q4,2024-03-27,Payment,4400,-1910
+HO-24Q2-008,Homeowners,2024-Q2,2024-04-01,Reported,6340,5830
+PA-24Q1-017,Personal Auto,2024-Q1,2024-04-01,Final payment,4920,-3160
+PA-24Q2-006,Personal Auto,2024-Q2,2024-04-01,Reported,1150,3170
+PA-24Q2-015,Personal Auto,2024-Q2,2024-04-01,Reported and closed,20280,0
+PA-24Q2-035,Personal Auto,2024-Q2,2024-04-01,Reported,3790,2040
+HO-24Q1-022,Homeowners,2024-Q1,2024-04-02,Reported,2760,3510
+PA-24Q2-007,Personal Auto,2024-Q2,2024-04-02,Reported and closed,2910,0
+CP-24Q1-007,Commercial Property,2024-Q1,2024-04-03,Payment,9420,-5620
+PA-24Q1-030,Personal Auto,2024-Q1,2024-04-04,Final payment,13150,-8570
+PA-24Q2-029,Personal Auto,2024-Q2,2024-04-04,Reported,1070,2220
+CP-24Q1-005,Commercial Property,2024-Q1,2024-04-08,Final payment,55770,-33410
+PA-24Q1-028,Personal Auto,2024-Q1,2024-04-08,Final payment,19200,-10650
+PA-24Q2-009,Personal Auto,2024-Q2,2024-04-08,Reported,590,3930
+CP-24Q1-010,Commercial Property,2024-Q1,2024-04-09,Payment,25070,-18220
+PA-24Q2-024,Personal Auto,2024-Q2,2024-04-09,Reported and closed,3960,0
+PA-24Q2-004,Personal Auto,2024-Q2,2024-04-10,Reported,1630,1780
+PA-24Q2-005,Personal Auto,2024-Q2,2024-04-10,Reported and closed,3030,0
+PA-24Q1-009,Personal Auto,2024-Q1,2024-04-11,Reported and closed,20790,0
+PA-24Q1-024,Personal Auto,2024-Q1,2024-04-11,Final payment,4710,-3610
+PA-23Q4-007,Personal Auto,2023-Q4,2024-04-12,Final payment,3820,-2800
+PA-24Q2-003,Personal Auto,2024-Q2,2024-04-13,Reported,4800,4060
+CP-24Q2-011,Commercial Property,2024-Q2,2024-04-15,Reported,16430,35000
+HO-24Q2-012,Homeowners,2024-Q2,2024-04-15,Reported and closed,7580,0
+PA-23Q4-009,Personal Auto,2023-Q4,2024-04-17,Payment,430,-210
+PA-24Q1-018,Personal Auto,2024-Q1,2024-04-17,Final payment,4300,-3120
+PA-24Q2-031,Personal Auto,2024-Q2,2024-04-17,Reported,2680,3400
+PA-23Q4-037,Personal Auto,2023-Q4,2024-04-18,Payment,490,-380
+PA-24Q1-026,Personal Auto,2024-Q1,2024-04-19,Reported and closed,10790,0
+PA-24Q2-012,Personal Auto,2024-Q2,2024-04-19,Reported,690,1210
+HO-24Q2-021,Homeowners,2024-Q2,2024-04-21,Reported,9270,4150
+PA-24Q1-029,Personal Auto,2024-Q1,2024-04-21,Payment,14390,-9020
+PA-24Q1-034,Personal Auto,2024-Q1,2024-04-21,Final payment,3340,-1870
+PA-24Q2-013,Personal Auto,2024-Q2,2024-04-22,Reported and closed,9840,0
+HO-24Q2-004,Homeowners,2024-Q2,2024-04-23,Reported and closed,28770,0
+HO-24Q1-013,Homeowners,2024-Q1,2024-04-25,Final payment,10360,-7350
+PA-23Q4-032,Personal Auto,2023-Q4,2024-04-26,Final payment,4050,-3430
+HO-24Q1-001,Homeowners,2024-Q1,2024-04-27,Payment,1990,-1340
+HO-24Q2-006,Homeowners,2024-Q2,2024-04-27,Reported and closed,27870,0
+PA-24Q2-021,Personal Auto,2024-Q2,2024-04-27,Reported and closed,9590,0
+HO-24Q2-018,Homeowners,2024-Q2,2024-05-01,Reported and closed,14570,0
+HO-24Q2-020,Homeowners,2024-Q2,2024-05-01,Reported,7560,5450
+PA-24Q1-010,Personal Auto,2024-Q1,2024-05-01,Final payment,3380,-2270
+PA-24Q2-018,Personal Auto,2024-Q2,2024-05-03,Reported and closed,5440,0
+CP-24Q1-011,Commercial Property,2024-Q1,2024-05-04,Payment,4980,-3080
+PA-24Q1-011,Personal Auto,2024-Q1,2024-05-04,Reported,3290,1610
+PA-24Q1-019,Personal Auto,2024-Q1,2024-05-04,Final payment,910,-700
+HO-23Q4-009,Homeowners,2023-Q4,2024-05-05,Final payment,4570,-3600
+PA-23Q4-003,Personal Auto,2023-Q4,2024-05-05,Final payment,1580,-1200
+PA-24Q1-021,Personal Auto,2024-Q1,2024-05-07,Payment,3390,-1740
+PA-24Q2-025,Personal Auto,2024-Q2,2024-05-07,Reported and closed,8380,0
+PA-23Q4-016,Personal Auto,2023-Q4,2024-05-08,Payment,6710,-2580
+PA-23Q4-030,Personal Auto,2023-Q4,2024-05-08,Payment,600,-110
+CP-24Q2-010,Commercial Property,2024-Q2,2024-05-09,Reported,3430,25980
+PA-24Q1-004,Personal Auto,2024-Q1,2024-05-09,Final payment,6840,-4990
+PA-24Q2-032,Personal Auto,2024-Q2,2024-05-09,Reported,6170,2860
+PA-24Q2-033,Personal Auto,2024-Q2,2024-05-09,Reported and closed,5850,0
+HO-24Q2-011,Homeowners,2024-Q2,2024-05-10,Reported and closed,25690,0
+CP-24Q2-002,Commercial Property,2024-Q2,2024-05-11,Reported,15980,79450
+HO-24Q1-015,Homeowners,2024-Q1,2024-05-11,Payment,5970,-4210
+PA-24Q1-016,Personal Auto,2024-Q1,2024-05-11,Payment,530,-150
+HO-23Q4-019,Homeowners,2023-Q4,2024-05-12,Payment,2600,-1710
+HO-24Q2-010,Homeowners,2024-Q2,2024-05-12,Reported,2520,6880
+HO-24Q2-017,Homeowners,2024-Q2,2024-05-12,Reported,3000,12480
+HO-24Q2-002,Homeowners,2024-Q2,2024-05-14,Reported,700,1730
+PA-24Q1-032,Personal Auto,2024-Q1,2024-05-14,Reported and closed,94420,0
+HO-24Q1-003,Homeowners,2024-Q1,2024-05-15,Payment,5270,-2300
+HO-24Q1-021,Homeowners,2024-Q1,2024-05-15,Final payment,9410,-7990
+PA-24Q2-027,Personal Auto,2024-Q2,2024-05-15,Reported,7290,4940
+HO-23Q4-008,Homeowners,2023-Q4,2024-05-16,Payment,7300,-5850
+HO-24Q2-014,Homeowners,2024-Q2,2024-05-16,Reported,6660,2540
+PA-23Q4-026,Personal Auto,2023-Q4,2024-05-16,Final payment,4450,-3190
+PA-24Q2-037,Personal Auto,2024-Q2,2024-05-16,Reported,3310,3440
+CP-24Q2-004,Commercial Property,2024-Q2,2024-05-17,Reported and closed,97340,0
+HO-24Q2-003,Homeowners,2024-Q2,2024-05-17,Reported,2460,8930
+CP-24Q1-009,Commercial Property,2024-Q1,2024-05-18,Payment,5900,-2440
+CP-24Q2-008,Commercial Property,2024-Q2,2024-05-18,Reported,27410,12030
+HO-24Q2-007,Homeowners,2024-Q2,2024-05-20,Reported and closed,71420,0
+PA-23Q4-036,Personal Auto,2023-Q4,2024-05-23,Final payment,5390,-3850
+HO-24Q2-016,Homeowners,2024-Q2,2024-05-24,Reported,8950,11260
+PA-23Q4-027,Personal Auto,2023-Q4,2024-05-25,Payment,3400,-2760
+PA-24Q2-023,Personal Auto,2024-Q2,2024-05-25,Reported,5620,11340
+PA-24Q2-030,Personal Auto,2024-Q2,2024-05-25,Reported and closed,15620,0
+CP-24Q2-001,Commercial Property,2024-Q2,2024-05-27,Reported and closed,91760,0
+PA-24Q2-008,Personal Auto,2024-Q2,2024-05-27,Reported,4810,2900
+HO-24Q2-001,Homeowners,2024-Q2,2024-05-28,Reported and closed,39670,0
+CP-24Q1-008,Commercial Property,2024-Q1,2024-06-02,Final payment,12070,-6920
+HO-24Q1-002,Homeowners,2024-Q1,2024-06-04,Payment,9470,-3680
+HO-23Q4-014,Homeowners,2023-Q4,2024-06-06,Payment,2230,-900
+PA-24Q2-038,Personal Auto,2024-Q2,2024-06-06,Reported and closed,10620,0
+CP-24Q1-002,Commercial Property,2024-Q1,2024-06-07,Payment,4750,-3510
+PA-24Q1-008,Personal Auto,2024-Q1,2024-06-07,Final payment,13820,-10590
+CP-24Q1-004,Commercial Property,2024-Q1,2024-06-08,Payment,22000,-14740
+PA-24Q2-028,Personal Auto,2024-Q2,2024-06-08,Reported and closed,3830,0
+HO-24Q2-005,Homeowners,2024-Q2,2024-06-10,Reported,8210,15770
+PA-23Q4-019,Personal Auto,2023-Q4,2024-06-10,Payment,1260,-800
+PA-24Q1-002,Personal Auto,2024-Q1,2024-06-10,Payment,2510,-1270
+PA-24Q2-016,Personal Auto,2024-Q2,2024-06-10,Reported,890,4220
+HO-24Q1-020,Homeowners,2024-Q1,2024-06-12,Payment,6650,-3150
+HO-24Q2-022,Homeowners,2024-Q2,2024-06-12,Reported and closed,12050,0
+PA-23Q4-008,Personal Auto,2023-Q4,2024-06-14,Payment,2060,-1600
+PA-23Q4-018,Personal Auto,2023-Q4,2024-06-14,Payment,1130,-760
+PA-24Q2-014,Personal Auto,2024-Q2,2024-06-15,Reported and closed,23430,0
+PA-24Q2-019,Personal Auto,2024-Q2,2024-06-15,Reported and closed,9080,0
+PA-24Q2-034,Personal Auto,2024-Q2,2024-06-15,Reported and closed,6340,0
+PA-23Q4-001,Personal Auto,2023-Q4,2024-06-16,Final payment,1740,-1290
+PA-23Q4-017,Personal Auto,2023-Q4,2024-06-16,Payment,1920,-1030
+PA-23Q4-010,Personal Auto,2023-Q4,2024-06-17,Payment,7880,-4690
+CP-24Q1-006,Commercial Property,2024-Q1,2024-06-18,Final payment,10570,-7010
+PA-24Q2-020,Personal Auto,2024-Q2,2024-06-18,Reported and closed,12430,0
+CP-24Q2-006,Commercial Property,2024-Q2,2024-06-19,Reported,32240,149320
+PA-24Q1-031,Personal Auto,2024-Q1,2024-06-20,Payment,2460,-1420
+PA-23Q4-014,Personal Auto,2023-Q4,2024-06-21,Final payment,4950,-3620
+PA-24Q1-012,Personal Auto,2024-Q1,2024-06-21,Final payment,10860,-7870
+HO-24Q1-009,Homeowners,2024-Q1,2024-06-22,Final payment,2710,-2280
+HO-24Q2-013,Homeowners,2024-Q2,2024-06-22,Reported and closed,11330,0
+PA-24Q2-017,Personal Auto,2024-Q2,2024-06-22,Reported and closed,6120,0
+PA-24Q1-006,Personal Auto,2024-Q1,2024-06-23,Payment,1570,-480
+HO-24Q2-015,Homeowners,2024-Q2,2024-06-24,Reported and closed,79660,0
+PA-23Q4-028,Personal Auto,2023-Q4,2024-06-24,Payment,4680,-2400
+CP-24Q1-003,Commercial Property,2024-Q1,2024-06-25,Payment,3310,-1480
+PA-24Q1-023,Personal Auto,2024-Q1,2024-06-25,Final payment,1460,-980
+CP-24Q2-003,Commercial Property,2024-Q2,2024-06-26,Reported,118910,436500
+CP-24Q2-005,Commercial Property,2024-Q2,2024-06-26,Reported,21400,47040
+HO-24Q2-019,Homeowners,2024-Q2,2024-06-26,Reported and closed,37980,0
+CP-24Q1-001,Commercial Property,2024-Q1,2024-06-27,Payment,8280,-1380
+PA-24Q2-010,Personal Auto,2024-Q2,2024-06-27,Reported,660,650
+PA-24Q2-036,Personal Auto,2024-Q2,2024-06-27,Reported,2720,1350
+CP-24Q2-012,Commercial Property,2024-Q2,2024-06-28,Reported,13990,33800
+PA-24Q2-022,Personal Auto,2024-Q2,2024-06-28,Reported and closed,5000,0
+CP-24Q2-002,Commercial Property,2024-Q2,2024-07-02,Payment,17170,-5670
+PA-24Q2-031,Personal Auto,2024-Q2,2024-07-03,Final payment,5030,-3400
+HO-24Q2-016,Homeowners,2024-Q2,2024-07-04,Payment,7000,-5540
+CP-24Q2-010,Commercial Property,2024-Q2,2024-07-05,Payment,6150,-730
+HO-24Q2-009,Homeowners,2024-Q2,2024-07-07,Reported and closed,9640,0
+HO-24Q3-009,Homeowners,2024-Q3,2024-07-08,Reported,1280,10720
+PA-24Q1-002,Personal Auto,2024-Q1,2024-07-08,Payment,3360,-2180
+PA-24Q3-018,Personal Auto,2024-Q3,2024-07-08,Reported,1110,10610
+PA-24Q2-004,Personal Auto,2024-Q2,2024-07-10,Payment,1310,-800
+CP-24Q2-006,Commercial Property,2024-Q2,2024-07-11,Payment,53080,-32930
+PA-24Q3-023,Personal Auto,2024-Q3,2024-07-11,Reported,5360,9560
+CP-24Q3-010,Commercial Property,2024-Q3,2024-07-13,Reported,14260,33540
+HO-24Q2-021,Homeowners,2024-Q2,2024-07-13,Final payment,7020,-4150
+PA-24Q2-035,Personal Auto,2024-Q2,2024-07-13,Final payment,2560,-2040
+PA-24Q3-003,Personal Auto,2024-Q3,2024-07-13,Reported,2440,3270
+PA-24Q3-025,Personal Auto,2024-Q3,2024-07-15,Reported,280,670
+CP-24Q2-007,Commercial Property,2024-Q2,2024-07-16,Reported,43100,170250
+CP-24Q2-009,Commercial Property,2024-Q2,2024-07-16,Reported and closed,47160,0
+PA-24Q2-001,Personal Auto,2024-Q2,2024-07-16,Reported and closed,1080,0
+HO-24Q3-013,Homeowners,2024-Q3,2024-07-17,Reported and closed,13500,0
+PA-24Q1-021,Personal Auto,2024-Q1,2024-07-17,Payment,4360,-3060
+PA-24Q3-026,Personal Auto,2024-Q3,2024-07-17,Reported,3030,2980
+CP-24Q1-011,Commercial Property,2024-Q1,2024-07-18,Payment,5290,-3960
+PA-24Q1-029,Personal Auto,2024-Q1,2024-07-18,Final payment,17880,-14730
+CP-24Q1-009,Commercial Property,2024-Q1,2024-07-19,Payment,5250,-3130
+CP-24Q3-006,Commercial Property,2024-Q3,2024-07-19,Reported,48580,48370
+HO-24Q3-001,Homeowners,2024-Q3,2024-07-20,Reported and closed,14520,0
+HO-24Q3-008,Homeowners,2024-Q3,2024-07-20,Reported,9060,5500
+PA-24Q3-010,Personal Auto,2024-Q3,2024-07-20,Reported and closed,2110,0
+PA-24Q3-031,Personal Auto,2024-Q3,2024-07-21,Reported,640,1000
+HO-24Q2-020,Homeowners,2024-Q2,2024-07-22,Final payment,6760,-5450
+PA-24Q2-003,Personal Auto,2024-Q2,2024-07-22,Final payment,6360,-4060
+PA-24Q3-032,Personal Auto,2024-Q3,2024-07-22,Reported and closed,24590,0
+CP-24Q2-011,Commercial Property,2024-Q2,2024-07-23,Payment,16240,-9460
+PA-24Q3-009,Personal Auto,2024-Q3,2024-07-23,Reported and closed,4210,0
+PA-24Q3-021,Personal Auto,2024-Q3,2024-07-23,Reported,5330,3440
+HO-24Q1-001,Homeowners,2024-Q1,2024-07-24,Final payment,2250,-1890
+HO-24Q3-018,Homeowners,2024-Q3,2024-07-24,Reported,4190,3920
+PA-23Q4-030,Personal Auto,2023-Q4,2024-07-24,Payment,780,-300
+PA-24Q3-017,Personal Auto,2024-Q3,2024-07-24,Reported and closed,8900,0
+CP-24Q2-005,Commercial Property,2024-Q2,2024-07-25,Payment,25830,-8520
+CP-24Q3-005,Commercial Property,2024-Q3,2024-07-26,Reported,7810,43950
+PA-24Q2-032,Personal Auto,2024-Q2,2024-07-26,Final payment,4260,-2860
+HO-24Q3-022,Homeowners,2024-Q3,2024-07-27,Reported and closed,10710,0
+HO-24Q1-022,Homeowners,2024-Q1,2024-07-28,Final payment,4960,-3510
+HO-24Q2-005,Homeowners,2024-Q2,2024-07-28,Payment,9660,-6910
+HO-24Q3-005,Homeowners,2024-Q3,2024-07-28,Reported and closed,5720,0
+CP-24Q1-001,Commercial Property,2024-Q1,2024-08-02,Payment,9070,-2970
+HO-24Q3-015,Homeowners,2024-Q3,2024-08-02,Reported and closed,15500,0
+PA-24Q3-006,Personal Auto,2024-Q3,2024-08-02,Reported,10010,12570
+PA-24Q3-007,Personal Auto,2024-Q3,2024-08-02,Reported,740,1640
+HO-24Q3-019,Homeowners,2024-Q3,2024-08-04,Reported,6760,13950
+PA-24Q3-019,Personal Auto,2024-Q3,2024-08-04,Reported and closed,9190,0
+PA-24Q1-031,Personal Auto,2024-Q1,2024-08-05,Payment,2530,-1820
+PA-24Q2-006,Personal Auto,2024-Q2,2024-08-05,Payment,1220,-940
+PA-24Q3-033,Personal Auto,2024-Q3,2024-08-06,Reported and closed,85870,0
+HO-24Q3-012,Homeowners,2024-Q3,2024-08-07,Reported and closed,40430,0
+PA-23Q4-017,Personal Auto,2023-Q4,2024-08-07,Final payment,1660,-1260
+PA-24Q2-016,Personal Auto,2024-Q2,2024-08-07,Payment,1350,-450
+PA-24Q3-002,Personal Auto,2024-Q3,2024-08-08,Reported and closed,7110,0
+HO-24Q3-021,Homeowners,2024-Q3,2024-08-09,Reported and closed,11370,0
+PA-24Q2-010,Personal Auto,2024-Q2,2024-08-09,Final payment,890,-650
+PA-24Q3-004,Personal Auto,2024-Q3,2024-08-09,Reported and closed,82150,0
+CP-24Q1-003,Commercial Property,2024-Q1,2024-08-10,Payment,4120,-2550
+CP-24Q3-008,Commercial Property,2024-Q3,2024-08-12,Reported,19680,66290
+HO-24Q3-011,Homeowners,2024-Q3,2024-08-12,Reported,4150,3860
+HO-24Q1-015,Homeowners,2024-Q1,2024-08-14,Final payment,7050,-6060
+PA-23Q4-037,Personal Auto,2023-Q4,2024-08-14,Final payment,470,-420
+HO-23Q4-014,Homeowners,2023-Q4,2024-08-16,Payment,2280,-1380
+HO-24Q3-017,Homeowners,2024-Q3,2024-08-18,Reported,16380,15450
+CP-24Q2-003,Commercial Property,2024-Q2,2024-08-19,Payment,114560,-72530
+PA-24Q3-027,Personal Auto,2024-Q3,2024-08-20,Reported,4210,1970
+HO-24Q2-008,Homeowners,2024-Q2,2024-08-21,Final payment,10290,-5830
+PA-23Q4-018,Personal Auto,2023-Q4,2024-08-21,Final payment,1050,-870
+PA-24Q2-036,Personal Auto,2024-Q2,2024-08-21,Final payment,2080,-1350
+CP-24Q3-004,Commercial Property,2024-Q3,2024-08-23,Reported,14560,7270
+HO-24Q2-002,Homeowners,2024-Q2,2024-08-23,Payment,800,-410
+PA-23Q4-010,Personal Auto,2023-Q4,2024-08-23,Payment,10400,-7830
+CP-24Q1-002,Commercial Property,2024-Q1,2024-08-24,Payment,4060,-3060
+CP-24Q1-004,Commercial Property,2024-Q1,2024-08-24,Final payment,24820,-20850
+PA-24Q2-027,Personal Auto,2024-Q2,2024-08-25,Final payment,8000,-4940
+HO-24Q1-003,Homeowners,2024-Q1,2024-08-27,Final payment,4810,-3430
+HO-24Q2-014,Homeowners,2024-Q2,2024-08-27,Final payment,4410,-2540
+HO-24Q3-002,Homeowners,2024-Q3,2024-08-27,Reported and closed,7930,0
+PA-23Q4-027,Personal Auto,2023-Q4,2024-08-27,Final payment,3720,-3380
+HO-24Q1-020,Homeowners,2024-Q1,2024-08-28,Final payment,7890,-5900
+PA-24Q2-011,Personal Auto,2024-Q2,2024-09-01,Reported,3960,4280
+CP-24Q2-012,Commercial Property,2024-Q2,2024-09-02,Payment,16210,-7720
+CP-24Q3-007,Commercial Property,2024-Q3,2024-09-02,Reported and closed,16420,0
+HO-24Q3-004,Homeowners,2024-Q3,2024-09-02,Reported,4790,8290
+PA-24Q1-016,Personal Auto,2024-Q1,2024-09-02,Payment,730,-350
+PA-24Q3-029,Personal Auto,2024-Q3,2024-09-02,Reported and closed,15650,0
+CP-24Q3-009,Commercial Property,2024-Q3,2024-09-03,Reported,5110,8280
+HO-24Q2-017,Homeowners,2024-Q2,2024-09-04,Payment,3760,-930
+HO-24Q3-014,Homeowners,2024-Q3,2024-09-04,Reported and closed,31370,0
+PA-24Q2-009,Personal Auto,2024-Q2,2024-09-04,Payment,870,-390
+CP-24Q1-007,Commercial Property,2024-Q1,2024-09-05,Payment,10720,-7620
+HO-24Q3-020,Homeowners,2024-Q3,2024-09-05,Reported,470,2100
+PA-24Q2-002,Personal Auto,2024-Q2,2024-09-07,Reported,1340,1920
+PA-24Q3-028,Personal Auto,2024-Q3,2024-09-07,Reported and closed,10880,0
+HO-24Q2-003,Homeowners,2024-Q2,2024-09-08,Payment,3430,-2150
+PA-24Q2-023,Personal Auto,2024-Q2,2024-09-08,Payment,7970,-4230
+PA-24Q2-037,Personal Auto,2024-Q2,2024-09-10,Payment,2130,-960
+PA-24Q3-014,Personal Auto,2024-Q3,2024-09-10,Reported and closed,20420,0
+PA-24Q3-016,Personal Auto,2024-Q3,2024-09-10,Reported,1320,4300
+PA-24Q1-006,Personal Auto,2024-Q1,2024-09-11,Payment,1490,-700
+HO-23Q4-019,Homeowners,2023-Q4,2024-09-12,Payment,2390,-1670
+HO-24Q1-002,Homeowners,2024-Q1,2024-09-12,Payment,9000,-4810
+PA-24Q1-011,Personal Auto,2024-Q1,2024-09-13,Final payment,2930,-1610
+PA-23Q4-008,Personal Auto,2023-Q4,2024-09-14,Final payment,2410,-2150
+PA-24Q3-005,Personal Auto,2024-Q3,2024-09-14,Reported and closed,16820,0
+PA-24Q3-015,Personal Auto,2024-Q3,2024-09-14,Reported and closed,7120,0
+CP-24Q1-010,Commercial Property,2024-Q1,2024-09-15,Payment,29670,-24540
+PA-24Q2-029,Personal Auto,2024-Q2,2024-09-15,Payment,1640,-760
+HO-24Q3-010,Homeowners,2024-Q3,2024-09-16,Reported,9180,26920
+PA-23Q4-028,Personal Auto,2023-Q4,2024-09-16,Payment,4380,-2750
+PA-24Q2-012,Personal Auto,2024-Q2,2024-09-16,Payment,580,-170
+PA-24Q3-024,Personal Auto,2024-Q3,2024-09-16,Reported and closed,4530,0
+CP-24Q2-008,Commercial Property,2024-Q2,2024-09-17,Final payment,20190,-12030
+CP-24Q3-002,Commercial Property,2024-Q3,2024-09-18,Reported,4910,9870
+PA-24Q3-001,Personal Auto,2024-Q3,2024-09-18,Reported and closed,19150,0
+PA-24Q3-020,Personal Auto,2024-Q3,2024-09-19,Reported and closed,4730,0
+PA-23Q4-016,Personal Auto,2023-Q4,2024-09-20,Final payment,7550,-5300
+PA-24Q2-026,Personal Auto,2024-Q2,2024-09-20,Reported,2190,5660
+PA-24Q3-012,Personal Auto,2024-Q3,2024-09-20,Reported,8470,6180
+PA-24Q3-013,Personal Auto,2024-Q3,2024-09-20,Reported,1400,2630
+PA-24Q3-034,Personal Auto,2024-Q3,2024-09-21,Reported and closed,38940,0
+PA-23Q4-009,Personal Auto,2023-Q4,2024-09-22,Payment,400,-220
+PA-23Q4-019,Personal Auto,2023-Q4,2024-09-22,Payment,1430,-1040
+PA-24Q3-035,Personal Auto,2024-Q3,2024-09-22,Reported and closed,28640,0
+PA-24Q2-008,Personal Auto,2024-Q2,2024-09-24,Final payment,4680,-2900
+PA-24Q3-022,Personal Auto,2024-Q3,2024-09-24,Reported,1870,1920
+HO-24Q3-006,Homeowners,2024-Q3,2024-09-25,Reported,1760,1970
+PA-24Q3-011,Personal Auto,2024-Q3,2024-09-25,Reported,750,6950
+PA-24Q3-030,Personal Auto,2024-Q3,2024-09-27,Reported and closed,25440,0
+HO-23Q4-008,Homeowners,2023-Q4,2024-09-28,Final payment,8150,-7360
+HO-24Q2-010,Homeowners,2024-Q2,2024-09-28,Payment,4360,-2490
+CP-24Q1-009,Commercial Property,2024-Q1,2024-10-01,Final payment,4850,-3850
+CP-24Q4-005,Commercial Property,2024-Q4,2024-10-01,Reported,8590,13290
+PA-24Q2-009,Personal Auto,2024-Q2,2024-10-02,Payment,1020,-600
+PA-24Q4-024,Personal Auto,2024-Q4,2024-10-02,Reported and closed,5540,0
+PA-23Q4-019,Personal Auto,2023-Q4,2024-10-03,Payment,1570,-1250
+PA-24Q3-013,Personal Auto,2024-Q3,2024-10-03,Payment,1270,-730
+HO-24Q4-015,Homeowners,2024-Q4,2024-10-04,Reported,8450,11010
+CP-24Q2-010,Commercial Property,2024-Q2,2024-10-05,Payment,7890,-2850
+CP-24Q3-004,Commercial Property,2024-Q3,2024-10-06,Final payment,9970,-7270
+PA-24Q4-011,Personal Auto,2024-Q4,2024-10-08,Reported,1870,4930
+PA-24Q4-032,Personal Auto,2024-Q4,2024-10-08,Reported and closed,22160,0
+CP-24Q1-002,Commercial Property,2024-Q1,2024-10-09,Payment,3680,-2850
+PA-24Q2-026,Personal Auto,2024-Q2,2024-10-09,Payment,2850,-1070
+PA-24Q4-020,Personal Auto,2024-Q4,2024-10-09,Reported and closed,9060,0
+HO-24Q3-007,Homeowners,2024-Q3,2024-10-10,Reported,2990,7380
+CP-24Q1-003,Commercial Property,2024-Q1,2024-10-11,Payment,4730,-3580
+CP-24Q1-011,Commercial Property,2024-Q1,2024-10-11,Final payment,5500,-4820
+HO-24Q2-005,Homeowners,2024-Q2,2024-10-11,Final payment,10300,-8860
+HO-24Q3-003,Homeowners,2024-Q3,2024-10-11,Reported,3540,2500
+PA-24Q4-003,Personal Auto,2024-Q4,2024-10-11,Reported and closed,4570,0
+HO-23Q4-014,Homeowners,2023-Q4,2024-10-12,Final payment,2310,-1850
+CP-24Q4-007,Commercial Property,2024-Q4,2024-10-13,Reported,13170,25610
+HO-24Q4-019,Homeowners,2024-Q4,2024-10-13,Reported,6190,2650
+PA-24Q1-016,Personal Auto,2024-Q1,2024-10-13,Payment,890,-540
+CP-24Q4-010,Commercial Property,2024-Q4,2024-10-14,Reported and closed,10350,0
+CP-24Q1-007,Commercial Property,2024-Q1,2024-10-15,Payment,11660,-9460
+HO-24Q3-011,Homeowners,2024-Q3,2024-10-15,Final payment,4790,-3860
+PA-24Q4-022,Personal Auto,2024-Q4,2024-10-16,Reported and closed,10530,0
+PA-24Q4-035,Personal Auto,2024-Q4,2024-10-16,Reported,11580,12100
+CP-24Q4-008,Commercial Property,2024-Q4,2024-10-17,Reported,40930,36720
+HO-24Q3-018,Homeowners,2024-Q3,2024-10-21,Final payment,5190,-3920
+HO-24Q3-020,Homeowners,2024-Q3,2024-10-21,Payment,870,-330
+PA-24Q4-019,Personal Auto,2024-Q4,2024-10-21,Reported,2120,5220
+PA-24Q3-025,Personal Auto,2024-Q3,2024-10-22,Payment,270,-200
+PA-23Q4-010,Personal Auto,2023-Q4,2024-10-23,Final payment,12470,-11010
+PA-24Q3-018,Personal Auto,2024-Q3,2024-10-23,Payment,2100,-610
+PA-24Q4-026,Personal Auto,2024-Q4,2024-10-23,Reported and closed,24300,0
+CP-24Q3-006,Commercial Property,2024-Q3,2024-10-24,Payment,32270,-24010
+PA-23Q4-030,Personal Auto,2023-Q4,2024-10-24,Payment,920,-470
+HO-24Q3-009,Homeowners,2024-Q3,2024-10-26,Payment,1730,-1190
+HO-24Q4-009,Homeowners,2024-Q4,2024-10-26,Reported and closed,40030,0
+PA-24Q3-022,Personal Auto,2024-Q3,2024-10-26,Final payment,2920,-1920
+PA-24Q4-010,Personal Auto,2024-Q4,2024-10-26,Reported and closed,26320,0
+PA-24Q4-007,Personal Auto,2024-Q4,2024-10-27,Reported,2390,2430
+CP-24Q4-004,Commercial Property,2024-Q4,2024-10-28,Reported,3170,19790
+HO-24Q3-016,Homeowners,2024-Q3,2024-11-02,Reported,460,3910
+HO-24Q4-001,Homeowners,2024-Q4,2024-11-02,Reported,12310,5540
+PA-24Q2-016,Personal Auto,2024-Q2,2024-11-03,Payment,1610,-860
+PA-24Q4-005,Personal Auto,2024-Q4,2024-11-03,Reported,4030,8800
+CP-24Q2-003,Commercial Property,2024-Q2,2024-11-04,Payment,112980,-79670
+HO-24Q4-014,Homeowners,2024-Q4,2024-11-04,Reported,1030,4970
+CP-24Q1-010,Commercial Property,2024-Q1,2024-11-05,Final payment,33100,-30320
+CP-24Q2-002,Commercial Property,2024-Q2,2024-11-06,Payment,17650,-7610
+PA-24Q1-006,Personal Auto,2024-Q1,2024-11-06,Payment,1450,-930
+PA-24Q2-011,Personal Auto,2024-Q2,2024-11-07,Final payment,7330,-4280
+HO-24Q3-019,Homeowners,2024-Q3,2024-11-08,Payment,9080,-5620
+PA-24Q4-027,Personal Auto,2024-Q4,2024-11-09,Reported,1630,2090
+CP-24Q4-012,Commercial Property,2024-Q4,2024-11-10,Reported,4330,9290
+HO-24Q4-002,Homeowners,2024-Q4,2024-11-10,Reported and closed,18830,0
+PA-24Q1-031,Personal Auto,2024-Q1,2024-11-11,Final payment,2570,-2210
+PA-24Q4-028,Personal Auto,2024-Q4,2024-11-11,Reported and closed,9520,0
+HO-24Q2-010,Homeowners,2024-Q2,2024-11-12,Final payment,5490,-4390
+PA-24Q2-002,Personal Auto,2024-Q2,2024-11-12,Payment,1360,-820
+CP-24Q3-009,Commercial Property,2024-Q3,2024-11-14,Payment,6240,-3150
+PA-24Q3-008,Personal Auto,2024-Q3,2024-11-14,Reported and closed,8030,0
+CP-24Q2-007,Commercial Property,2024-Q2,2024-11-15,Payment,55850,-24440
+HO-24Q4-012,Homeowners,2024-Q4,2024-11-15,Reported and closed,15820,0
+PA-24Q2-037,Personal Auto,2024-Q2,2024-11-15,Payment,1840,-1140
+PA-24Q4-002,Personal Auto,2024-Q4,2024-11-15,Reported,4000,7600
+PA-24Q4-001,Personal Auto,2024-Q4,2024-11-16,Reported,2410,3230
+CP-24Q4-002,Commercial Property,2024-Q4,2024-11-17,Reported,5960,15390
+HO-24Q4-013,Homeowners,2024-Q4,2024-11-17,Reported and closed,8780,0
+HO-24Q4-018,Homeowners,2024-Q4,2024-11-17,Reported and closed,12600,0
+PA-24Q1-021,Personal Auto,2024-Q1,2024-11-17,Final payment,5140,-4410
+PA-24Q3-006,Personal Auto,2024-Q3,2024-11-17,Payment,10370,-4850
+PA-24Q4-014,Personal Auto,2024-Q4,2024-11-17,Reported and closed,29410,0
+CP-24Q4-001,Commercial Property,2024-Q4,2024-11-18,Reported,12750,43330
+HO-24Q3-008,Homeowners,2024-Q3,2024-11-18,Final payment,6950,-5500
+PA-24Q4-017,Personal Auto,2024-Q4,2024-11-18,Reported,1040,2870
+HO-23Q4-019,Homeowners,2023-Q4,2024-11-19,Payment,2240,-1670
+HO-24Q2-003,Homeowners,2024-Q2,2024-11-19,Payment,3930,-2990
+PA-24Q4-004,Personal Auto,2024-Q4,2024-11-19,Reported and closed,20630,0
+CP-24Q2-012,Commercial Property,2024-Q2,2024-11-20,Payment,17180,-11280
+HO-24Q1-002,Homeowners,2024-Q1,2024-11-22,Payment,8690,-5970
+HO-24Q4-016,Homeowners,2024-Q4,2024-11-22,Reported,1650,4970
+PA-24Q4-036,Personal Auto,2024-Q4,2024-11-22,Reported,3340,1680
+CP-24Q2-011,Commercial Property,2024-Q2,2024-11-25,Payment,16170,-11660
+PA-24Q2-029,Personal Auto,2024-Q2,2024-11-25,Final payment,1960,-1460
+PA-24Q3-003,Personal Auto,2024-Q3,2024-11-25,Payment,1620,-1070
+PA-24Q4-031,Personal Auto,2024-Q4,2024-11-25,Reported,330,2150
+HO-24Q4-011,Homeowners,2024-Q4,2024-11-26,Reported,11180,12020
+PA-24Q3-011,Personal Auto,2024-Q3,2024-11-26,Payment,1070,-400
+HO-24Q2-016,Homeowners,2024-Q2,2024-12-01,Final payment,6410,-5720
+HO-24Q4-003,Homeowners,2024-Q4,2024-12-03,Reported,3640,10050
+PA-24Q4-013,Personal Auto,2024-Q4,2024-12-03,Reported and closed,8400,0
+PA-24Q4-015,Personal Auto,2024-Q4,2024-12-03,Reported,1730,1400
+PA-24Q2-023,Personal Auto,2024-Q2,2024-12-04,Final payment,9180,-7110
+PA-24Q3-031,Personal Auto,2024-Q3,2024-12-04,Payment,400,-170
+PA-24Q2-012,Personal Auto,2024-Q2,2024-12-05,Payment,560,-270
+PA-24Q3-023,Personal Auto,2024-Q3,2024-12-05,Payment,3730,-1490
+CP-24Q3-010,Commercial Property,2024-Q3,2024-12-06,Payment,9950,-3760
+HO-24Q2-017,Homeowners,2024-Q2,2024-12-06,Payment,4120,-1720
+CP-24Q3-002,Commercial Property,2024-Q3,2024-12-08,Payment,6260,-4120
+PA-24Q2-006,Personal Auto,2024-Q2,2024-12-08,Payment,1260,-1060
+PA-24Q3-007,Personal Auto,2024-Q3,2024-12-08,Payment,1080,-640
+PA-24Q4-034,Personal Auto,2024-Q4,2024-12-08,Reported,3610,6400
+HO-24Q4-004,Homeowners,2024-Q4,2024-12-09,Reported,5480,8530
+HO-24Q4-017,Homeowners,2024-Q4,2024-12-09,Reported and closed,9340,0
+PA-23Q4-009,Personal Auto,2023-Q4,2024-12-09,Payment,390,-260
+PA-24Q3-012,Personal Auto,2024-Q3,2024-12-10,Final payment,8150,-6180
+CP-24Q4-011,Commercial Property,2024-Q4,2024-12-11,Reported,23160,88570
+CP-24Q4-013,Commercial Property,2024-Q4,2024-12-11,Reported,22370,31110
+PA-24Q1-002,Personal Auto,2024-Q1,2024-12-11,Payment,4060,-3060
+PA-24Q4-023,Personal Auto,2024-Q4,2024-12-11,Reported,1490,1370
+HO-24Q2-002,Homeowners,2024-Q2,2024-12-12,Payment,850,-580
+PA-24Q2-004,Personal Auto,2024-Q2,2024-12-12,Final payment,1220,-980
+PA-24Q4-018,Personal Auto,2024-Q4,2024-12-13,Reported,960,3670
+HO-24Q4-006,Homeowners,2024-Q4,2024-12-14,Reported,12650,7240
+PA-24Q3-016,Personal Auto,2024-Q3,2024-12-14,Payment,930,-660
+PA-24Q4-009,Personal Auto,2024-Q4,2024-12-14,Reported,8870,9440
+PA-24Q4-012,Personal Auto,2024-Q4,2024-12-14,Reported and closed,2830,0
+HO-24Q3-006,Homeowners,2024-Q3,2024-12-15,Payment,1450,-880
+CP-24Q3-005,Commercial Property,2024-Q3,2024-12-16,Payment,11130,-3530
+PA-24Q3-027,Personal Auto,2024-Q3,2024-12-16,Final payment,2640,-1970
+CP-24Q2-005,Commercial Property,2024-Q2,2024-12-17,Payment,27800,-15640
+HO-24Q3-017,Homeowners,2024-Q3,2024-12-17,Final payment,25470,-15450
+HO-24Q4-005,Homeowners,2024-Q4,2024-12-17,Reported,940,5730
+HO-24Q3-004,Homeowners,2024-Q3,2024-12-19,Payment,3730,-1550
+PA-23Q4-028,Personal Auto,2023-Q4,2024-12-19,Payment,4170,-3120
+CP-24Q3-008,Commercial Property,2024-Q3,2024-12-20,Payment,37860,-24360
+HO-24Q3-010,Homeowners,2024-Q3,2024-12-20,Payment,16010,-10140
+PA-24Q4-033,Personal Auto,2024-Q4,2024-12-20,Reported,1900,4390
+CP-24Q4-006,Commercial Property,2024-Q4,2024-12-21,Reported,10610,27720
+PA-24Q3-026,Personal Auto,2024-Q3,2024-12-21,Payment,2750,-1130
+CP-24Q2-006,Commercial Property,2024-Q2,2024-12-24,Payment,65440,-49930
+PA-24Q4-008,Personal Auto,2024-Q4,2024-12-25,Reported and closed,11190,0
+PA-24Q4-029,Personal Auto,2024-Q4,2024-12-25,Reported and closed,5390,0
+PA-24Q4-037,Personal Auto,2024-Q4,2024-12-25,Reported,570,2560
+CP-24Q3-001,Commercial Property,2024-Q3,2024-12-26,Reported,4880,52640
+CP-24Q4-003,Commercial Property,2024-Q4,2024-12-26,Reported and closed,56280,0
+CP-24Q1-001,Commercial Property,2024-Q1,2024-12-27,Payment,9610,-4540
+HO-24Q4-008,Homeowners,2024-Q4,2024-12-27,Reported,3320,14920
+PA-24Q3-021,Personal Auto,2024-Q3,2024-12-27,Final payment,5440,-3440
+CP-24Q3-003,Commercial Property,2024-Q3,2024-12-28,Reported,7680,19630
+PA-25Q1-005,Personal Auto,2025-Q1,2025-01-01,Reported and closed,7350,0
+CP-25Q1-009,Commercial Property,2025-Q1,2025-01-02,Reported,16970,18350
+HO-24Q3-006,Homeowners,2024-Q3,2025-01-02,Final payment,1360,-1090
+PA-24Q3-003,Personal Auto,2024-Q3,2025-01-02,Payment,1410,-1070
+PA-24Q4-016,Personal Auto,2024-Q4,2025-01-02,Reported,2780,2420
+PA-25Q1-021,Personal Auto,2025-Q1,2025-01-02,Reported,6580,7410
+PA-25Q1-032,Personal Auto,2025-Q1,2025-01-03,Reported,9330,4420
+CP-24Q4-006,Commercial Property,2024-Q4,2025-01-04,Payment,13500,-5620
+CP-24Q4-012,Commercial Property,2024-Q4,2025-01-05,Payment,3900,-2870
+CP-24Q1-003,Commercial Property,2024-Q1,2025-01-06,Final payment,5260,-4630
+CP-25Q1-006,Commercial Property,2025-Q1,2025-01-06,Reported,1190,24580
+CP-25Q1-008,Commercial Property,2025-Q1,2025-01-06,Reported,4150,55750
+HO-24Q4-004,Homeowners,2024-Q4,2025-01-06,Payment,6370,-3350
+HO-25Q1-013,Homeowners,2025-Q1,2025-01-07,Reported,1970,2330
+PA-25Q1-034,Personal Auto,2025-Q1,2025-01-07,Reported,1590,5030
+PA-24Q4-007,Personal Auto,2024-Q4,2025-01-08,Final payment,4410,-2430
+PA-24Q4-011,Personal Auto,2024-Q4,2025-01-08,Payment,2710,-2100
+CP-24Q4-007,Commercial Property,2024-Q4,2025-01-09,Payment,17370,-10140
+HO-24Q2-003,Homeowners,2024-Q2,2025-01-09,Final payment,4290,-3790
+HO-24Q3-003,Homeowners,2024-Q3,2025-01-09,Final payment,3880,-2500
+HO-24Q4-005,Homeowners,2024-Q4,2025-01-09,Payment,1570,-660
+PA-25Q1-016,Personal Auto,2025-Q1,2025-01-09,Reported,1220,1730
+PA-24Q4-027,Personal Auto,2024-Q4,2025-01-10,Payment,1290,-1020
+PA-25Q1-029,Personal Auto,2025-Q1,2025-01-10,Reported,270,1220
+HO-25Q1-010,Homeowners,2025-Q1,2025-01-11,Reported and closed,8020,0
+PA-23Q4-019,Personal Auto,2023-Q4,2025-01-11,Payment,1710,-1490
+PA-24Q4-037,Personal Auto,2024-Q4,2025-01-11,Payment,530,-390
+CP-25Q1-003,Commercial Property,2025-Q1,2025-01-12,Reported,11490,14230
+HO-25Q1-019,Homeowners,2025-Q1,2025-01-13,Reported,11260,4230
+HO-25Q1-020,Homeowners,2025-Q1,2025-01-13,Reported,100,1720
+PA-25Q1-004,Personal Auto,2025-Q1,2025-01-13,Reported,1710,4090
+HO-25Q1-011,Homeowners,2025-Q1,2025-01-14,Reported,8870,13270
+CP-24Q2-003,Commercial Property,2024-Q2,2025-01-15,Payment,111960,-87140
+HO-24Q4-016,Homeowners,2024-Q4,2025-01-15,Payment,2090,-1190
+PA-24Q2-016,Personal Auto,2024-Q2,2025-01-15,Payment,1790,-1240
+PA-25Q1-019,Personal Auto,2025-Q1,2025-01-15,Reported and closed,36470,0
+HO-25Q1-017,Homeowners,2025-Q1,2025-01-16,Reported,2780,2100
+HO-24Q3-009,Homeowners,2024-Q3,2025-01-17,Payment,1950,-1450
+PA-24Q3-031,Personal Auto,2024-Q3,2025-01-17,Payment,340,-180
+CP-24Q3-003,Commercial Property,2024-Q3,2025-01-18,Payment,13980,-6230
+PA-24Q4-033,Personal Auto,2024-Q4,2025-01-18,Payment,3260,-1400
+HO-24Q2-017,Homeowners,2024-Q2,2025-01-19,Payment,4370,-2490
+PA-24Q4-005,Personal Auto,2024-Q4,2025-01-19,Payment,6890,-2660
+CP-24Q3-002,Commercial Property,2024-Q3,2025-01-20,Final payment,6890,-5750
+CP-24Q4-008,Commercial Property,2024-Q4,2025-01-20,Final payment,46690,-36720
+HO-25Q1-009,Homeowners,2025-Q1,2025-01-20,Reported and closed,4460,0
+PA-24Q3-023,Personal Auto,2024-Q3,2025-01-20,Payment,3310,-1670
+PA-25Q1-011,Personal Auto,2025-Q1,2025-01-20,Reported,1910,6030
+CP-25Q1-001,Commercial Property,2025-Q1,2025-01-21,Reported,7520,11960
+PA-24Q3-026,Personal Auto,2024-Q3,2025-01-23,Final payment,2640,-1850
+HO-24Q4-006,Homeowners,2024-Q4,2025-01-24,Final payment,10350,-7240
+PA-23Q4-028,Personal Auto,2023-Q4,2025-01-24,Final payment,4010,-3500
+PA-24Q4-021,Personal Auto,2024-Q4,2025-01-24,Reported and closed,11930,0
+CP-25Q1-005,Commercial Property,2025-Q1,2025-01-25,Reported,2100,11620
+PA-24Q2-002,Personal Auto,2024-Q2,2025-01-25,Final payment,1370,-1100
+PA-24Q3-006,Personal Auto,2024-Q3,2025-01-25,Final payment,10500,-7720
+CP-25Q1-010,Commercial Property,2025-Q1,2025-01-27,Reported,1100,6250
+HO-24Q4-011,Homeowners,2024-Q4,2025-01-27,Payment,8060,-5840
+HO-25Q1-012,Homeowners,2025-Q1,2025-01-27,Reported and closed,13020,0
+PA-24Q2-006,Personal Auto,2024-Q2,2025-01-27,Final payment,1270,-1170
+CP-24Q4-009,Commercial Property,2024-Q4,2025-02-01,Reported,31960,76790
+PA-25Q1-018,Personal Auto,2025-Q1,2025-02-01,Reported and closed,10060,0
+HO-23Q4-019,Homeowners,2023-Q4,2025-02-02,Payment,2150,-1700
+CP-24Q3-001,Commercial Property,2024-Q3,2025-02-03,Payment,5880,-2940
+HO-25Q1-018,Homeowners,2025-Q1,2025-02-03,Reported and closed,14260,0
+PA-24Q4-031,Personal Auto,2024-Q4,2025-02-03,Payment,470,-120
+CP-24Q4-002,Commercial Property,2024-Q4,2025-02-04,Payment,9750,-5750
+HO-25Q1-002,Homeowners,2025-Q1,2025-02-04,Reported and closed,19130,0
+HO-25Q1-003,Homeowners,2025-Q1,2025-02-04,Reported and closed,50260,0
+PA-24Q4-036,Personal Auto,2024-Q4,2025-02-04,Final payment,2180,-1680
+PA-23Q4-009,Personal Auto,2023-Q4,2025-02-05,Payment,370,-270
+PA-24Q4-009,Personal Auto,2024-Q4,2025-02-06,Final payment,13430,-9440
+CP-24Q3-009,Commercial Property,2024-Q3,2025-02-07,Final payment,6770,-5130
+PA-25Q1-010,Personal Auto,2025-Q1,2025-02-07,Reported,5220,37010
+HO-24Q3-016,Homeowners,2024-Q3,2025-02-08,Payment,830,-220
+PA-24Q3-018,Personal Auto,2024-Q3,2025-02-09,Payment,2750,-1340
+HO-25Q1-016,Homeowners,2025-Q1,2025-02-10,Reported and closed,42850,0
+CP-24Q4-011,Commercial Property,2024-Q4,2025-02-11,Payment,45530,-34410
+CP-24Q4-004,Commercial Property,2024-Q4,2025-02-12,Payment,4930,-1140
+PA-25Q1-001,Personal Auto,2025-Q1,2025-02-12,Reported and closed,20920,0
+HO-24Q3-007,Homeowners,2024-Q3,2025-02-13,Payment,4690,-2810
+PA-24Q4-023,Personal Auto,2024-Q4,2025-02-13,Final payment,1860,-1370
+CP-24Q3-005,Commercial Property,2024-Q3,2025-02-14,Payment,12850,-6180
+HO-25Q1-001,Homeowners,2025-Q1,2025-02-14,Reported and closed,6170,0
+HO-25Q1-005,Homeowners,2025-Q1,2025-02-14,Reported,610,1870
+CP-24Q4-013,Commercial Property,2024-Q4,2025-02-15,Final payment,41410,-31110
+PA-24Q4-002,Personal Auto,2024-Q4,2025-02-15,Payment,5120,-3050
+PA-24Q4-025,Personal Auto,2024-Q4,2025-02-15,Reported,1290,1600
+PA-24Q1-016,Personal Auto,2024-Q1,2025-02-16,Payment,1020,-740
+CP-24Q3-008,Commercial Property,2024-Q3,2025-02-17,Final payment,50210,-41930
+CP-24Q3-010,Commercial Property,2024-Q3,2025-02-17,Payment,8780,-3930
+PA-24Q4-035,Personal Auto,2024-Q4,2025-02-17,Final payment,19720,-12100
+PA-25Q1-014,Personal Auto,2025-Q1,2025-02-17,Reported and closed,14760,0
+PA-24Q4-018,Personal Auto,2024-Q4,2025-02-18,Payment,1060,-770
+CP-24Q2-006,Commercial Property,2024-Q2,2025-02-19,Final payment,75030,-66460
+CP-25Q1-004,Commercial Property,2025-Q1,2025-02-19,Reported,13230,46660
+HO-24Q1-002,Homeowners,2024-Q1,2025-02-19,Final payment,8490,-7150
+PA-25Q1-035,Personal Auto,2025-Q1,2025-02-19,Reported,3660,5750
+PA-25Q1-023,Personal Auto,2025-Q1,2025-02-20,Reported and closed,1160,0
+CP-24Q2-005,Commercial Property,2024-Q2,2025-02-21,Final payment,29180,-22880
+CP-24Q2-010,Commercial Property,2024-Q2,2025-02-21,Payment,9290,-5080
+PA-24Q2-009,Personal Auto,2024-Q2,2025-02-21,Payment,1130,-790
+PA-24Q3-013,Personal Auto,2024-Q3,2025-02-22,Payment,1220,-880
+PA-24Q4-001,Personal Auto,2024-Q4,2025-02-22,Payment,2190,-1460
+HO-24Q4-001,Homeowners,2024-Q4,2025-02-23,Final payment,8130,-5540
+PA-24Q3-016,Personal Auto,2024-Q3,2025-02-23,Payment,830,-620
+PA-25Q1-003,Personal Auto,2025-Q1,2025-02-23,Reported and closed,13490,0
+PA-25Q1-013,Personal Auto,2025-Q1,2025-02-23,Reported,2830,4610
+CP-24Q2-002,Commercial Property,2024-Q2,2025-02-24,Payment,17960,-9500
+PA-25Q1-026,Personal Auto,2025-Q1,2025-02-24,Reported,290,8430
+PA-24Q2-026,Personal Auto,2024-Q2,2025-02-25,Payment,3160,-1880
+PA-24Q4-034,Personal Auto,2024-Q4,2025-02-25,Payment,4720,-2400
+PA-25Q1-007,Personal Auto,2025-Q1,2025-02-25,Reported,3890,4020
+PA-25Q1-009,Personal Auto,2025-Q1,2025-02-25,Reported,2840,1240
+HO-24Q4-010,Homeowners,2024-Q4,2025-02-26,Reported,6860,6760
+HO-24Q4-014,Homeowners,2024-Q4,2025-02-26,Payment,1950,-790
+PA-24Q3-011,Personal Auto,2024-Q3,2025-02-26,Payment,1250,-610
+CP-24Q2-012,Commercial Property,2024-Q2,2025-02-27,Final payment,17830,-14800
+CP-24Q3-006,Commercial Property,2024-Q3,2025-02-27,Final payment,28070,-24360
+CP-25Q1-007,Commercial Property,2025-Q1,2025-02-27,Reported and closed,92650,0
+HO-24Q3-020,Homeowners,2024-Q3,2025-02-27,Payment,1110,-680
+PA-24Q4-030,Personal Auto,2024-Q4,2025-02-27,Reported,900,2780
+PA-25Q1-031,Personal Auto,2025-Q1,2025-02-27,Reported and closed,9220,0
+CP-24Q1-001,Commercial Property,2024-Q1,2025-02-28,Payment,10050,-6120
+HO-24Q4-007,Homeowners,2024-Q4,2025-02-28,Reported and closed,11680,0
+HO-24Q4-015,Homeowners,2024-Q4,2025-02-28,Final payment,15140,-11010
+HO-25Q1-014,Homeowners,2025-Q1,2025-03-01,Reported,220,2490
+PA-24Q1-002,Personal Auto,2024-Q1,2025-03-01,Payment,4670,-3930
+PA-24Q1-006,Personal Auto,2024-Q1,2025-03-01,Final payment,1410,-1160
+CP-24Q4-005,Commercial Property,2024-Q4,2025-03-03,Final payment,15810,-13290
+HO-25Q1-008,Homeowners,2025-Q1,2025-03-03,Reported and closed,79630,0
+PA-25Q1-015,Personal Auto,2025-Q1,2025-03-04,Reported,5650,4060
+CP-24Q2-011,Commercial Property,2024-Q2,2025-03-05,Final payment,16130,-13880
+HO-24Q3-019,Homeowners,2024-Q3,2025-03-05,Final payment,10220,-8330
+PA-25Q1-036,Personal Auto,2025-Q1,2025-03-06,Reported,5230,7230
+CP-25Q1-002,Commercial Property,2025-Q1,2025-03-07,Reported,20720,38430
+HO-24Q3-004,Homeowners,2024-Q3,2025-03-07,Payment,3410,-1880
+PA-24Q4-019,Personal Auto,2024-Q4,2025-03-07,Payment,3930,-1550
+PA-25Q1-006,Personal Auto,2025-Q1,2025-03-07,Reported,5190,5030
+PA-23Q4-030,Personal Auto,2023-Q4,2025-03-08,Payment,1050,-660
+PA-24Q2-012,Personal Auto,2024-Q2,2025-03-08,Payment,540,-340
+CP-24Q1-007,Commercial Property,2024-Q1,2025-03-10,Final payment,12430,-11280
+PA-24Q2-037,Personal Auto,2024-Q2,2025-03-10,Final payment,1670,-1340
+PA-25Q1-020,Personal Auto,2025-Q1,2025-03-10,Reported and closed,11410,0
+HO-24Q2-002,Homeowners,2024-Q2,2025-03-11,Final payment,880,-740
+HO-24Q4-008,Homeowners,2024-Q4,2025-03-11,Payment,6180,-2200
+CP-24Q2-007,Commercial Property,2024-Q2,2025-03-12,Payment,61960,-36690
+CP-24Q4-001,Commercial Property,2024-Q4,2025-03-12,Payment,9590,-6160
+PA-25Q1-022,Personal Auto,2025-Q1,2025-03-12,Reported and closed,3540,0
+PA-25Q1-027,Personal Auto,2025-Q1,2025-03-12,Reported and closed,5710,0
+PA-24Q4-017,Personal Auto,2024-Q4,2025-03-13,Payment,1090,-470
+PA-25Q1-025,Personal Auto,2025-Q1,2025-03-14,Reported and closed,4550,0
+PA-25Q1-033,Personal Auto,2025-Q1,2025-03-14,Reported and closed,11840,0
+HO-25Q1-006,Homeowners,2025-Q1,2025-03-15,Reported,5380,15390
+PA-24Q3-007,Personal Auto,2024-Q3,2025-03-15,Final payment,1240,-1000
+PA-25Q1-012,Personal Auto,2025-Q1,2025-03-15,Reported,1480,1540
+HO-24Q4-019,Homeowners,2024-Q4,2025-03-16,Final payment,4460,-2650
+PA-24Q3-025,Personal Auto,2024-Q3,2025-03-16,Payment,270,-220
+PA-24Q4-006,Personal Auto,2024-Q4,2025-03-16,Reported and closed,1430,0
+HO-24Q4-003,Homeowners,2024-Q4,2025-03-17,Payment,7320,-2880
+PA-25Q1-002,Personal Auto,2025-Q1,2025-03-17,Reported and closed,20130,0
+PA-24Q4-015,Personal Auto,2024-Q4,2025-03-18,Final payment,1870,-1400
+HO-25Q1-015,Homeowners,2025-Q1,2025-03-21,Reported,6930,5820
+PA-25Q1-028,Personal Auto,2025-Q1,2025-03-21,Reported,5740,6570
+PA-25Q1-008,Personal Auto,2025-Q1,2025-03-22,Reported,960,2380
+HO-25Q1-004,Homeowners,2025-Q1,2025-03-23,Reported and closed,7990,0
+PA-25Q1-030,Personal Auto,2025-Q1,2025-03-23,Reported and closed,32100,0
+PA-25Q1-017,Personal Auto,2025-Q1,2025-03-24,Reported and closed,9840,0
+CP-24Q1-002,Commercial Property,2024-Q1,2025-03-27,Payment,3400,-2710
+HO-24Q3-010,Homeowners,2024-Q3,2025-03-27,Final payment,20260,-16780
+HO-24Q3-016,Homeowners,2024-Q3,2025-04-01,Payment,1070,-490
+HO-25Q2-018,Homeowners,2025-Q2,2025-04-01,Reported,2590,2520
+PA-24Q3-023,Personal Auto,2024-Q3,2025-04-01,Payment,3040,-1890
+PA-25Q1-015,Personal Auto,2025-Q1,2025-04-01,Final payment,6640,-4060
+HO-25Q1-005,Homeowners,2025-Q1,2025-04-02,Payment,1140,-660
+HO-25Q2-007,Homeowners,2025-Q2,2025-04-02,Reported,12750,19580
+HO-25Q2-012,Homeowners,2025-Q2,2025-04-03,Reported and closed,5060,0
+HO-25Q2-013,Homeowners,2025-Q2,2025-04-03,Reported and closed,13010,0
+PA-25Q1-006,Personal Auto,2025-Q1,2025-04-03,Final payment,8240,-5030
+HO-25Q2-009,Homeowners,2025-Q2,2025-04-04,Reported and closed,11820,0
+HO-25Q2-024,Homeowners,2025-Q2,2025-04-04,Reported,4810,5210
+PA-25Q2-010,Personal Auto,2025-Q2,2025-04-04,Reported and closed,2840,0
+CP-25Q2-001,Commercial Property,2025-Q2,2025-04-05,Reported,11950,13720
+PA-25Q2-022,Personal Auto,2025-Q2,2025-04-05,Reported and closed,12140,0
+PA-25Q2-008,Personal Auto,2025-Q2,2025-04-06,Reported,3830,5260
+CP-24Q2-002,Commercial Property,2024-Q2,2025-04-08,Payment,18210,-11380
+PA-23Q4-030,Personal Auto,2023-Q4,2025-04-09,Payment,1160,-850
+PA-24Q3-013,Personal Auto,2024-Q3,2025-04-09,Final payment,1190,-1020
+HO-25Q2-015,Homeowners,2025-Q2,2025-04-10,Reported,2050,7370
+HO-25Q2-030,Homeowners,2025-Q2,2025-04-10,Reported and closed,9080,0
+PA-24Q2-026,Personal Auto,2024-Q2,2025-04-11,Final payment,3380,-2710
+HO-24Q3-007,Homeowners,2024-Q3,2025-04-12,Final payment,5640,-4570
+PA-25Q1-013,Personal Auto,2025-Q1,2025-04-13,Payment,2190,-1420
+PA-25Q2-021,Personal Auto,2025-Q2,2025-04-13,Reported and closed,3310,0
+CP-24Q4-009,Commercial Property,2024-Q4,2025-04-15,Payment,26450,-17760
+HO-24Q3-004,Homeowners,2024-Q3,2025-04-15,Payment,3220,-2240
+HO-25Q2-001,Homeowners,2025-Q2,2025-04-15,Reported and closed,8170,0
+PA-23Q4-019,Personal Auto,2023-Q4,2025-04-15,Final payment,1810,-1690
+PA-24Q3-018,Personal Auto,2024-Q3,2025-04-15,Payment,3280,-2090
+PA-25Q2-004,Personal Auto,2025-Q2,2025-04-15,Reported,1110,7690
+PA-25Q2-027,Personal Auto,2025-Q2,2025-04-15,Reported,550,1830
+CP-25Q2-003,Commercial Property,2025-Q2,2025-04-16,Reported,10660,13580
+HO-25Q2-011,Homeowners,2025-Q2,2025-04-16,Reported,1920,4050
+PA-24Q3-016,Personal Auto,2024-Q3,2025-04-16,Payment,770,-600
+CP-25Q2-006,Commercial Property,2025-Q2,2025-04-18,Reported and closed,31160,0
+CP-25Q2-012,Commercial Property,2025-Q2,2025-04-18,Reported and closed,28720,0
+HO-24Q4-008,Homeowners,2024-Q4,2025-04-18,Payment,8080,-4900
+HO-25Q2-004,Homeowners,2025-Q2,2025-04-19,Reported,2820,1960
+PA-25Q1-009,Personal Auto,2025-Q1,2025-04-19,Final payment,1850,-1240
+PA-25Q2-005,Personal Auto,2025-Q2,2025-04-19,Reported and closed,17530,0
+PA-24Q3-025,Personal Auto,2024-Q3,2025-04-20,Final payment,270,-250
+PA-24Q4-011,Personal Auto,2024-Q4,2025-04-20,Final payment,3170,-2830
+PA-25Q1-008,Personal Auto,2025-Q1,2025-04-20,Payment,1710,-770
+CP-24Q2-007,Commercial Property,2024-Q2,2025-04-21,Payment,66280,-48600
+CP-25Q1-010,Commercial Property,2025-Q1,2025-04-22,Payment,1260,-190
+PA-24Q4-033,Personal Auto,2024-Q4,2025-04-22,Final payment,4090,-2990
+PA-25Q1-034,Personal Auto,2025-Q1,2025-04-23,Payment,2900,-1890
+PA-25Q2-007,Personal Auto,2025-Q2,2025-04-23,Reported,3730,17430
+HO-25Q1-015,Homeowners,2025-Q1,2025-04-25,Final payment,7490,-5820
+HO-25Q2-010,Homeowners,2025-Q2,2025-04-25,Reported and closed,17700,0
+PA-25Q2-006,Personal Auto,2025-Q2,2025-04-26,Reported and closed,7650,0
+HO-25Q2-023,Homeowners,2025-Q2,2025-04-27,Reported and closed,5620,0
+PA-24Q1-016,Personal Auto,2024-Q1,2025-04-27,Payment,1160,-950
+PA-25Q2-020,Personal Auto,2025-Q2,2025-04-27,Reported,2660,1750
+HO-24Q3-020,Homeowners,2024-Q3,2025-04-28,Final payment,1330,-1090
+PA-25Q2-013,Personal Auto,2025-Q2,2025-04-28,Reported and closed,3430,0
+HO-24Q4-011,Homeowners,2024-Q4,2025-05-01,Final payment,7190,-6180
+PA-24Q4-030,Personal Auto,2024-Q4,2025-05-01,Payment,1800,-890
+PA-25Q1-032,Personal Auto,2025-Q1,2025-05-01,Final payment,7900,-4420
+CP-25Q1-004,Commercial Property,2025-Q1,2025-05-02,Payment,17410,-5010
+HO-24Q3-009,Homeowners,2024-Q3,2025-05-04,Payment,2110,-1700
+HO-25Q1-017,Homeowners,2025-Q1,2025-05-04,Final payment,2620,-2100
+PA-24Q4-031,Personal Auto,2024-Q4,2025-05-04,Payment,530,-210
+CP-25Q2-009,Commercial Property,2025-Q2,2025-05-06,Reported,6540,48710
+HO-25Q2-033,Homeowners,2025-Q2,2025-05-06,Reported,8590,26470
+PA-25Q2-030,Personal Auto,2025-Q2,2025-05-06,Reported,1020,2980
+PA-25Q1-035,Personal Auto,2025-Q1,2025-05-07,Payment,3880,-2490
+HO-24Q4-014,Homeowners,2024-Q4,2025-05-08,Payment,2560,-1630
+CP-24Q4-006,Commercial Property,2024-Q4,2025-05-09,Payment,14850,-9230
+HO-24Q4-004,Homeowners,2024-Q4,2025-05-09,Final payment,6750,-5180
+HO-25Q2-003,Homeowners,2025-Q2,2025-05-09,Reported and closed,48560,0
+PA-24Q4-018,Personal Auto,2024-Q4,2025-05-09,Payment,1090,-870
+HO-25Q2-016,Homeowners,2025-Q2,2025-05-10,Reported,570,4840
+PA-25Q2-033,Personal Auto,2025-Q2,2025-05-10,Reported and closed,7080,0
+CP-25Q1-005,Commercial Property,2025-Q1,2025-05-11,Payment,4080,-2110
+CP-25Q2-007,Commercial Property,2025-Q2,2025-05-11,Reported,11340,36740
+CP-25Q1-003,Commercial Property,2025-Q1,2025-05-12,Payment,7410,-2700
+HO-25Q2-032,Homeowners,2025-Q2,2025-05-12,Reported,5050,10360
+HO-25Q2-034,Homeowners,2025-Q2,2025-05-12,Reported,5700,2350
+PA-25Q1-026,Personal Auto,2025-Q1,2025-05-12,Payment,580,-220
+PA-25Q2-025,Personal Auto,2025-Q2,2025-05-12,Reported and closed,82920,0
+CP-24Q2-003,Commercial Property,2024-Q2,2025-05-13,Payment,111210,-94750
+CP-24Q4-007,Commercial Property,2024-Q4,2025-05-13,Final payment,19400,-15470
+HO-25Q2-005,Homeowners,2025-Q2,2025-05-13,Reported and closed,3530,0
+PA-24Q3-031,Personal Auto,2024-Q3,2025-05-13,Payment,310,-200
+PA-25Q2-026,Personal Auto,2025-Q2,2025-05-13,Reported,3620,3200
+HO-25Q2-022,Homeowners,2025-Q2,2025-05-14,Reported,7020,9700
+PA-25Q1-012,Personal Auto,2025-Q1,2025-05-16,Payment,1100,-730
+PA-25Q2-024,Personal Auto,2025-Q2,2025-05-16,Reported,420,450
+CP-24Q4-001,Commercial Property,2024-Q4,2025-05-18,Payment,8670,-5930
+CP-25Q1-001,Commercial Property,2025-Q1,2025-05-18,Final payment,14420,-11960
+HO-25Q2-031,Homeowners,2025-Q2,2025-05-18,Reported and closed,5930,0
+PA-24Q2-016,Personal Auto,2024-Q2,2025-05-18,Final payment,1960,-1670
+PA-25Q1-024,Personal Auto,2025-Q1,2025-05-19,Reported,2060,4010
+HO-25Q1-006,Homeowners,2025-Q1,2025-05-20,Payment,9220,-5810
+PA-25Q1-016,Personal Auto,2025-Q1,2025-05-20,Final payment,2280,-1730
+PA-25Q1-036,Personal Auto,2025-Q1,2025-05-20,Final payment,9680,-7230
+PA-25Q2-002,Personal Auto,2025-Q2,2025-05-20,Reported and closed,6420,0
+CP-25Q2-008,Commercial Property,2025-Q2,2025-05-21,Reported and closed,87300,0
+HO-25Q2-006,Homeowners,2025-Q2,2025-05-22,Reported and closed,8300,0
+PA-24Q3-011,Personal Auto,2024-Q3,2025-05-23,Payment,1370,-810
+PA-24Q1-002,Personal Auto,2024-Q1,2025-05-24,Final payment,5230,-4830
+CP-25Q1-008,Commercial Property,2025-Q1,2025-05-25,Payment,7860,-2790
+CP-24Q3-001,Commercial Property,2024-Q3,2025-05-26,Payment,6320,-3560
+PA-23Q4-009,Personal Auto,2023-Q4,2025-05-26,Payment,350,-280
+CP-24Q3-003,Commercial Property,2024-Q3,2025-05-27,Final payment,18070,-13400
+HO-25Q1-007,Homeowners,2025-Q1,2025-05-27,Reported and closed,8130,0
+HO-25Q2-014,Homeowners,2025-Q2,2025-05-27,Reported and closed,14050,0
+HO-25Q2-021,Homeowners,2025-Q2,2025-05-27,Reported,1830,4100
+HO-25Q2-035,Homeowners,2025-Q2,2025-05-28,Reported,5080,12400
+PA-25Q2-031,Personal Auto,2025-Q2,2025-06-01,Reported,860,3720
+CP-24Q3-010,Commercial Property,2024-Q3,2025-06-02,Payment,8090,-4280
+PA-25Q2-019,Personal Auto,2025-Q2,2025-06-05,Reported,2100,1670
+CP-24Q4-011,Commercial Property,2024-Q4,2025-06-06,Final payment,61030,-54160
+CP-24Q4-012,Commercial Property,2024-Q4,2025-06-06,Payment,3750,-3090
+PA-25Q2-018,Personal Auto,2025-Q2,2025-06-06,Reported,2110,2870
+HO-24Q4-005,Homeowners,2024-Q4,2025-06-07,Payment,1970,-1180
+HO-24Q4-016,Homeowners,2024-Q4,2025-06-07,Payment,2310,-1660
+PA-24Q4-017,Personal Auto,2024-Q4,2025-06-07,Payment,1110,-630
+PA-25Q2-015,Personal Auto,2025-Q2,2025-06-07,Reported,8440,21880
+PA-24Q4-034,Personal Auto,2024-Q4,2025-06-08,Final payment,5250,-4000
+PA-25Q2-003,Personal Auto,2025-Q2,2025-06-08,Reported and closed,7540,0
+HO-25Q1-019,Homeowners,2025-Q1,2025-06-09,Final payment,7450,-4230
+CP-24Q4-004,Commercial Property,2024-Q4,2025-06-10,Payment,5940,-2540
+PA-24Q4-002,Personal Auto,2024-Q4,2025-06-10,Final payment,5660,-4550
+PA-24Q4-027,Personal Auto,2024-Q4,2025-06-10,Final payment,1190,-1070
+CP-25Q1-002,Commercial Property,2025-Q1,2025-06-11,Payment,16930,-12150
+HO-23Q4-019,Homeowners,2023-Q4,2025-06-11,Payment,2060,-1740
+HO-25Q1-011,Homeowners,2025-Q1,2025-06-11,Final payment,16850,-13270
+PA-25Q1-028,Personal Auto,2025-Q1,2025-06-11,Final payment,11470,-6570
+HO-25Q1-013,Homeowners,2025-Q1,2025-06-12,Final payment,3760,-2330
+CP-25Q1-006,Commercial Property,2025-Q1,2025-06-13,Payment,1870,-1080
+HO-25Q1-020,Homeowners,2025-Q1,2025-06-13,Payment,210,-130
+HO-25Q2-028,Homeowners,2025-Q2,2025-06-13,Reported and closed,6880,0
+CP-25Q1-009,Commercial Property,2025-Q1,2025-06-14,Payment,12360,-8890
+CP-24Q2-010,Commercial Property,2024-Q2,2025-06-15,Payment,10480,-7420
+HO-24Q4-003,Homeowners,2024-Q4,2025-06-15,Final payment,9930,-7170
+PA-25Q1-004,Personal Auto,2025-Q1,2025-06-15,Payment,2240,-660
+PA-25Q1-021,Personal Auto,2025-Q1,2025-06-15,Payment,5560,-3280
+HO-24Q2-017,Homeowners,2024-Q2,2025-06-16,Payment,4560,-3270
+HO-25Q2-008,Homeowners,2025-Q2,2025-06-16,Reported and closed,21990,0
+PA-24Q4-025,Personal Auto,2024-Q4,2025-06-17,Payment,820,-530
+PA-25Q1-029,Personal Auto,2025-Q1,2025-06-17,Payment,360,-100
+PA-25Q2-016,Personal Auto,2025-Q2,2025-06-17,Reported,1570,3020
+PA-24Q2-009,Personal Auto,2024-Q2,2025-06-18,Payment,1220,-980
+PA-25Q2-017,Personal Auto,2025-Q2,2025-06-18,Reported,4310,2140
+CP-24Q3-005,Commercial Property,2024-Q3,2025-06-19,Payment,14120,-8780
+CP-25Q2-010,Commercial Property,2025-Q2,2025-06-19,Reported,25910,22540
+PA-24Q4-005,Personal Auto,2024-Q4,2025-06-19,Final payment,8640,-6140
+PA-24Q4-016,Personal Auto,2024-Q4,2025-06-19,Final payment,3590,-2420
+CP-25Q2-004,Commercial Property,2025-Q2,2025-06-20,Reported,8660,20750
+CP-25Q2-011,Commercial Property,2025-Q2,2025-06-20,Reported,1830,4210
+PA-24Q4-037,Personal Auto,2024-Q4,2025-06-20,Payment,520,-400
+CP-24Q1-002,Commercial Property,2024-Q1,2025-06-21,Payment,3210,-2650
+HO-25Q2-026,Homeowners,2025-Q2,2025-06-21,Reported and closed,5630,0
+PA-24Q4-001,Personal Auto,2024-Q4,2025-06-22,Final payment,2130,-1770
+HO-25Q1-014,Homeowners,2025-Q1,2025-06-23,Payment,380,-160
+PA-25Q2-014,Personal Auto,2025-Q2,2025-06-23,Reported,1650,2990
+HO-24Q4-010,Homeowners,2024-Q4,2025-06-24,Final payment,8340,-6760
+HO-25Q2-025,Homeowners,2025-Q2,2025-06-24,Reported and closed,6260,0
+CP-24Q4-002,Commercial Property,2024-Q4,2025-06-25,Final payment,11970,-9640
+HO-25Q2-017,Homeowners,2025-Q2,2025-06-25,Reported and closed,6010,0
+PA-25Q1-007,Personal Auto,2025-Q1,2025-06-25,Final payment,5460,-4020
+PA-25Q1-011,Personal Auto,2025-Q1,2025-06-25,Payment,3190,-2480
+PA-25Q2-012,Personal Auto,2025-Q2,2025-06-25,Reported and closed,31920,0
+CP-24Q1-001,Commercial Property,2024-Q1,2025-06-26,Payment,10410,-7720
+PA-25Q2-029,Personal Auto,2025-Q2,2025-06-26,Reported,2590,5380
+CP-25Q2-002,Commercial Property,2025-Q2,2025-06-27,Reported,8120,4950
+PA-24Q2-012,Personal Auto,2024-Q2,2025-06-27,Final payment,520,-430
+PA-24Q4-019,Personal Auto,2024-Q4,2025-06-27,Final payment,5110,-3670
+PA-25Q1-010,Personal Auto,2025-Q1,2025-06-27,Payment,7440,-4660
+PA-24Q3-003,Personal Auto,2024-Q3,2025-06-28,Final payment,1280,-1130
+PA-25Q2-032,Personal Auto,2025-Q2,2025-06-28,Reported and closed,7380,0
+PA-25Q3-011,Personal Auto,2025-Q3,2025-07-01,Reported,880,8250
+PA-25Q3-033,Personal Auto,2025-Q3,2025-07-01,Reported and closed,15020,0
+PA-25Q3-036,Personal Auto,2025-Q3,2025-07-02,Reported and closed,9700,0
+PA-25Q2-035,Personal Auto,2025-Q2,2025-07-03,Reported and closed,24180,0
+CP-25Q2-002,Commercial Property,2025-Q2,2025-07-04,Final payment,8440,-4950
+HO-24Q3-004,Homeowners,2024-Q3,2025-07-04,Final payment,3090,-2620
+PA-25Q3-007,Personal Auto,2025-Q3,2025-07-04,Reported,4040,15430
+PA-25Q2-018,Personal Auto,2025-Q2,2025-07-05,Payment,1810,-630
+CP-24Q4-006,Commercial Property,2024-Q4,2025-07-06,Final payment,15810,-12870
+PA-24Q4-037,Personal Auto,2024-Q4,2025-07-06,Payment,500,-410
+PA-25Q3-025,Personal Auto,2025-Q3,2025-07-06,Reported and closed,1730,0
+PA-25Q2-001,Personal Auto,2025-Q2,2025-07-07,Reported and closed,2860,0
+PA-25Q1-004,Personal Auto,2025-Q1,2025-07-08,Payment,2480,-1360
+PA-25Q3-019,Personal Auto,2025-Q3,2025-07-08,Reported and closed,36000,0
+CP-24Q2-002,Commercial Property,2024-Q2,2025-07-09,Payment,18400,-13230
+CP-25Q1-003,Commercial Property,2025-Q1,2025-07-09,Payment,6390,-3220
+PA-25Q2-007,Personal Auto,2025-Q2,2025-07-09,Payment,4800,-3170
+PA-25Q3-003,Personal Auto,2025-Q3,2025-07-09,Reported and closed,10670,0
+CP-24Q4-001,Commercial Property,2024-Q4,2025-07-10,Payment,8120,-5940
+HO-25Q2-019,Homeowners,2025-Q2,2025-07-10,Reported,6430,4150
+PA-24Q4-031,Personal Auto,2024-Q4,2025-07-10,Payment,570,-300
+PA-23Q4-009,Personal Auto,2023-Q4,2025-07-11,Final payment,350,-320
+PA-25Q3-030,Personal Auto,2025-Q3,2025-07-11,Reported,730,3030
+PA-25Q3-037,Personal Auto,2025-Q3,2025-07-11,Reported,790,2260
+HO-25Q3-010,Homeowners,2025-Q3,2025-07-12,Reported and closed,11910,0
+PA-25Q1-026,Personal Auto,2025-Q1,2025-07-12,Payment,780,-420
+CP-25Q1-005,Commercial Property,2025-Q1,2025-07-13,Payment,5440,-3850
+CP-25Q2-011,Commercial Property,2025-Q2,2025-07-13,Payment,1400,-710
+CP-25Q3-001,Commercial Property,2025-Q3,2025-07-13,Reported,4090,5260
+HO-25Q2-007,Homeowners,2025-Q2,2025-07-13,Payment,12140,-9130
+HO-25Q2-022,Homeowners,2025-Q2,2025-07-13,Final payment,12680,-9700
+HO-25Q3-009,Homeowners,2025-Q3,2025-07-13,Reported and closed,17040,0
+PA-25Q3-005,Personal Auto,2025-Q3,2025-07-15,Reported and closed,7920,0
+PA-25Q2-029,Personal Auto,2025-Q2,2025-07-16,Payment,3290,-2290
+CP-25Q3-013,Commercial Property,2025-Q3,2025-07-17,Reported,15810,41090
+PA-24Q3-023,Personal Auto,2024-Q3,2025-07-17,Payment,2870,-2130
+PA-25Q3-023,Personal Auto,2025-Q3,2025-07-17,Reported and closed,27430,0
+CP-25Q2-007,Commercial Property,2025-Q2,2025-07-18,Payment,22950,-12220
+HO-25Q1-006,Homeowners,2025-Q1,2025-07-18,Final payment,11600,-9580
+HO-25Q2-011,Homeowners,2025-Q2,2025-07-18,Payment,1320,-780
+HO-25Q3-005,Homeowners,2025-Q3,2025-07-18,Reported,3700,12190
+CP-25Q3-005,Commercial Property,2025-Q3,2025-07-20,Reported,4420,17420
+HO-25Q2-015,Homeowners,2025-Q2,2025-07-20,Payment,2430,-1200
+CP-25Q1-008,Commercial Property,2025-Q1,2025-07-21,Payment,10360,-5420
+HO-25Q2-029,Homeowners,2025-Q2,2025-07-21,Reported and closed,37900,0
+PA-25Q3-004,Personal Auto,2025-Q3,2025-07-21,Reported and closed,12340,0
+HO-25Q2-034,Homeowners,2025-Q2,2025-07-23,Final payment,3850,-2350
+HO-25Q3-019,Homeowners,2025-Q3,2025-07-23,Reported,370,950
+PA-25Q2-020,Personal Auto,2025-Q2,2025-07-23,Final payment,2780,-1750
+CP-25Q3-012,Commercial Property,2025-Q3,2025-07-24,Reported and closed,4940,0
+PA-25Q3-035,Personal Auto,2025-Q3,2025-07-25,Reported,1800,3750
+CP-24Q2-010,Commercial Property,2024-Q2,2025-07-26,Final payment,11550,-9900
+HO-25Q2-016,Homeowners,2025-Q2,2025-07-26,Payment,810,-220
+HO-25Q3-001,Homeowners,2025-Q3,2025-07-26,Reported,1420,2760
+PA-25Q1-013,Personal Auto,2025-Q1,2025-07-27,Payment,2000,-1530
+HO-25Q1-020,Homeowners,2025-Q1,2025-07-28,Payment,270,-200
+HO-25Q2-033,Homeowners,2025-Q2,2025-07-28,Payment,15190,-10130
+HO-25Q3-004,Homeowners,2025-Q3,2025-08-01,Reported,2160,1260
+PA-25Q3-010,Personal Auto,2025-Q3,2025-08-02,Reported and closed,1170,0
+PA-25Q3-031,Personal Auto,2025-Q3,2025-08-02,Reported and closed,8040,0
+HO-24Q4-008,Homeowners,2024-Q4,2025-08-03,Final payment,9630,-7820
+HO-25Q3-003,Homeowners,2025-Q3,2025-08-03,Reported,2380,3710
+CP-25Q1-002,Commercial Property,2025-Q1,2025-08-05,Payment,15750,-12720
+CP-25Q3-004,Commercial Property,2025-Q3,2025-08-05,Reported,19400,11490
+PA-25Q3-018,Personal Auto,2025-Q3,2025-08-05,Reported,2120,4420
+HO-25Q3-014,Homeowners,2025-Q3,2025-08-06,Reported,1430,3430
+PA-25Q3-020,Personal Auto,2025-Q3,2025-08-06,Reported and closed,3870,0
+HO-25Q3-002,Homeowners,2025-Q3,2025-08-07,Reported,3950,6760
+PA-25Q2-027,Personal Auto,2025-Q2,2025-08-08,Payment,530,-270
+PA-24Q2-009,Personal Auto,2024-Q2,2025-08-09,Final payment,1300,-1170
+CP-24Q1-002,Commercial Property,2024-Q1,2025-08-10,Payment,3060,-2610
+PA-25Q3-027,Personal Auto,2025-Q3,2025-08-10,Reported and closed,32580,0
+HO-25Q3-008,Homeowners,2025-Q3,2025-08-11,Reported,3580,4230
+PA-25Q3-028,Personal Auto,2025-Q3,2025-08-11,Reported,1370,3620
+CP-25Q2-004,Commercial Property,2025-Q2,2025-08-12,Payment,14160,-7330
+PA-24Q1-016,Personal Auto,2024-Q1,2025-08-13,Final payment,1280,-1170
+PA-25Q2-034,Personal Auto,2025-Q2,2025-08-13,Reported,20,330
+PA-25Q3-016,Personal Auto,2025-Q3,2025-08-13,Reported and closed,56050,0
+PA-25Q3-029,Personal Auto,2025-Q3,2025-08-13,Reported,5210,12740
+HO-25Q3-006,Homeowners,2025-Q3,2025-08-14,Reported and closed,16260,0
+PA-25Q2-015,Personal Auto,2025-Q2,2025-08-14,Payment,13220,-8600
+CP-24Q3-001,Commercial Property,2024-Q3,2025-08-15,Payment,6630,-4100
+PA-23Q4-030,Personal Auto,2023-Q4,2025-08-15,Payment,1260,-1040
+PA-25Q3-017,Personal Auto,2025-Q3,2025-08-15,Reported,670,8230
+PA-25Q3-034,Personal Auto,2025-Q3,2025-08-15,Reported and closed,5810,0
+PA-25Q3-009,Personal Auto,2025-Q3,2025-08-16,Reported,7240,8880
+CP-25Q1-006,Commercial Property,2025-Q1,2025-08-17,Payment,2260,-1470
+HO-25Q3-015,Homeowners,2025-Q3,2025-08-17,Reported and closed,33340,0
+PA-25Q2-011,Personal Auto,2025-Q2,2025-08-17,Reported,2930,5210
+CP-24Q3-005,Commercial Property,2024-Q3,2025-08-18,Payment,15140,-11400
+CP-24Q3-010,Commercial Property,2024-Q3,2025-08-18,Payment,7630,-4700
+HO-25Q3-007,Homeowners,2025-Q3,2025-08-18,Reported and closed,17910,0
+PA-25Q1-010,Personal Auto,2025-Q1,2025-08-18,Payment,8580,-6140
+PA-25Q3-026,Personal Auto,2025-Q3,2025-08-18,Reported,510,1050
+HO-25Q2-027,Homeowners,2025-Q2,2025-08-19,Reported,12640,6960
+PA-25Q3-002,Personal Auto,2025-Q3,2025-08-19,Reported,1670,3290
+PA-25Q3-024,Personal Auto,2025-Q3,2025-08-19,Reported,13770,19530
+PA-25Q1-011,Personal Auto,2025-Q1,2025-08-21,Final payment,3960,-3550
+HO-24Q3-016,Homeowners,2024-Q3,2025-08-22,Payment,1250,-770
+HO-25Q2-021,Homeowners,2025-Q2,2025-08-22,Payment,1900,-1060
+PA-25Q2-028,Personal Auto,2025-Q2,2025-08-22,Reported,4420,15890
+PA-25Q1-021,Personal Auto,2025-Q1,2025-08-23,Final payment,5220,-4130
+PA-25Q1-034,Personal Auto,2025-Q1,2025-08-23,Final payment,3750,-3140
+PA-25Q2-014,Personal Auto,2025-Q2,2025-08-23,Payment,1800,-1360
+CP-24Q4-009,Commercial Property,2024-Q4,2025-08-24,Payment,24700,-18500
+PA-24Q3-016,Personal Auto,2024-Q3,2025-08-24,Payment,730,-600
+PA-25Q1-024,Personal Auto,2025-Q1,2025-08-24,Payment,2730,-1590
+PA-25Q2-016,Personal Auto,2025-Q2,2025-08-24,Payment,1270,-990
+CP-24Q4-004,Commercial Property,2024-Q4,2025-08-25,Payment,6690,-3930
+CP-25Q2-003,Commercial Property,2025-Q2,2025-08-26,Payment,7940,-3650
+HO-25Q3-011,Homeowners,2025-Q3,2025-08-27,Reported,4000,3520
+CP-25Q2-001,Commercial Property,2025-Q2,2025-08-28,Final payment,18380,-13720
+HO-25Q3-018,Homeowners,2025-Q3,2025-08-28,Reported and closed,7440,0
+PA-25Q2-030,Personal Auto,2025-Q2,2025-08-28,Payment,1620,-1230
+CP-25Q3-003,Commercial Property,2025-Q3,2025-09-01,Reported,34460,15040
+CP-25Q3-006,Commercial Property,2025-Q3,2025-09-01,Reported,34350,32580
+PA-24Q3-011,Personal Auto,2024-Q3,2025-09-01,Payment,1470,-1000
+PA-24Q3-018,Personal Auto,2024-Q3,2025-09-01,Payment,3750,-2880
+HO-24Q2-017,Homeowners,2024-Q2,2025-09-02,Final payment,4730,-4070
+HO-25Q3-012,Homeowners,2025-Q3,2025-09-02,Reported and closed,24510,0
+PA-25Q2-008,Personal Auto,2025-Q2,2025-09-02,Final payment,6660,-5260
+PA-25Q1-035,Personal Auto,2025-Q1,2025-09-03,Final payment,3970,-3260
+CP-24Q4-012,Commercial Property,2024-Q4,2025-09-04,Final payment,3660,-3330
+PA-25Q1-012,Personal Auto,2025-Q1,2025-09-04,Final payment,980,-810
+CP-24Q1-001,Commercial Property,2024-Q1,2025-09-05,Final payment,10720,-9350
+CP-25Q2-010,Commercial Property,2025-Q2,2025-09-05,Final payment,34370,-22540
+HO-25Q2-018,Homeowners,2025-Q2,2025-09-05,Final payment,3130,-2520
+PA-25Q2-009,Personal Auto,2025-Q2,2025-09-05,Reported,12230,15420
+PA-25Q3-008,Personal Auto,2025-Q3,2025-09-05,Reported and closed,12950,0
+PA-25Q3-014,Personal Auto,2025-Q3,2025-09-06,Reported,1120,2210
+PA-24Q3-031,Personal Auto,2024-Q3,2025-09-07,Payment,280,-210
+PA-25Q2-017,Personal Auto,2025-Q2,2025-09-07,Final payment,2750,-2140
+CP-25Q3-009,Commercial Property,2025-Q3,2025-09-08,Reported,7210,41680
+PA-25Q2-031,Personal Auto,2025-Q2,2025-09-08,Payment,1600,-520
+PA-25Q3-015,Personal Auto,2025-Q3,2025-09-08,Reported,4360,4440
+CP-25Q3-008,Commercial Property,2025-Q3,2025-09-10,Reported,36850,18020
+HO-24Q4-005,Homeowners,2024-Q4,2025-09-10,Payment,2260,-1680
+HO-25Q2-004,Homeowners,2025-Q2,2025-09-10,Final payment,2880,-1960
+PA-24Q4-030,Personal Auto,2024-Q4,2025-09-10,Final payment,2460,-1890
+PA-25Q2-019,Personal Auto,2025-Q2,2025-09-10,Final payment,2360,-1670
+PA-25Q1-029,Personal Auto,2025-Q1,2025-09-11,Payment,390,-170
+CP-25Q1-004,Commercial Property,2025-Q1,2025-09-12,Payment,19430,-9430
+CP-25Q2-005,Commercial Property,2025-Q2,2025-09-12,Reported,38350,121060
+HO-23Q4-019,Homeowners,2023-Q4,2025-09-12,Payment,1990,-1780
+HO-25Q3-013,Homeowners,2025-Q3,2025-09-12,Reported,12470,28250
+PA-25Q3-001,Personal Auto,2025-Q3,2025-09-12,Reported,4050,2940
+CP-24Q2-007,Commercial Property,2024-Q2,2025-09-13,Final payment,69700,-60520
+CP-25Q1-010,Commercial Property,2025-Q1,2025-09-15,Payment,1330,-370
+HO-24Q4-014,Homeowners,2024-Q4,2025-09-15,Final payment,3080,-2550
+HO-25Q2-024,Homeowners,2025-Q2,2025-09-15,Final payment,6160,-5210
+PA-25Q2-023,Personal Auto,2025-Q2,2025-09-15,Reported and closed,22030,0
+PA-25Q2-024,Personal Auto,2025-Q2,2025-09-15,Final payment,660,-450
+PA-25Q3-013,Personal Auto,2025-Q3,2025-09-15,Reported and closed,5150,0
+HO-24Q3-009,Homeowners,2024-Q3,2025-09-16,Payment,2250,-1920
+PA-24Q4-017,Personal Auto,2024-Q4,2025-09-16,Payment,1120,-800
+CP-25Q2-009,Commercial Property,2025-Q2,2025-09-17,Payment,11830,-6050
+PA-25Q3-021,Personal Auto,2025-Q3,2025-09-17,Reported and closed,9360,0
+HO-25Q1-014,Homeowners,2025-Q1,2025-09-18,Payment,480,-280
+PA-25Q1-008,Personal Auto,2025-Q1,2025-09-18,Final payment,2180,-1610
+PA-24Q4-025,Personal Auto,2024-Q4,2025-09-19,Payment,690,-520
+CP-24Q2-003,Commercial Property,2024-Q2,2025-09-20,Final payment,110610,-102410
+HO-25Q1-005,Homeowners,2025-Q1,2025-09-20,Final payment,1500,-1210
+HO-25Q2-035,Homeowners,2025-Q2,2025-09-20,Payment,6080,-2650
+HO-25Q3-017,Homeowners,2025-Q3,2025-09-20,Reported,15290,5860
+CP-25Q1-009,Commercial Property,2025-Q1,2025-09-21,Final payment,11060,-9460
+HO-25Q2-020,Homeowners,2025-Q2,2025-09-21,Reported and closed,8790,0
+HO-25Q2-032,Homeowners,2025-Q2,2025-09-21,Payment,8350,-3090
+HO-25Q2-002,Homeowners,2025-Q2,2025-09-22,Reported and closed,50270,0
+HO-25Q3-016,Homeowners,2025-Q3,2025-09-22,Reported,4390,30960
+PA-25Q3-032,Personal Auto,2025-Q3,2025-09-22,Reported and closed,12000,0
+CP-25Q3-010,Commercial Property,2025-Q3,2025-09-23,Reported and closed,69270,0
+PA-25Q3-006,Personal Auto,2025-Q3,2025-09-23,Reported,290,2960
+PA-25Q2-004,Personal Auto,2025-Q2,2025-09-24,Payment,1910,-1020
+PA-24Q4-018,Personal Auto,2024-Q4,2025-09-25,Payment,1120,-970
+HO-24Q4-016,Homeowners,2024-Q4,2025-09-27,Final payment,2460,-2120
+PA-25Q2-026,Personal Auto,2025-Q2,2025-09-27,Final payment,5100,-3200
+CP-25Q3-006,Commercial Property,2025-Q3,2025-10-02,Final payment,43770,-32580
+HO-25Q4-001,Homeowners,2025-Q4,2025-10-02,Reported,1890,2190
+HO-25Q4-018,Homeowners,2025-Q4,2025-10-02,Reported,9360,7840
+PA-25Q2-018,Personal Auto,2025-Q2,2025-10-02,Payment,1710,-960
+PA-25Q4-009,Personal Auto,2025-Q4,2025-10-02,Reported,2070,1410
+PA-25Q4-024,Personal Auto,2025-Q4,2025-10-02,Reported and closed,5640,0
+PA-25Q4-034,Personal Auto,2025-Q4,2025-10-02,Reported and closed,6630,0
+HO-25Q4-005,Homeowners,2025-Q4,2025-10-03,Reported,6970,7200
+PA-25Q2-030,Personal Auto,2025-Q2,2025-10-03,Final payment,1980,-1750
+HO-25Q3-017,Homeowners,2025-Q3,2025-10-04,Final payment,9600,-5860
+PA-24Q4-025,Personal Auto,2024-Q4,2025-10-04,Final payment,630,-550
+PA-25Q1-024,Personal Auto,2025-Q1,2025-10-04,Final payment,3040,-2420
+CP-25Q3-013,Commercial Property,2025-Q3,2025-10-05,Payment,21900,-6320
+HO-25Q4-003,Homeowners,2025-Q4,2025-10-05,Reported,1240,3990
+PA-25Q1-029,Personal Auto,2025-Q1,2025-10-05,Payment,420,-240
+PA-25Q2-029,Personal Auto,2025-Q2,2025-10-05,Final payment,3620,-3090
+PA-25Q3-024,Personal Auto,2025-Q3,2025-10-05,Payment,11470,-4790
+PA-25Q4-005,Personal Auto,2025-Q4,2025-10-05,Reported,4480,3500
+PA-25Q2-009,Personal Auto,2025-Q2,2025-10-06,Final payment,21200,-15420
+HO-25Q3-019,Homeowners,2025-Q3,2025-10-08,Payment,660,-300
+PA-24Q4-017,Personal Auto,2024-Q4,2025-10-08,Final payment,1130,-970
+PA-25Q2-007,Personal Auto,2025-Q2,2025-10-08,Payment,5310,-4010
+CP-24Q3-005,Commercial Property,2024-Q3,2025-10-09,Final payment,16010,-14060
+CP-25Q1-002,Commercial Property,2025-Q1,2025-10-10,Final payment,15020,-13560
+HO-23Q4-019,Homeowners,2023-Q4,2025-10-10,Final payment,1930,-1830
+PA-25Q2-011,Personal Auto,2025-Q2,2025-10-10,Payment,4100,-1790
+PA-25Q2-016,Personal Auto,2025-Q2,2025-10-10,Payment,1180,-1000
+CP-25Q4-003,Commercial Property,2025-Q4,2025-10-11,Reported,4110,8730
+PA-25Q4-025,Personal Auto,2025-Q4,2025-10-12,Reported and closed,4770,0
+PA-24Q3-016,Personal Auto,2024-Q3,2025-10-13,Payment,690,-590
+PA-25Q3-017,Personal Auto,2025-Q3,2025-10-13,Payment,1130,-700
+HO-25Q2-027,Homeowners,2025-Q2,2025-10-14,Final payment,9330,-6960
+PA-25Q4-014,Personal Auto,2025-Q4,2025-10-14,Reported and closed,11710,0
+PA-25Q3-015,Personal Auto,2025-Q3,2025-10-15,Final payment,7510,-4440
+HO-25Q3-014,Homeowners,2025-Q3,2025-10-16,Payment,2240,-1280
+CP-24Q4-001,Commercial Property,2024-Q4,2025-10-18,Payment,7730,-6050
+CP-25Q1-010,Commercial Property,2025-Q1,2025-10-18,Payment,1390,-530
+PA-24Q4-018,Personal Auto,2024-Q4,2025-10-18,Final payment,1140,-1060
+PA-25Q2-027,Personal Auto,2025-Q2,2025-10-18,Payment,520,-320
+PA-25Q3-006,Personal Auto,2025-Q3,2025-10-18,Payment,340,-230
+CP-25Q3-001,Commercial Property,2025-Q3,2025-10-19,Payment,4000,-2200
+CP-25Q3-011,Commercial Property,2025-Q3,2025-10-19,Reported,20850,41790
+CP-24Q4-004,Commercial Property,2024-Q4,2025-10-20,Payment,7320,-5350
+HO-25Q1-014,Homeowners,2025-Q1,2025-10-21,Payment,540,-360
+HO-25Q3-003,Homeowners,2025-Q3,2025-10-21,Payment,1790,-1150
+HO-25Q2-019,Homeowners,2025-Q2,2025-10-22,Final payment,5710,-4150
+HO-25Q3-011,Homeowners,2025-Q3,2025-10-22,Final payment,5520,-3520
+HO-25Q2-015,Homeowners,2025-Q2,2025-10-23,Payment,2610,-1640
+PA-25Q3-014,Personal Auto,2025-Q3,2025-10-23,Payment,1770,-680
+PA-25Q1-010,Personal Auto,2025-Q1,2025-10-24,Payment,9440,-7480
+HO-25Q3-013,Homeowners,2025-Q3,2025-10-25,Payment,16010,-12470
+PA-25Q4-020,Personal Auto,2025-Q4,2025-10-25,Reported and closed,3180,0
+CP-25Q1-005,Commercial Property,2025-Q1,2025-10-26,Final payment,6570,-5660
+CP-25Q4-009,Commercial Property,2025-Q4,2025-10-26,Reported,5650,38750
+HO-25Q2-032,Homeowners,2025-Q2,2025-10-26,Final payment,10340,-7270
+HO-25Q3-002,Homeowners,2025-Q3,2025-10-26,Payment,3970,-3170
+PA-25Q4-026,Personal Auto,2025-Q4,2025-10-26,Reported and closed,12920,0
+HO-24Q3-009,Homeowners,2024-Q3,2025-10-27,Payment,2350,-2130
+HO-25Q2-016,Homeowners,2025-Q2,2025-10-27,Payment,940,-400
+HO-25Q3-004,Homeowners,2025-Q3,2025-10-28,Final payment,2010,-1260
+PA-24Q3-018,Personal Auto,2024-Q3,2025-11-01,Final payment,4160,-3690
+PA-25Q4-017,Personal Auto,2025-Q4,2025-11-01,Reported,2940,9680
+CP-25Q1-004,Commercial Property,2025-Q1,2025-11-02,Payment,20880,-13850
+HO-24Q3-016,Homeowners,2024-Q3,2025-11-02,Payment,1410,-1070
+HO-25Q1-020,Homeowners,2025-Q1,2025-11-02,Payment,320,-250
+PA-25Q4-018,Personal Auto,2025-Q4,2025-11-02,Reported,4420,1880
+PA-25Q4-029,Personal Auto,2025-Q4,2025-11-04,Reported,2820,3950
+HO-25Q2-011,Homeowners,2025-Q2,2025-11-05,Payment,1160,-770
+CP-24Q4-009,Commercial Property,2024-Q4,2025-11-06,Payment,23620,-19620
+PA-25Q3-035,Personal Auto,2025-Q3,2025-11-06,Payment,2750,-1310
+PA-25Q4-004,Personal Auto,2025-Q4,2025-11-06,Reported,2550,1450
+HO-25Q4-007,Homeowners,2025-Q4,2025-11-07,Reported,3500,4810
+HO-25Q4-008,Homeowners,2025-Q4,2025-11-07,Reported,8280,18140
+PA-25Q4-012,Personal Auto,2025-Q4,2025-11-07,Reported and closed,16010,0
+CP-24Q3-010,Commercial Property,2024-Q3,2025-11-08,Payment,7270,-5160
+HO-25Q3-001,Homeowners,2025-Q3,2025-11-08,Payment,1970,-1030
+PA-24Q4-031,Personal Auto,2024-Q4,2025-11-08,Payment,620,-410
+PA-25Q4-032,Personal Auto,2025-Q4,2025-11-08,Reported,6110,2270
+CP-25Q3-005,Commercial Property,2025-Q3,2025-11-09,Payment,7090,-3380
+CP-25Q4-002,Commercial Property,2025-Q4,2025-11-09,Reported,4300,23250
+HO-25Q4-019,Homeowners,2025-Q4,2025-11-09,Reported and closed,18050,0
+PA-25Q3-002,Personal Auto,2025-Q3,2025-11-10,Payment,1460,-560
+PA-25Q4-023,Personal Auto,2025-Q4,2025-11-10,Reported and closed,4370,0
+CP-25Q4-010,Commercial Property,2025-Q4,2025-11-11,Reported,7740,78350
+HO-25Q4-017,Homeowners,2025-Q4,2025-11-11,Reported,2940,2420
+PA-25Q3-001,Personal Auto,2025-Q3,2025-11-11,Final payment,3910,-2940
+PA-25Q2-004,Personal Auto,2025-Q2,2025-11-13,Payment,2410,-1620
+PA-25Q3-028,Personal Auto,2025-Q3,2025-11-13,Payment,920,-520
+PA-25Q4-028,Personal Auto,2025-Q4,2025-11-13,Reported,710,3990
+HO-25Q4-013,Homeowners,2025-Q4,2025-11-14,Reported and closed,5460,0
+HO-25Q4-020,Homeowners,2025-Q4,2025-11-14,Reported and closed,5400,0
+PA-24Q3-031,Personal Auto,2024-Q3,2025-11-14,Final payment,270,-240
+PA-25Q3-022,Personal Auto,2025-Q3,2025-11-14,Reported,2040,1710
+CP-25Q2-004,Commercial Property,2025-Q2,2025-11-15,Final payment,17390,-13420
+PA-25Q1-013,Personal Auto,2025-Q1,2025-11-16,Final payment,1890,-1660
+CP-24Q1-002,Commercial Property,2024-Q1,2025-11-17,Payment,2920,-2560
+HO-25Q3-008,Homeowners,2025-Q3,2025-11-17,Payment,3270,-1790
+CP-25Q4-005,Commercial Property,2025-Q4,2025-11-18,Reported,8060,24520
+HO-25Q4-012,Homeowners,2025-Q4,2025-11-18,Reported,16760,19670
+PA-25Q4-001,Personal Auto,2025-Q4,2025-11-18,Reported,4240,2350
+HO-25Q3-016,Homeowners,2025-Q3,2025-11-19,Payment,6080,-4220
+PA-25Q3-029,Personal Auto,2025-Q3,2025-11-19,Payment,7490,-5280
+CP-25Q2-007,Commercial Property,2025-Q2,2025-11-20,Final payment,31210,-24520
+PA-25Q3-012,Personal Auto,2025-Q3,2025-11-20,Reported,2300,4830
+PA-25Q2-014,Personal Auto,2025-Q2,2025-11-21,Final payment,1860,-1630
+CP-24Q3-001,Commercial Property,2024-Q3,2025-11-22,Payment,6870,-4610
+PA-25Q3-009,Personal Auto,2025-Q3,2025-11-23,Final payment,12240,-8880
+PA-25Q3-011,Personal Auto,2025-Q3,2025-11-24,Payment,1530,-740
+CP-25Q4-001,Commercial Property,2025-Q4,2025-11-25,Reported,3040,13370
+PA-25Q4-002,Personal Auto,2025-Q4,2025-11-25,Reported and closed,2340,0
+PA-25Q3-037,Personal Auto,2025-Q3,2025-11-26,Payment,1240,-940
+CP-24Q2-002,Commercial Property,2024-Q2,2025-11-27,Payment,18570,-15100
+HO-25Q4-014,Homeowners,2025-Q4,2025-11-28,Reported and closed,4310,0
+PA-25Q3-030,Personal Auto,2025-Q3,2025-11-28,Payment,1130,-690
+PA-25Q4-022,Personal Auto,2025-Q4,2025-11-28,Reported,2580,12970
+HO-24Q4-005,Homeowners,2024-Q4,2025-12-01,Final payment,2530,-2210
+CP-25Q3-004,Commercial Property,2025-Q3,2025-12-02,Final payment,13640,-11490
+HO-25Q2-033,Homeowners,2025-Q2,2025-12-02,Final payment,19360,-16340
+PA-25Q2-028,Personal Auto,2025-Q2,2025-12-02,Payment,8470,-6130
+PA-25Q2-031,Personal Auto,2025-Q2,2025-12-02,Payment,2070,-1220
+PA-25Q2-034,Personal Auto,2025-Q2,2025-12-02,Payment,40,0
+PA-24Q3-023,Personal Auto,2024-Q3,2025-12-03,Final payment,2740,-2380
+PA-25Q4-027,Personal Auto,2025-Q4,2025-12-03,Reported,2910,2360
+CP-25Q1-003,Commercial Property,2025-Q1,2025-12-04,Payment,5810,-3840
+CP-25Q1-008,Commercial Property,2025-Q1,2025-12-04,Payment,12400,-7970
+CP-25Q2-005,Commercial Property,2025-Q2,2025-12-05,Payment,57390,-20410
+CP-25Q2-009,Commercial Property,2025-Q2,2025-12-05,Payment,15260,-10160
+HO-25Q4-015,Homeowners,2025-Q4,2025-12-07,Reported and closed,21360,0
+PA-24Q3-011,Personal Auto,2024-Q3,2025-12-08,Payment,1550,-1180
+PA-25Q4-008,Personal Auto,2025-Q4,2025-12-08,Reported,1040,3720
+HO-25Q4-009,Homeowners,2025-Q4,2025-12-09,Reported and closed,17870,0
+PA-24Q4-037,Personal Auto,2024-Q4,2025-12-09,Payment,510,-440
+PA-25Q4-006,Personal Auto,2025-Q4,2025-12-09,Reported,2480,6780
+CP-25Q1-006,Commercial Property,2025-Q1,2025-12-10,Payment,2550,-1800
+PA-25Q3-018,Personal Auto,2025-Q3,2025-12-10,Payment,2210,-1070
+PA-25Q4-019,Personal Auto,2025-Q4,2025-12-12,Reported and closed,5580,0
+HO-25Q2-021,Homeowners,2025-Q2,2025-12-14,Payment,1940,-1370
+CP-25Q3-007,Commercial Property,2025-Q3,2025-12-15,Reported,10500,14470
+PA-23Q4-030,Personal Auto,2023-Q4,2025-12-15,Final payment,1350,-1230
+PA-25Q4-030,Personal Auto,2025-Q4,2025-12-15,Reported,760,1530
+CP-25Q3-008,Commercial Property,2025-Q3,2025-12-16,Final payment,26430,-18020
+CP-25Q4-007,Commercial Property,2025-Q4,2025-12-16,Reported,9370,8490
+HO-25Q3-005,Homeowners,2025-Q3,2025-12-17,Payment,5020,-2800
+HO-25Q4-010,Homeowners,2025-Q4,2025-12-18,Reported,1560,3190
+PA-25Q2-015,Personal Auto,2025-Q2,2025-12-18,Final payment,15930,-13280
+HO-25Q2-035,Homeowners,2025-Q2,2025-12-19,Payment,6550,-4140
+HO-25Q4-006,Homeowners,2025-Q4,2025-12-19,Reported and closed,1490,0
+HO-25Q4-016,Homeowners,2025-Q4,2025-12-19,Reported,2140,4210
+PA-25Q3-007,Personal Auto,2025-Q3,2025-12-19,Payment,4530,-3090
+PA-25Q4-010,Personal Auto,2025-Q4,2025-12-19,Reported,380,950
+PA-25Q4-016,Personal Auto,2025-Q4,2025-12-19,Reported,1450,6890
+PA-25Q4-021,Personal Auto,2025-Q4,2025-12-19,Reported,2050,2170
+PA-25Q4-033,Personal Auto,2025-Q4,2025-12-19,Reported,2790,1790
+PA-25Q4-035,Personal Auto,2025-Q4,2025-12-19,Reported and closed,3710,0
+CP-25Q2-011,Commercial Property,2025-Q2,2025-12-20,Payment,1280,-770
+CP-25Q4-011,Commercial Property,2025-Q4,2025-12-20,Reported,3740,9030
+HO-25Q4-022,Homeowners,2025-Q4,2025-12-21,Reported,3320,3950
+HO-25Q4-011,Homeowners,2025-Q4,2025-12-22,Reported,23750,47940
+PA-25Q3-026,Personal Auto,2025-Q3,2025-12-22,Payment,450,-320
+CP-25Q3-002,Commercial Property,2025-Q3,2025-12-23,Reported,4920,14040
+PA-25Q1-004,Personal Auto,2025-Q1,2025-12-23,Final payment,2670,-2070
+PA-25Q4-003,Personal Auto,2025-Q4,2025-12-24,Reported,2560,4130
+CP-25Q3-009,Commercial Property,2025-Q3,2025-12-25,Payment,12240,-4070
+PA-25Q4-015,Personal Auto,2025-Q4,2025-12-25,Reported and closed,13270,0
+CP-25Q3-003,Commercial Property,2025-Q3,2025-12-26,Final payment,23170,-15040
+HO-25Q2-007,Homeowners,2025-Q2,2025-12-26,Final payment,11930,-10450
+PA-25Q1-026,Personal Auto,2025-Q1,2025-12-26,Payment,950,-590
+CP-25Q2-003,Commercial Property,2025-Q2,2025-12-27,Payment,7160,-4500
+HO-25Q4-023,Homeowners,2025-Q4,2025-12-27,Reported and closed,4810,0
+HO-25Q3-002,Homeowners,2025-Q3,2026-01-01,Final payment,3990,-3590
+HO-26Q1-021,Homeowners,2026-Q1,2026-01-01,Reported,22380,20880
+PA-25Q2-028,Personal Auto,2025-Q2,2026-01-01,Final payment,11200,-9760
+PA-25Q4-013,Personal Auto,2025-Q4,2026-01-01,Reported,990,5340
+PA-25Q3-006,Personal Auto,2025-Q3,2026-01-02,Payment,370,-260
+PA-25Q4-030,Personal Auto,2025-Q4,2026-01-02,Payment,1220,-480
+PA-25Q4-006,Personal Auto,2025-Q4,2026-01-03,Payment,4460,-2330
+PA-26Q1-018,Personal Auto,2026-Q1,2026-01-03,Reported,990,5830
+HO-26Q1-020,Homeowners,2026-Q1,2026-01-04,Reported and closed,4920,0
+PA-26Q1-021,Personal Auto,2026-Q1,2026-01-04,Reported,20880,28750
+PA-26Q1-028,Personal Auto,2026-Q1,2026-01-04,Reported,5660,4380
+CP-24Q3-010,Commercial Property,2024-Q3,2026-01-05,Payment,6990,-5620
+HO-25Q3-005,Homeowners,2025-Q3,2026-01-05,Payment,5690,-4080
+PA-26Q1-007,Personal Auto,2026-Q1,2026-01-05,Reported,5870,6970
+PA-26Q1-008,Personal Auto,2026-Q1,2026-01-06,Reported,2880,3160
+CP-26Q1-010,Commercial Property,2026-Q1,2026-01-07,Reported,30080,27620
+HO-26Q1-014,Homeowners,2026-Q1,2026-01-07,Reported,1970,970
+CP-25Q2-003,Commercial Property,2025-Q2,2026-01-08,Final payment,6690,-5430
+PA-25Q3-002,Personal Auto,2025-Q3,2026-01-08,Payment,1380,-730
+HO-25Q3-019,Homeowners,2025-Q3,2026-01-09,Final payment,870,-650
+HO-26Q1-010,Homeowners,2026-Q1,2026-01-10,Reported,12840,6470
+HO-25Q2-011,Homeowners,2025-Q2,2026-01-11,Payment,1070,-800
+HO-25Q2-015,Homeowners,2025-Q2,2026-01-11,Payment,2720,-2060
+HO-25Q3-003,Homeowners,2025-Q3,2026-01-13,Payment,1620,-1230
+HO-25Q4-022,Homeowners,2025-Q4,2026-01-13,Payment,2450,-1960
+CP-25Q4-006,Commercial Property,2025-Q4,2026-01-14,Reported and closed,43210,0
+HO-25Q4-021,Homeowners,2025-Q4,2026-01-14,Reported and closed,24020,0
+PA-26Q1-023,Personal Auto,2026-Q1,2026-01-15,Reported,580,3670
+HO-25Q3-014,Homeowners,2025-Q3,2026-01-16,Final payment,2700,-2150
+HO-25Q4-018,Homeowners,2025-Q4,2026-01-16,Final payment,13150,-7840
+PA-26Q1-025,Personal Auto,2026-Q1,2026-01-16,Reported,790,3930
+CP-25Q3-011,Commercial Property,2025-Q3,2026-01-17,Payment,19190,-11960
+CP-26Q1-007,Commercial Property,2026-Q1,2026-01-17,Reported,5560,7090
+PA-24Q4-037,Personal Auto,2024-Q4,2026-01-17,Payment,500,-450
+PA-25Q4-032,Personal Auto,2025-Q4,2026-01-17,Final payment,3830,-2270
+PA-26Q1-010,Personal Auto,2026-Q1,2026-01-17,Reported,4100,6150
+HO-26Q1-009,Homeowners,2026-Q1,2026-01-18,Reported and closed,27840,0
+PA-25Q2-004,Personal Auto,2025-Q2,2026-01-18,Payment,2800,-2230
+PA-25Q3-024,Personal Auto,2025-Q3,2026-01-19,Payment,10740,-6500
+PA-25Q4-011,Personal Auto,2025-Q4,2026-01-19,Reported,280,5270
+PA-26Q1-032,Personal Auto,2026-Q1,2026-01-19,Reported and closed,2970,0
+CP-26Q1-001,Commercial Property,2026-Q1,2026-01-20,Reported,22430,32700
+PA-26Q1-033,Personal Auto,2026-Q1,2026-01-20,Reported and closed,13480,0
+CP-25Q3-005,Commercial Property,2025-Q3,2026-01-22,Payment,8620,-5790
+CP-25Q3-013,Commercial Property,2025-Q3,2026-01-22,Payment,24990,-13610
+CP-26Q1-005,Commercial Property,2026-Q1,2026-01-22,Reported,108320,107220
+PA-25Q3-029,Personal Auto,2025-Q3,2026-01-22,Final payment,8690,-7460
+PA-25Q4-001,Personal Auto,2025-Q4,2026-01-25,Final payment,3440,-2350
+HO-26Q1-002,Homeowners,2026-Q1,2026-01-26,Reported,2520,2810
+PA-25Q1-010,Personal Auto,2025-Q1,2026-01-26,Payment,10110,-8740
+PA-26Q1-031,Personal Auto,2026-Q1,2026-01-26,Reported and closed,4810,0
+HO-26Q1-007,Homeowners,2026-Q1,2026-01-27,Reported,3770,2270
+PA-25Q3-030,Personal Auto,2025-Q3,2026-01-27,Payment,1340,-1020
+PA-25Q4-003,Personal Auto,2025-Q4,2026-01-27,Payment,1940,-740
+PA-25Q4-031,Personal Auto,2025-Q4,2026-01-27,Reported and closed,7270,0
+PA-26Q1-024,Personal Auto,2026-Q1,2026-01-27,Reported,7380,10710
+PA-24Q3-011,Personal Auto,2024-Q3,2026-01-28,Payment,1630,-1380
+PA-25Q3-014,Personal Auto,2025-Q3,2026-01-28,Final payment,2160,-1530
+HO-26Q1-001,Homeowners,2026-Q1,2026-02-01,Reported,5230,3290
+PA-26Q1-015,Personal Auto,2026-Q1,2026-02-01,Reported,8360,7360
+HO-25Q3-001,Homeowners,2025-Q3,2026-02-02,Final payment,2240,-1730
+CP-25Q3-007,Commercial Property,2025-Q3,2026-02-03,Final payment,19530,-14470
+CP-26Q1-008,Commercial Property,2026-Q1,2026-02-03,Reported,9100,8650
+HO-25Q1-014,Homeowners,2025-Q1,2026-02-03,Payment,610,-470
+PA-25Q2-034,Personal Auto,2025-Q2,2026-02-03,Payment,50,-20
+PA-26Q1-035,Personal Auto,2026-Q1,2026-02-03,Reported,2780,3480
+HO-25Q4-001,Homeowners,2025-Q4,2026-02-04,Final payment,3260,-2190
+HO-25Q4-016,Homeowners,2025-Q4,2026-02-04,Payment,2860,-1660
+PA-25Q4-027,Personal Auto,2025-Q4,2026-02-05,Payment,1980,-1060
+CP-25Q1-010,Commercial Property,2025-Q1,2026-02-06,Payment,1420,-700
+HO-25Q4-010,Homeowners,2025-Q4,2026-02-06,Payment,2200,-1200
+PA-26Q1-009,Personal Auto,2026-Q1,2026-02-07,Reported and closed,46460,0
+PA-25Q3-028,Personal Auto,2025-Q3,2026-02-08,Payment,810,-490
+PA-25Q4-004,Personal Auto,2025-Q4,2026-02-08,Final payment,1830,-1450
+CP-24Q3-001,Commercial Property,2024-Q3,2026-02-09,Payment,7060,-5080
+HO-26Q1-006,Homeowners,2026-Q1,2026-02-09,Reported and closed,18960,0
+PA-25Q1-029,Personal Auto,2025-Q1,2026-02-10,Payment,430,-310
+CP-26Q1-012,Commercial Property,2026-Q1,2026-02-11,Reported,1430,6230
+PA-24Q3-016,Personal Auto,2024-Q3,2026-02-13,Payment,670,-610
+PA-24Q4-031,Personal Auto,2024-Q4,2026-02-13,Payment,650,-510
+PA-26Q1-011,Personal Auto,2026-Q1,2026-02-13,Reported and closed,6160,0
+HO-25Q4-003,Homeowners,2025-Q4,2026-02-14,Payment,1150,-390
+CP-25Q2-011,Commercial Property,2025-Q2,2026-02-15,Payment,1200,-830
+CP-25Q4-001,Commercial Property,2025-Q4,2026-02-15,Payment,5220,-2500
+CP-26Q1-004,Commercial Property,2026-Q1,2026-02-15,Reported,25200,32390
+CP-26Q1-011,Commercial Property,2026-Q1,2026-02-16,Reported,9850,9820
+PA-25Q2-027,Personal Auto,2025-Q2,2026-02-16,Payment,520,-370
+CP-25Q1-008,Commercial Property,2025-Q1,2026-02-17,Payment,14180,-10540
+HO-26Q1-011,Homeowners,2026-Q1,2026-02-18,Reported and closed,8080,0
+PA-25Q2-031,Personal Auto,2025-Q2,2026-02-18,Final payment,2470,-1980
+PA-25Q4-005,Personal Auto,2025-Q4,2026-02-19,Final payment,5220,-3500
+PA-25Q2-016,Personal Auto,2025-Q2,2026-02-20,Final payment,1120,-1030
+PA-25Q4-010,Personal Auto,2025-Q4,2026-02-20,Payment,660,-310
+PA-26Q1-029,Personal Auto,2026-Q1,2026-02-20,Reported,4640,12250
+CP-26Q1-002,Commercial Property,2026-Q1,2026-02-21,Reported,6250,10800
+HO-24Q3-009,Homeowners,2024-Q3,2026-02-21,Final payment,2450,-2330
+PA-25Q2-007,Personal Auto,2025-Q2,2026-02-21,Payment,5670,-4760
+PA-26Q1-004,Personal Auto,2026-Q1,2026-02-21,Reported,1890,3390
+PA-25Q4-017,Personal Auto,2025-Q4,2026-02-22,Payment,4120,-2070
+HO-26Q1-005,Homeowners,2026-Q1,2026-02-23,Reported and closed,31810,0
+CP-25Q1-006,Commercial Property,2025-Q1,2026-02-24,Payment,2790,-2090
+CP-25Q4-008,Commercial Property,2025-Q4,2026-02-24,Reported,7470,11310
+HO-26Q1-008,Homeowners,2026-Q1,2026-02-24,Reported,2170,2220
+PA-25Q2-011,Personal Auto,2025-Q2,2026-02-24,Final payment,4690,-3420
+HO-25Q4-005,Homeowners,2025-Q4,2026-02-25,Payment,6540,-2710
+CP-25Q4-009,Commercial Property,2025-Q4,2026-02-26,Payment,10160,-4210
+HO-26Q1-018,Homeowners,2026-Q1,2026-02-26,Reported,8210,8710
+PA-25Q4-033,Personal Auto,2025-Q4,2026-02-26,Final payment,2480,-1790
+CP-24Q4-004,Commercial Property,2024-Q4,2026-02-27,Final payment,7870,-6830
+CP-25Q2-009,Commercial Property,2025-Q2,2026-02-27,Payment,18020,-14200
+CP-25Q4-012,Commercial Property,2025-Q4,2026-02-27,Reported,18120,32500
+CP-25Q4-004,Commercial Property,2025-Q4,2026-02-28,Reported,2020,25380
+CP-26Q1-009,Commercial Property,2026-Q1,2026-02-28,Reported,17870,20800
+HO-25Q3-008,Homeowners,2025-Q3,2026-02-28,Final payment,3160,-2440
+HO-25Q3-016,Homeowners,2025-Q3,2026-02-28,Payment,6940,-5310
+HO-26Q1-016,Homeowners,2026-Q1,2026-02-28,Reported,1450,5960
+PA-25Q3-035,Personal Auto,2025-Q3,2026-02-28,Final payment,3260,-2440
+PA-25Q4-016,Personal Auto,2025-Q4,2026-02-28,Payment,2280,-1700
+PA-26Q1-027,Personal Auto,2026-Q1,2026-03-01,Reported and closed,5900,0
+HO-25Q4-002,Homeowners,2025-Q4,2026-03-02,Reported and closed,12690,0
+HO-26Q1-022,Homeowners,2026-Q1,2026-03-02,Reported and closed,10440,0
+CP-25Q4-002,Commercial Property,2025-Q4,2026-03-03,Payment,7540,-5260
+HO-26Q1-013,Homeowners,2026-Q1,2026-03-03,Reported,4350,3280
+PA-26Q1-016,Personal Auto,2026-Q1,2026-03-04,Reported,2910,2660
+HO-25Q3-013,Homeowners,2025-Q3,2026-03-05,Final payment,17690,-15780
+HO-26Q1-004,Homeowners,2026-Q1,2026-03-05,Reported and closed,39630,0
+PA-25Q3-012,Personal Auto,2025-Q3,2026-03-05,Payment,2790,-2150
+PA-26Q1-012,Personal Auto,2026-Q1,2026-03-05,Reported,3060,2720
+HO-26Q1-019,Homeowners,2026-Q1,2026-03-06,Reported and closed,58780,0
+PA-25Q3-037,Personal Auto,2025-Q3,2026-03-07,Final payment,1490,-1320
+CP-25Q1-004,Commercial Property,2025-Q1,2026-03-08,Final payment,22020,-18370
+CP-26Q1-006,Commercial Property,2026-Q1,2026-03-08,Reported,6260,17440
+PA-25Q2-018,Personal Auto,2025-Q2,2026-03-08,Final payment,1650,-1280
+CP-25Q4-007,Commercial Property,2025-Q4,2026-03-09,Payment,6140,-4090
+CP-25Q4-011,Commercial Property,2025-Q4,2026-03-09,Payment,5450,-3670
+CP-25Q1-003,Commercial Property,2025-Q1,2026-03-10,Final payment,5400,-4470
+HO-25Q4-004,Homeowners,2025-Q4,2026-03-10,Reported and closed,11680,0
+HO-25Q4-017,Homeowners,2025-Q4,2026-03-10,Final payment,3440,-2420
+PA-26Q1-036,Personal Auto,2026-Q1,2026-03-10,Reported,3950,4480
+CP-24Q2-002,Commercial Property,2024-Q2,2026-03-11,Final payment,18700,-16960
+CP-25Q3-001,Commercial Property,2025-Q3,2026-03-11,Final payment,3960,-3060
+PA-25Q3-022,Personal Auto,2025-Q3,2026-03-11,Final payment,2360,-1710
+PA-26Q1-037,Personal Auto,2026-Q1,2026-03-11,Reported,4080,11080
+HO-26Q1-017,Homeowners,2026-Q1,2026-03-12,Reported,17430,14120
+CP-25Q2-005,Commercial Property,2025-Q2,2026-03-13,Payment,67760,-40110
+CP-25Q4-005,Commercial Property,2025-Q4,2026-03-13,Payment,15030,-8720
+CP-25Q4-010,Commercial Property,2025-Q4,2026-03-13,Payment,11960,-6920
+PA-26Q1-034,Personal Auto,2026-Q1,2026-03-14,Reported,1280,1970
+CP-24Q4-009,Commercial Property,2024-Q4,2026-03-15,Final payment,22860,-20910
+CP-25Q4-003,Commercial Property,2025-Q4,2026-03-15,Payment,5870,-3350
+HO-25Q2-021,Homeowners,2025-Q2,2026-03-15,Final payment,1960,-1670
+PA-26Q1-030,Personal Auto,2026-Q1,2026-03-15,Reported,1470,1430
+CP-24Q1-002,Commercial Property,2024-Q1,2026-03-16,Payment,2820,-2570
+HO-25Q4-011,Homeowners,2025-Q4,2026-03-16,Payment,25920,-10080
+HO-26Q1-012,Homeowners,2026-Q1,2026-03-16,Reported,4440,12820
+PA-25Q3-017,Personal Auto,2025-Q3,2026-03-16,Payment,1410,-990
+PA-25Q4-009,Personal Auto,2025-Q4,2026-03-16,Final payment,2060,-1410
+CP-26Q1-013,Commercial Property,2026-Q1,2026-03-17,Reported,18350,40850
+PA-25Q3-018,Personal Auto,2025-Q3,2026-03-19,Payment,2250,-1480
+PA-25Q4-029,Personal Auto,2025-Q4,2026-03-19,Final payment,4960,-3950
+HO-25Q4-008,Homeowners,2025-Q4,2026-03-20,Payment,11600,-7240
+HO-25Q1-020,Homeowners,2025-Q1,2026-03-22,Payment,370,-320
+HO-25Q4-012,Homeowners,2025-Q4,2026-03-22,Final payment,25950,-19670
+PA-25Q3-007,Personal Auto,2025-Q3,2026-03-22,Payment,4730,-3620
+PA-25Q3-026,Personal Auto,2025-Q3,2026-03-22,Payment,430,-350
+PA-25Q4-007,Personal Auto,2025-Q4,2026-03-22,Reported and closed,49160,0
+PA-25Q4-018,Personal Auto,2025-Q4,2026-03-22,Final payment,3330,-1880
+PA-26Q1-003,Personal Auto,2026-Q1,2026-03-22,Reported,2740,2850
+HO-25Q2-016,Homeowners,2025-Q2,2026-03-23,Payment,1020,-540
+PA-25Q1-026,Personal Auto,2025-Q1,2026-03-23,Payment,1100,-770
+PA-25Q4-022,Personal Auto,2025-Q4,2026-03-23,Payment,2730,-1030
+CP-25Q3-009,Commercial Property,2025-Q3,2026-03-24,Payment,15310,-8230
+PA-26Q1-002,Personal Auto,2026-Q1,2026-03-24,Reported,1520,2310
+HO-24Q3-016,Homeowners,2024-Q3,2026-03-25,Final payment,1550,-1360
+HO-25Q2-035,Homeowners,2025-Q2,2026-03-25,Final payment,6850,-5610
+HO-25Q4-007,Homeowners,2025-Q4,2026-03-25,Payment,3240,-2180
+PA-25Q4-028,Personal Auto,2025-Q4,2026-03-25,Payment,1240,-310
+PA-26Q1-013,Personal Auto,2026-Q1,2026-03-26,Reported and closed,15610,0
+CP-25Q3-002,Commercial Property,2025-Q3,2026-03-27,Payment,6100,-3340
+HO-26Q1-003,Homeowners,2026-Q1,2026-03-27,Reported,2180,5050
+PA-25Q3-011,Personal Auto,2025-Q3,2026-03-27,Payment,1930,-1210
+PA-25Q4-008,Personal Auto,2025-Q4,2026-03-27,Payment,1940,-1470
+PA-26Q1-001,Personal Auto,2026-Q1,2026-03-27,Reported and closed,7540,0
+PA-26Q1-006,Personal Auto,2026-Q1,2026-03-27,Reported,3320,3420
+PA-26Q1-022,Personal Auto,2026-Q1,2026-03-27,Reported,930,1050
+CP-24Q4-001,Commercial Property,2024-Q4,2026-03-28,Payment,7450,-6220
+PA-25Q4-021,Personal Auto,2025-Q4,2026-03-28,Final payment,3020,-2170
+CP-26Q2-004,Commercial Property,2026-Q2,2026-04-01,Reported,32060,17360
+PA-26Q1-024,Personal Auto,2026-Q1,2026-04-01,Payment,8310,-4150
+PA-26Q2-024,Personal Auto,2026-Q2,2026-04-01,Reported,1610,1640
+PA-26Q1-005,Personal Auto,2026-Q1,2026-04-02,Reported,3820,2000
+CP-24Q3-001,Commercial Property,2024-Q3,2026-04-04,Payment,7230,-5550
+CP-25Q4-002,Commercial Property,2025-Q4,2026-04-04,Payment,9580,-7790
+HO-25Q4-005,Homeowners,2025-Q4,2026-04-04,Final payment,6370,-4490
+HO-26Q2-001,Homeowners,2026-Q2,2026-04-04,Reported and closed,28330,0
+HO-26Q2-008,Homeowners,2026-Q2,2026-04-04,Reported,14160,18470
+PA-26Q1-014,Personal Auto,2026-Q1,2026-04-04,Reported,3320,4930
+PA-26Q2-030,Personal Auto,2026-Q2,2026-04-04,Reported,5410,7090
+CP-25Q2-005,Commercial Property,2025-Q2,2026-04-06,Final payment,75520,-60540
+CP-25Q2-011,Commercial Property,2025-Q2,2026-04-06,Payment,1140,-910
+PA-26Q2-029,Personal Auto,2026-Q2,2026-04-06,Reported and closed,92600,0
+CP-25Q4-001,Commercial Property,2025-Q4,2026-04-07,Payment,6550,-4440
+PA-25Q4-010,Personal Auto,2025-Q4,2026-04-07,Final payment,850,-640
+PA-26Q2-018,Personal Auto,2026-Q2,2026-04-07,Reported and closed,3790,0
+PA-26Q2-023,Personal Auto,2026-Q2,2026-04-07,Reported and closed,2920,0
+PA-26Q2-021,Personal Auto,2026-Q2,2026-04-08,Reported,540,440
+CP-25Q4-010,Commercial Property,2025-Q4,2026-04-09,Payment,14310,-9640
+CP-25Q3-002,Commercial Property,2025-Q3,2026-04-10,Payment,6650,-4690
+HO-25Q1-020,Homeowners,2025-Q1,2026-04-10,Payment,420,-380
+CP-25Q3-005,Commercial Property,2025-Q3,2026-04-11,Final payment,9810,-8250
+CP-25Q4-004,Commercial Property,2025-Q4,2026-04-11,Payment,3540,-1830
+CP-25Q4-005,Commercial Property,2025-Q4,2026-04-11,Final payment,19630,-15800
+PA-25Q3-012,Personal Auto,2025-Q3,2026-04-11,Final payment,3020,-2680
+PA-26Q1-036,Personal Auto,2026-Q1,2026-04-11,Payment,3760,-1770
+HO-26Q1-017,Homeowners,2026-Q1,2026-04-12,Final payment,21120,-14120
+HO-26Q2-002,Homeowners,2026-Q2,2026-04-12,Reported,10150,5960
+HO-26Q2-004,Homeowners,2026-Q2,2026-04-12,Reported,20520,33000
+PA-26Q1-028,Personal Auto,2026-Q1,2026-04-12,Final payment,6020,-4380
+CP-26Q1-005,Commercial Property,2026-Q1,2026-04-15,Final payment,163540,-107220
+CP-26Q2-002,Commercial Property,2026-Q2,2026-04-16,Reported,24990,74820
+HO-26Q2-020,Homeowners,2026-Q2,2026-04-16,Reported,8660,7790
+PA-25Q4-003,Personal Auto,2025-Q4,2026-04-16,Payment,1780,-930
+CP-25Q4-012,Commercial Property,2025-Q4,2026-04-18,Payment,24670,-11680
+PA-26Q1-016,Personal Auto,2026-Q1,2026-04-18,Final payment,4840,-2660
+PA-26Q1-021,Personal Auto,2026-Q1,2026-04-18,Final payment,41800,-28750
+CP-26Q1-009,Commercial Property,2026-Q1,2026-04-19,Payment,14970,-9410
+CP-26Q1-011,Commercial Property,2026-Q1,2026-04-19,Final payment,11690,-9820
+HO-26Q1-002,Homeowners,2026-Q1,2026-04-19,Final payment,4590,-2810
+HO-26Q1-007,Homeowners,2026-Q1,2026-04-19,Final payment,3420,-2270
+PA-26Q1-010,Personal Auto,2026-Q1,2026-04-19,Payment,2610,-1470
+HO-26Q2-015,Homeowners,2026-Q2,2026-04-20,Reported,3690,4630
+PA-25Q3-030,Personal Auto,2025-Q3,2026-04-20,Final payment,1500,-1320
+CP-26Q1-006,Commercial Property,2026-Q1,2026-04-21,Payment,11110,-6190
+CP-26Q2-011,Commercial Property,2026-Q2,2026-04-21,Reported,11750,13890
+HO-25Q4-007,Homeowners,2025-Q4,2026-04-21,Final payment,3150,-2630
+HO-26Q2-018,Homeowners,2026-Q2,2026-04-21,Reported,5450,3530
+PA-26Q1-003,Personal Auto,2026-Q1,2026-04-21,Final payment,4180,-2850
+HO-26Q2-019,Homeowners,2026-Q2,2026-04-22,Reported,7780,7880
+PA-25Q3-007,Personal Auto,2025-Q3,2026-04-22,Payment,4880,-4120
+PA-26Q2-027,Personal Auto,2026-Q2,2026-04-22,Reported,1470,5150
+HO-25Q3-003,Homeowners,2025-Q3,2026-04-23,Final payment,1520,-1330
+PA-26Q1-015,Personal Auto,2026-Q1,2026-04-23,Final payment,11290,-7360
+CP-25Q1-006,Commercial Property,2025-Q1,2026-04-24,Payment,2990,-2360
+CP-25Q4-003,Commercial Property,2025-Q4,2026-04-24,Final payment,6790,-5380
+PA-25Q2-004,Personal Auto,2025-Q2,2026-04-24,Final payment,3140,-2820
+PA-26Q1-017,Personal Auto,2026-Q1,2026-04-24,Reported,360,2510
+CP-26Q1-010,Commercial Property,2026-Q1,2026-04-25,Final payment,44380,-27620
+CP-26Q2-007,Commercial Property,2026-Q2,2026-04-25,Reported and closed,37560,0
+CP-26Q2-009,Commercial Property,2026-Q2,2026-04-25,Reported,2840,16700
+CP-26Q2-012,Commercial Property,2026-Q2,2026-04-25,Reported,22790,19830
+PA-25Q3-017,Personal Auto,2025-Q3,2026-04-25,Payment,1620,-1260
+HO-25Q1-014,Homeowners,2025-Q1,2026-04-26,Payment,670,-560
+PA-25Q3-006,Personal Auto,2025-Q3,2026-04-26,Payment,380,-290
+PA-26Q1-007,Personal Auto,2026-Q1,2026-04-26,Final payment,9910,-6970
+PA-26Q1-019,Personal Auto,2026-Q1,2026-04-26,Reported,1240,2130
+PA-26Q1-022,Personal Auto,2026-Q1,2026-04-26,Payment,700,-510
+PA-26Q2-003,Personal Auto,2026-Q2,2026-04-26,Reported,4770,13750
+CP-26Q1-003,Commercial Property,2026-Q1,2026-04-27,Reported and closed,34730,0
+HO-26Q2-016,Homeowners,2026-Q2,2026-04-28,Reported,36430,27840
+PA-26Q1-030,Personal Auto,2026-Q1,2026-05-01,Payment,1090,-660
+PA-26Q2-016,Personal Auto,2026-Q2,2026-05-01,Reported,930,4620
+PA-24Q3-011,Personal Auto,2024-Q3,2026-05-02,Final payment,1700,-1570
+PA-25Q3-002,Personal Auto,2025-Q3,2026-05-02,Payment,1330,-910
+PA-26Q1-023,Personal Auto,2026-Q1,2026-05-02,Payment,890,-600
+PA-26Q2-002,Personal Auto,2026-Q2,2026-05-02,Reported,1970,1020
+CP-25Q4-007,Commercial Property,2025-Q4,2026-05-03,Final payment,5320,-4400
+HO-26Q2-017,Homeowners,2026-Q2,2026-05-03,Reported,5720,4290
+PA-25Q3-026,Personal Auto,2025-Q3,2026-05-03,Final payment,420,-380
+PA-25Q4-016,Personal Auto,2025-Q4,2026-05-03,Payment,2750,-2310
+PA-26Q1-025,Personal Auto,2026-Q1,2026-05-03,Payment,1510,-630
+PA-26Q2-022,Personal Auto,2026-Q2,2026-05-03,Reported,3370,2350
+PA-26Q2-004,Personal Auto,2026-Q2,2026-05-05,Reported and closed,11500,0
+PA-26Q2-006,Personal Auto,2026-Q2,2026-05-05,Reported and closed,13460,0
+HO-26Q2-014,Homeowners,2026-Q2,2026-05-07,Reported,4670,2690
+PA-26Q2-005,Personal Auto,2026-Q2,2026-05-07,Reported,5030,4260
+CP-26Q2-003,Commercial Property,2026-Q2,2026-05-08,Reported,78040,75660
+PA-26Q1-012,Personal Auto,2026-Q1,2026-05-08,Final payment,3370,-2720
+PA-26Q2-028,Personal Auto,2026-Q2,2026-05-08,Reported and closed,19330,0
+PA-26Q1-004,Personal Auto,2026-Q1,2026-05-09,Payment,2060,-1520
+PA-26Q2-026,Personal Auto,2026-Q2,2026-05-09,Reported and closed,12310,0
+HO-25Q2-015,Homeowners,2025-Q2,2026-05-10,Final payment,2810,-2470
+HO-25Q4-008,Homeowners,2025-Q4,2026-05-10,Final payment,13310,-10900
+PA-26Q1-008,Personal Auto,2026-Q1,2026-05-10,Final payment,4130,-3160
+PA-26Q2-019,Personal Auto,2026-Q2,2026-05-10,Reported,17600,14760
+HO-26Q1-003,Homeowners,2026-Q1,2026-05-11,Payment,3810,-1550
+PA-25Q4-011,Personal Auto,2025-Q4,2026-05-11,Payment,510,-210
+PA-26Q1-037,Personal Auto,2026-Q1,2026-05-11,Payment,4450,-1540
+PA-25Q2-034,Personal Auto,2025-Q2,2026-05-12,Payment,50,-20
+PA-25Q3-018,Personal Auto,2025-Q3,2026-05-12,Final payment,2260,-1870
+PA-26Q1-006,Personal Auto,2026-Q1,2026-05-12,Final payment,4530,-3420
+PA-26Q2-011,Personal Auto,2026-Q2,2026-05-12,Reported,1330,2450
+PA-25Q1-010,Personal Auto,2025-Q1,2026-05-13,Final payment,10700,-9990
+PA-25Q3-011,Personal Auto,2025-Q3,2026-05-13,Payment,2260,-1660
+PA-25Q4-027,Personal Auto,2025-Q4,2026-05-13,Final payment,1720,-1300
+HO-25Q4-010,Homeowners,2025-Q4,2026-05-14,Final payment,2550,-1990
+HO-26Q2-012,Homeowners,2026-Q2,2026-05-14,Reported and closed,7990,0
+PA-24Q3-016,Personal Auto,2024-Q3,2026-05-14,Final payment,650,-620
+PA-25Q1-029,Personal Auto,2025-Q1,2026-05-14,Final payment,460,-400
+PA-25Q2-027,Personal Auto,2025-Q2,2026-05-14,Payment,510,-410
+CP-26Q2-001,Commercial Property,2026-Q2,2026-05-15,Reported and closed,34830,0
+CP-25Q1-008,Commercial Property,2025-Q1,2026-05-16,Payment,15790,-13170
+CP-25Q4-011,Commercial Property,2025-Q4,2026-05-17,Final payment,6350,-5360
+CP-24Q1-002,Commercial Property,2024-Q1,2026-05-18,Payment,2730,-2560
+HO-25Q4-016,Homeowners,2025-Q4,2026-05-18,Final payment,3200,-2550
+HO-26Q1-016,Homeowners,2026-Q1,2026-05-18,Payment,2340,-1200
+PA-26Q1-034,Personal Auto,2026-Q1,2026-05-18,Payment,1520,-750
+PA-26Q2-008,Personal Auto,2026-Q2,2026-05-18,Reported and closed,6060,0
+PA-26Q2-036,Personal Auto,2026-Q2,2026-05-18,Reported and closed,11490,0
+CP-26Q1-001,Commercial Property,2026-Q1,2026-05-19,Payment,19910,-15680
+PA-26Q1-026,Personal Auto,2026-Q1,2026-05-19,Reported,1470,920
+PA-26Q2-009,Personal Auto,2026-Q2,2026-05-19,Reported,17590,8040
+PA-26Q2-037,Personal Auto,2026-Q2,2026-05-19,Reported,50,1160
+CP-26Q2-008,Commercial Property,2026-Q2,2026-05-20,Reported and closed,27000,0
+HO-26Q1-018,Homeowners,2026-Q1,2026-05-20,Payment,5830,-2090
+PA-25Q4-030,Personal Auto,2025-Q4,2026-05-20,Final payment,1480,-1050
+PA-25Q3-028,Personal Auto,2025-Q3,2026-05-21,Payment,730,-480
+PA-26Q2-013,Personal Auto,2026-Q2,2026-05-23,Reported,1620,2940
+CP-25Q1-010,Commercial Property,2025-Q1,2026-05-24,Payment,1450,-870
+CP-26Q1-007,Commercial Property,2026-Q1,2026-05-24,Final payment,9640,-7090
+PA-26Q1-029,Personal Auto,2026-Q1,2026-05-24,Payment,8050,-4300
+CP-26Q2-005,Commercial Property,2026-Q2,2026-05-25,Reported,7290,43270
+CP-24Q4-001,Commercial Property,2024-Q4,2026-05-26,Payment,7210,-6410
+CP-26Q1-013,Commercial Property,2026-Q1,2026-05-26,Payment,17750,-11790
+PA-26Q2-012,Personal Auto,2026-Q2,2026-05-26,Reported and closed,11840,0
+PA-26Q1-002,Personal Auto,2026-Q1,2026-05-27,Final payment,3060,-2310
+PA-26Q1-018,Personal Auto,2026-Q1,2026-05-27,Payment,1910,-1160
+PA-26Q2-025,Personal Auto,2026-Q2,2026-05-27,Reported and closed,9530,0
+CP-26Q1-004,Commercial Property,2026-Q1,2026-05-28,Final payment,41470,-32390
+HO-26Q1-021,Homeowners,2026-Q1,2026-05-28,Final payment,36690,-20880
+PA-26Q2-031,Personal Auto,2026-Q2,2026-05-28,Reported and closed,3560,0
+PA-26Q2-032,Personal Auto,2026-Q2,2026-05-28,Reported,4980,3610
+HO-26Q2-011,Homeowners,2026-Q2,2026-06-01,Reported and closed,11670,0
+PA-26Q2-017,Personal Auto,2026-Q2,2026-06-01,Reported,1230,7410
+PA-26Q2-034,Personal Auto,2026-Q2,2026-06-01,Reported,580,2190
+PA-25Q4-006,Personal Auto,2025-Q4,2026-06-03,Final payment,5730,-4450
+HO-26Q1-010,Homeowners,2026-Q1,2026-06-04,Final payment,9550,-6470
+PA-24Q4-031,Personal Auto,2024-Q4,2026-06-04,Final payment,680,-600
+HO-25Q3-005,Homeowners,2025-Q3,2026-06-05,Final payment,6170,-5310
+PA-25Q4-008,Personal Auto,2025-Q4,2026-06-05,Final payment,2540,-2250
+CP-25Q4-009,Commercial Property,2025-Q4,2026-06-06,Payment,13060,-7830
+HO-26Q1-014,Homeowners,2026-Q1,2026-06-07,Final payment,1380,-970
+CP-26Q1-012,Commercial Property,2026-Q1,2026-06-08,Payment,2710,-790
+PA-25Q2-007,Personal Auto,2025-Q2,2026-06-08,Final payment,5960,-5490
+PA-25Q4-013,Personal Auto,2025-Q4,2026-06-08,Payment,1160,-820
+PA-26Q2-015,Personal Auto,2026-Q2,2026-06-08,Reported,2430,4910
+CP-26Q2-010,Commercial Property,2026-Q2,2026-06-09,Reported,19150,23660
+HO-26Q2-005,Homeowners,2026-Q2,2026-06-09,Reported,2220,2040
+CP-26Q2-006,Commercial Property,2026-Q2,2026-06-10,Reported,10000,39140
+HO-25Q2-016,Homeowners,2025-Q2,2026-06-10,Payment,1100,-700
+CP-25Q4-008,Commercial Property,2025-Q4,2026-06-11,Payment,4920,-1650
+HO-25Q4-022,Homeowners,2025-Q4,2026-06-11,Final payment,2210,-1990
+HO-25Q4-003,Homeowners,2025-Q4,2026-06-12,Payment,1120,-510
+CP-25Q3-011,Commercial Property,2025-Q3,2026-06-13,Payment,18620,-13900
+HO-25Q3-016,Homeowners,2025-Q3,2026-06-13,Payment,7550,-6260
+HO-26Q1-001,Homeowners,2026-Q1,2026-06-13,Final payment,5280,-3290
+HO-26Q2-006,Homeowners,2026-Q2,2026-06-13,Reported and closed,4260,0
+PA-26Q2-010,Personal Auto,2026-Q2,2026-06-13,Reported and closed,5590,0
+CP-26Q1-008,Commercial Property,2026-Q1,2026-06-15,Payment,7070,-3740
+HO-25Q4-011,Homeowners,2025-Q4,2026-06-15,Payment,26790,-15980
+PA-25Q4-017,Personal Auto,2025-Q4,2026-06-15,Payment,4740,-3230
+PA-25Q4-028,Personal Auto,2025-Q4,2026-06-15,Payment,1560,-750
+CP-24Q3-010,Commercial Property,2024-Q3,2026-06-16,Final payment,6760,-6090
+CP-25Q3-013,Commercial Property,2025-Q3,2026-06-16,Final payment,27230,-21160
+PA-25Q1-026,Personal Auto,2025-Q1,2026-06-17,Payment,1250,-950
+PA-26Q1-020,Personal Auto,2026-Q1,2026-06-17,Reported,1400,4580
+PA-26Q2-035,Personal Auto,2026-Q2,2026-06-17,Reported and closed,18230,0
+PA-24Q4-037,Personal Auto,2024-Q4,2026-06-18,Final payment,490,-470
+PA-26Q2-020,Personal Auto,2026-Q2,2026-06-18,Reported,3400,2470
+HO-26Q1-015,Homeowners,2026-Q1,2026-06-19,Reported,10740,23290
+PA-26Q1-035,Personal Auto,2026-Q1,2026-06-19,Payment,2640,-1470
+HO-26Q1-012,Homeowners,2026-Q1,2026-06-20,Payment,5290,-3330
+PA-26Q2-038,Personal Auto,2026-Q2,2026-06-22,Reported and closed,5890,0
+HO-26Q1-008,Homeowners,2026-Q1,2026-06-23,Payment,1680,-990
+PA-25Q3-024,Personal Auto,2025-Q3,2026-06-24,Final payment,10290,-8240
+HO-26Q2-003,Homeowners,2026-Q2,2026-06-26,Reported,6540,9960
+PA-26Q2-014,Personal Auto,2026-Q2,2026-06-26,Reported and closed,4650,0
+CP-25Q2-009,Commercial Property,2025-Q2,2026-06-27,Final payment,20390,-18300
+CP-26Q1-002,Commercial Property,2026-Q1,2026-06-27,Payment,6400,-2150
+PA-25Q4-022,Personal Auto,2025-Q4,2026-06-27,Payment,2790,-1320
+CP-25Q3-009,Commercial Property,2025-Q3,2026-06-28,Payment,17700,-12470
+HO-25Q2-011,Homeowners,2025-Q2,2026-06-28,Payment,1010,-830
+HO-26Q1-013,Homeowners,2026-Q1,2026-06-28,Final payment,4220,-3280
+CP-24Q1-002,Commercial Property,2024-Q1,2026-07-01,Final payment,2650,-2570
+PA-26Q1-014,Personal Auto,2026-Q1,2026-07-01,Final payment,6210,-4930
+PA-26Q3-003,Personal Auto,2026-Q3,2026-07-01,Reported and closed,10300,0
+PA-26Q3-038,Personal Auto,2026-Q3,2026-07-01,Reported,430,4600
+PA-26Q1-005,Personal Auto,2026-Q1,2026-07-02,Final payment,3030,-2000
+PA-26Q3-027,Personal Auto,2026-Q3,2026-07-04,Reported,6970,8050
+CP-25Q4-008,Commercial Property,2025-Q4,2026-07-05,Payment,4270,-1900
+HO-26Q3-008,Homeowners,2026-Q3,2026-07-05,Reported,2990,2380
+PA-26Q1-019,Personal Auto,2026-Q1,2026-07-06,Payment,1370,-930
+PA-26Q1-023,Personal Auto,2026-Q1,2026-07-06,Payment,1070,-820
+PA-26Q2-013,Personal Auto,2026-Q2,2026-07-06,Payment,2140,-1100
+CP-26Q2-004,Commercial Property,2026-Q2,2026-07-07,Final payment,23060,-17360
+CP-26Q2-011,Commercial Property,2026-Q2,2026-07-08,Final payment,17330,-13890
+CP-26Q3-003,Commercial Property,2026-Q3,2026-07-08,Reported and closed,63010,0
+HO-26Q3-005,Homeowners,2026-Q3,2026-07-08,Reported,3660,2200
+PA-25Q3-002,Personal Auto,2025-Q3,2026-07-08,Final payment,1300,-1090
+PA-26Q3-034,Personal Auto,2026-Q3,2026-07-08,Reported and closed,8840,0
+CP-26Q1-002,Commercial Property,2026-Q1,2026-07-10,Payment,6450,-3600
+PA-26Q1-034,Personal Auto,2026-Q1,2026-07-10,Final payment,1620,-1220
+PA-26Q2-037,Personal Auto,2026-Q2,2026-07-10,Payment,110,-30
+CP-25Q4-004,Commercial Property,2025-Q4,2026-07-11,Payment,4490,-2850
+PA-26Q2-005,Personal Auto,2026-Q2,2026-07-11,Final payment,5020,-4260
+PA-26Q3-030,Personal Auto,2026-Q3,2026-07-11,Reported and closed,5620,0
+HO-26Q3-007,Homeowners,2026-Q3,2026-07-12,Reported and closed,9620,0
+PA-26Q1-037,Personal Auto,2026-Q1,2026-07-12,Payment,4590,-2360
+CP-25Q4-001,Commercial Property,2025-Q4,2026-07-13,Final payment,7610,-6430
+CP-26Q1-008,Commercial Property,2026-Q1,2026-07-13,Final payment,6470,-4910
+PA-26Q2-015,Personal Auto,2026-Q2,2026-07-13,Payment,3000,-2130
+PA-26Q3-022,Personal Auto,2026-Q3,2026-07-13,Reported,930,4630
+HO-26Q3-010,Homeowners,2026-Q3,2026-07-14,Reported and closed,11140,0
+PA-26Q2-020,Personal Auto,2026-Q2,2026-07-14,Final payment,3860,-2470
+CP-25Q4-009,Commercial Property,2025-Q4,2026-07-15,Payment,15380,-11470
+HO-25Q2-011,Homeowners,2025-Q2,2026-07-15,Final payment,950,-870
+PA-25Q3-011,Personal Auto,2025-Q3,2026-07-15,Payment,2530,-2090
+HO-26Q1-003,Homeowners,2026-Q1,2026-07-16,Final payment,4840,-3500
+PA-26Q3-031,Personal Auto,2026-Q3,2026-07-17,Reported,520,5050
+HO-26Q3-003,Homeowners,2026-Q3,2026-07-18,Reported,1250,2220
+PA-26Q2-030,Personal Auto,2026-Q2,2026-07-19,Final payment,8380,-7090
+PA-26Q2-032,Personal Auto,2026-Q2,2026-07-19,Final payment,4290,-3610
+PA-26Q3-016,Personal Auto,2026-Q3,2026-07-19,Reported,2050,6110
+CP-26Q1-012,Commercial Property,2026-Q1,2026-07-20,Payment,3580,-2030
+PA-26Q3-037,Personal Auto,2026-Q3,2026-07-20,Reported,1760,2890
+HO-26Q2-017,Homeowners,2026-Q2,2026-07-21,Final payment,7000,-4290
+CP-26Q2-009,Commercial Property,2026-Q2,2026-07-22,Payment,5240,-3720
+HO-26Q3-016,Homeowners,2026-Q3,2026-07-22,Reported and closed,14060,0
+PA-26Q2-019,Personal Auto,2026-Q2,2026-07-22,Final payment,17900,-14760
+PA-26Q2-009,Personal Auto,2026-Q2,2026-07-24,Final payment,12400,-8040
+CP-24Q4-001,Commercial Property,2024-Q4,2026-07-25,Final payment,7010,-6620
+HO-26Q2-020,Homeowners,2026-Q2,2026-07-25,Final payment,10090,-7790
+PA-26Q1-010,Personal Auto,2026-Q1,2026-07-25,Payment,2240,-1470
+CP-25Q1-010,Commercial Property,2025-Q1,2026-07-26,Payment,1470,-1020
+PA-26Q2-016,Personal Auto,2026-Q2,2026-07-26,Payment,1820,-690
+PA-26Q3-001,Personal Auto,2026-Q3,2026-07-26,Reported,2650,22830
+PA-26Q3-007,Personal Auto,2026-Q3,2026-07-26,Reported,3280,17430
+CP-26Q3-008,Commercial Property,2026-Q3,2026-07-27,Reported,50620,41860
+HO-26Q1-012,Homeowners,2026-Q1,2026-07-27,Payment,5650,-4290
+PA-26Q1-036,Personal Auto,2026-Q1,2026-07-27,Final payment,3690,-2710
+PA-26Q3-026,Personal Auto,2026-Q3,2026-07-27,Reported and closed,6590,0
+HO-26Q1-016,Homeowners,2026-Q1,2026-07-28,Payment,2860,-1990
+PA-26Q1-022,Personal Auto,2026-Q1,2026-07-28,Final payment,630,-540
+PA-26Q3-018,Personal Auto,2026-Q3,2026-07-28,Reported,440,2950
+CP-26Q3-007,Commercial Property,2026-Q3,2026-08-01,Reported,12620,6920
+PA-26Q2-002,Personal Auto,2026-Q2,2026-08-02,Final payment,1290,-1020
+PA-26Q2-003,Personal Auto,2026-Q2,2026-08-03,Payment,9580,-4150
+PA-25Q4-028,Personal Auto,2025-Q4,2026-08-04,Payment,1810,-1220
+HO-26Q2-019,Homeowners,2026-Q2,2026-08-05,Final payment,12060,-7880
+CP-26Q1-009,Commercial Property,2026-Q1,2026-08-07,Final payment,14040,-11390
+CP-26Q2-006,Commercial Property,2026-Q2,2026-08-07,Payment,18050,-4850
+HO-26Q3-001,Homeowners,2026-Q3,2026-08-07,Reported and closed,47660,0
+PA-26Q3-009,Personal Auto,2026-Q3,2026-08-07,Reported,3800,4140
+PA-26Q3-021,Personal Auto,2026-Q3,2026-08-07,Reported and closed,24290,0
+HO-25Q4-011,Homeowners,2025-Q4,2026-08-08,Final payment,27380,-21880
+PA-25Q4-022,Personal Auto,2025-Q4,2026-08-08,Payment,2820,-1580
+HO-26Q1-015,Homeowners,2026-Q1,2026-08-09,Payment,11090,-5940
+HO-26Q2-015,Homeowners,2026-Q2,2026-08-09,Payment,3230,-2100
+PA-25Q3-006,Personal Auto,2025-Q3,2026-08-09,Payment,390,-300
+PA-25Q3-028,Personal Auto,2025-Q3,2026-08-09,Payment,690,-510
+PA-26Q3-019,Personal Auto,2026-Q3,2026-08-10,Reported,3440,3690
+PA-26Q3-020,Personal Auto,2026-Q3,2026-08-10,Reported and closed,11170,0
+PA-26Q3-035,Personal Auto,2026-Q3,2026-08-10,Reported and closed,12760,0
+HO-26Q2-005,Homeowners,2026-Q2,2026-08-11,Final payment,3040,-2040
+PA-26Q2-022,Personal Auto,2026-Q2,2026-08-11,Final payment,3570,-2350
+PA-26Q3-014,Personal Auto,2026-Q3,2026-08-11,Reported,6040,37100
+HO-26Q3-013,Homeowners,2026-Q3,2026-08-12,Reported and closed,35100,0
+HO-26Q2-016,Homeowners,2026-Q2,2026-08-13,Final payment,46220,-27840
+HO-26Q3-002,Homeowners,2026-Q3,2026-08-13,Reported,7120,7990
+HO-26Q3-018,Homeowners,2026-Q3,2026-08-13,Reported and closed,39690,0
+CP-26Q2-012,Commercial Property,2026-Q2,2026-08-14,Final payment,31540,-19830
+HO-25Q2-016,Homeowners,2025-Q2,2026-08-14,Payment,1150,-840
+HO-25Q4-003,Homeowners,2025-Q4,2026-08-14,Payment,1090,-600
+CP-26Q3-012,Commercial Property,2026-Q3,2026-08-15,Reported,25320,87620
+HO-25Q3-016,Homeowners,2025-Q3,2026-08-15,Payment,8060,-7160
+HO-26Q1-018,Homeowners,2026-Q1,2026-08-15,Payment,5190,-2900
+HO-26Q2-004,Homeowners,2026-Q2,2026-08-15,Payment,21410,-14660
+HO-26Q3-012,Homeowners,2026-Q3,2026-08-15,Reported and closed,91850,0
+HO-26Q2-003,Homeowners,2026-Q2,2026-08-17,Payment,7390,-3980
+PA-26Q3-013,Personal Auto,2026-Q3,2026-08-17,Reported and closed,10360,0
+PA-26Q3-028,Personal Auto,2026-Q3,2026-08-17,Reported,4770,3840
+CP-25Q4-012,Commercial Property,2025-Q4,2026-08-18,Final payment,27950,-20820
+PA-26Q1-024,Personal Auto,2026-Q1,2026-08-18,Final payment,8710,-6560
+PA-26Q1-029,Personal Auto,2026-Q1,2026-08-18,Final payment,10180,-7950
+PA-26Q3-002,Personal Auto,2026-Q3,2026-08-18,Reported,5380,3640
+PA-26Q3-004,Personal Auto,2026-Q3,2026-08-19,Reported and closed,6590,0
+PA-26Q3-005,Personal Auto,2026-Q3,2026-08-19,Reported,5750,12580
+PA-26Q3-012,Personal Auto,2026-Q3,2026-08-19,Reported,1400,2010
+PA-26Q3-032,Personal Auto,2026-Q3,2026-08-19,Reported and closed,4120,0
+HO-26Q3-006,Homeowners,2026-Q3,2026-08-20,Reported and closed,4430,0
+PA-26Q1-035,Personal Auto,2026-Q1,2026-08-20,Final payment,2580,-2010
+PA-26Q2-027,Personal Auto,2026-Q2,2026-08-20,Payment,2900,-1880
+CP-25Q2-011,Commercial Property,2025-Q2,2026-08-21,Final payment,1110,-990
+PA-26Q1-030,Personal Auto,2026-Q1,2026-08-23,Final payment,970,-770
+PA-26Q2-017,Personal Auto,2026-Q2,2026-08-23,Payment,1360,-980
+PA-25Q3-017,Personal Auto,2025-Q3,2026-08-24,Payment,1810,-1520
+CP-26Q1-013,Commercial Property,2026-Q1,2026-08-25,Payment,17550,-13620
+HO-26Q2-010,Homeowners,2026-Q2,2026-08-25,Reported,1840,2520
+HO-26Q3-017,Homeowners,2026-Q3,2026-08-25,Reported,5610,6210
+PA-26Q1-025,Personal Auto,2026-Q1,2026-08-25,Payment,2000,-1290
+CP-26Q3-009,Commercial Property,2026-Q3,2026-08-26,Reported,95240,49860
+PA-25Q4-003,Personal Auto,2025-Q4,2026-08-26,Payment,1660,-1130
+PA-26Q1-004,Personal Auto,2026-Q1,2026-08-26,Final payment,2150,-1870
+CP-24Q3-001,Commercial Property,2024-Q3,2026-08-27,Payment,7380,-6020
+CP-26Q1-006,Commercial Property,2026-Q1,2026-08-27,Final payment,14180,-11250
+HO-26Q1-008,Homeowners,2026-Q1,2026-08-27,Final payment,1550,-1230
+CP-26Q3-002,Commercial Property,2026-Q3,2026-08-28,Reported,5990,34660
+PA-26Q2-021,Personal Auto,2026-Q2,2026-08-28,Final payment,600,-440
+CP-25Q3-009,Commercial Property,2025-Q3,2026-09-01,Final payment,19740,-16910
+HO-26Q3-009,Homeowners,2026-Q3,2026-09-02,Reported and closed,10860,0
+PA-26Q3-010,Personal Auto,2026-Q3,2026-09-03,Reported,2640,1520
+HO-25Q1-020,Homeowners,2025-Q1,2026-09-04,Final payment,460,-440
+PA-26Q3-029,Personal Auto,2026-Q3,2026-09-04,Reported and closed,1690,0
+PA-26Q2-024,Personal Auto,2026-Q2,2026-09-05,Payment,1050,-830
+PA-26Q3-025,Personal Auto,2026-Q3,2026-09-05,Reported and closed,8610,0
+HO-26Q3-004,Homeowners,2026-Q3,2026-09-06,Reported,17230,19790
+PA-25Q4-016,Personal Auto,2025-Q4,2026-09-06,Final payment,3120,-2880
+PA-26Q3-008,Personal Auto,2026-Q3,2026-09-06,Reported,3730,4790
+PA-26Q3-006,Personal Auto,2026-Q3,2026-09-07,Reported and closed,44640,0
+HO-26Q2-002,Homeowners,2026-Q2,2026-09-08,Final payment,7080,-5960
+PA-25Q4-017,Personal Auto,2025-Q4,2026-09-08,Final payment,5180,-4380
+PA-26Q2-007,Personal Auto,2026-Q2,2026-09-08,Reported and closed,10930,0
+HO-26Q3-011,Homeowners,2026-Q3,2026-09-09,Reported and closed,7670,0
+CP-25Q4-010,Commercial Property,2025-Q4,2026-09-10,Payment,16100,-12060
+HO-26Q2-014,Homeowners,2026-Q2,2026-09-11,Final payment,4670,-2690
+PA-26Q3-011,Personal Auto,2026-Q3,2026-09-11,Reported and closed,4360,0
+PA-26Q3-023,Personal Auto,2026-Q3,2026-09-11,Reported,8400,6970
+HO-26Q2-018,Homeowners,2026-Q2,2026-09-12,Final payment,5530,-3530
+CP-25Q1-008,Commercial Property,2025-Q1,2026-09-13,Final payment,17260,-15860
+PA-25Q3-007,Personal Auto,2025-Q3,2026-09-13,Final payment,4980,-4600
+PA-26Q2-011,Personal Auto,2026-Q2,2026-09-13,Payment,1060,-800
+PA-26Q3-015,Personal Auto,2026-Q3,2026-09-13,Reported,1130,5460
+CP-26Q3-010,Commercial Property,2026-Q3,2026-09-14,Reported,1760,11790
+HO-25Q1-014,Homeowners,2025-Q1,2026-09-14,Final payment,710,-660
+HO-26Q2-008,Homeowners,2026-Q2,2026-09-14,Final payment,23660,-18470
+HO-26Q2-013,Homeowners,2026-Q2,2026-09-14,Reported,2920,10450
+PA-26Q3-036,Personal Auto,2026-Q3,2026-09-14,Reported,520,2040
+HO-26Q2-007,Homeowners,2026-Q2,2026-09-15,Reported,12170,31150
+PA-26Q1-018,Personal Auto,2026-Q1,2026-09-15,Payment,2550,-1950
+PA-26Q1-020,Personal Auto,2026-Q1,2026-09-15,Payment,1370,-1030
+CP-25Q4-002,Commercial Property,2025-Q4,2026-09-16,Final payment,11200,-10200
+CP-26Q2-005,Commercial Property,2026-Q2,2026-09-16,Payment,12070,-5050
+HO-26Q3-015,Homeowners,2026-Q3,2026-09-16,Reported,4090,9910
+PA-26Q2-034,Personal Auto,2026-Q2,2026-09-16,Payment,550,-160
+CP-26Q1-001,Commercial Property,2026-Q1,2026-09-18,Final payment,19070,-17020
+CP-26Q3-001,Commercial Property,2026-Q3,2026-09-18,Reported,16220,54960
+CP-26Q3-006,Commercial Property,2026-Q3,2026-09-18,Reported,178410,163840
+HO-26Q2-009,Homeowners,2026-Q2,2026-09-18,Reported and closed,19050,0
+PA-25Q1-026,Personal Auto,2025-Q1,2026-09-18,Payment,1360,-1100
+PA-26Q3-017,Personal Auto,2026-Q3,2026-09-18,Reported and closed,16250,0
+PA-26Q2-001,Personal Auto,2026-Q2,2026-09-19,Reported,920,1970
+CP-26Q2-002,Commercial Property,2026-Q2,2026-09-20,Payment,34250,-15060
+CP-26Q3-005,Commercial Property,2026-Q3,2026-09-20,Reported,5690,17080
+PA-26Q1-026,Personal Auto,2026-Q1,2026-09-20,Final payment,1180,-920
+CP-25Q1-006,Commercial Property,2025-Q1,2026-09-21,Payment,3190,-2650
+CP-25Q3-011,Commercial Property,2025-Q3,2026-09-21,Final payment,18250,-15930
+CP-26Q2-010,Commercial Property,2026-Q2,2026-09-22,Final payment,32930,-23660
+CP-26Q3-004,Commercial Property,2026-Q3,2026-09-22,Reported,6540,33140
+PA-26Q1-017,Personal Auto,2026-Q1,2026-09-22,Payment,710,-130
+PA-26Q2-033,Personal Auto,2026-Q2,2026-09-22,Reported and closed,22020,0
+HO-26Q3-019,Homeowners,2026-Q3,2026-09-23,Reported and closed,7690,0
+CP-25Q3-002,Commercial Property,2025-Q3,2026-09-24,Final payment,7030,-6010
+PA-25Q2-027,Personal Auto,2025-Q2,2026-09-24,Final payment,510,-460
+PA-25Q4-011,Personal Auto,2025-Q4,2026-09-24,Payment,640,-350
+PA-26Q3-024,Personal Auto,2026-Q3,2026-09-26,Reported,2440,3440
+CP-26Q2-003,Commercial Property,2026-Q2,2026-09-27,Payment,68220,-29420
+HO-26Q3-014,Homeowners,2026-Q3,2026-09-27,Reported and closed,14360,0
+PA-25Q2-034,Personal Auto,2025-Q2,2026-09-27,Payment,60,-30
+CP-26Q3-011,Commercial Property,2026-Q3,2026-09-28,Reported,18480,91000
+PA-25Q4-013,Personal Auto,2025-Q4,2026-09-28,Payment,1240,-960

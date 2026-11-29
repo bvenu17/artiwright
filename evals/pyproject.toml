@@ -1,0 +1,11 @@
+[project]
+name = "artiwright-evals"
+version = "0.0.0"
+description = "Agent evals for Artiwright (run from this repository; not a published package)"
+requires-python = ">=3.10"
+classifiers = ["Private :: Do Not Upload"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["."]

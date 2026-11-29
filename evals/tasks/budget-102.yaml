@@ -1,0 +1,56 @@
+id: budget-102
+kind: workbook
+title: Budget versus actual
+prompt: |
+  Make an Excel budget-versus-actual report for the year on a sheet named "Budget".
+  Departments with budget and actual spend ($): Marketing 120,000 / 134,500; Sales 250,000 / 241,000;
+  Engineering 400,000 / 412,300; Support 90,000 / 86,200; HR 60,000 / 58,900.
+  Show for each department the variance (actual minus budget) and variance %, and a total row.
+  Put the data in an Excel table, highlight departments that overspent with conditional formatting,
+  and format money and percentages. All totals and variances must be formulas.
+expect:
+  sheets: ["Budget"]
+  values:
+    - { label: "total budget", equals: 920000 }
+    - { label: "total actual", equals: 932900 }
+    - { label: "total variance", equals: 12900, abs: true }
+    - { label: "Marketing variance %", equals: 0.120833, tolerance: 0.0005, abs: true }
+  tables: 1
+  conditionalFormats: 1
+  formatted: 0.6
+reference:
+  artiwright: |
+    const s = workbook.sheets.get("Sheet1");
+    s.name = "Budget";
+    s.range("A1").values = [
+      ["Department", "Budget", "Actual", "Variance", "Variance %"],
+      ["Marketing", 120000, 134500],
+      ["Sales", 250000, 241000],
+      ["Engineering", 400000, 412300],
+      ["Support", 90000, 86200],
+      ["HR", 60000, 58900],
+    ];
+    s.range("D2:D6").formulas = "=C2-B2";
+    s.range("E2:E6").formulas = "=IF(B2=0,0,D2/B2)";
+    s.range("B2:D6").numberFormat = "currency0";
+    s.range("E2:E6").numberFormat = "percent1";
+    s.tables.add("A1:E6", { name: "Spend", totals: { Department: { label: "Total" }, Budget: "sum", Actual: "sum", Variance: "sum" } });
+    s.range("E7").formula = "=IF(B7=0,0,D7/B7)";
+    s.range("E7").numberFormat = "percent1";
+    s.conditionalFormats.add("D2:D6", { type: "cellIs", operator: ">", value: 0, format: { color: "red-700", bold: true, fill: "red-50" } });
+    s.setColumnWidth("A", 120).setColumnWidth("B:E", 110);
+    return s.range("B7:E7");
+  baseline: |
+    const ws = workbook.addWorksheet("Budget");
+    ws.addRow(["Department", "Budget", "Actual", "Variance", "Variance %"]);
+    const data = [["Marketing", 120000, 134500], ["Sales", 250000, 241000], ["Engineering", 400000, 412300], ["Support", 90000, 86200], ["HR", 60000, 58900]];
+    data.forEach((r, i) => {
+      const n = i + 2;
+      ws.addRow([...r, { formula: `C${n}-B${n}` }, { formula: `D${n}/B${n}` }]);
+    });
+    ws.addRow(["Total", { formula: "SUM(B2:B6)" }, { formula: "SUM(C2:C6)" }, { formula: "SUM(D2:D6)" }, { formula: "D7/B7" }]);
+    ws.getColumn(2).numFmt = "$#,##0";
+    ws.getColumn(3).numFmt = "$#,##0";
+    ws.getColumn(4).numFmt = "$#,##0";
+    ws.getColumn(5).numFmt = "0.0%";
+    ws.addConditionalFormatting({ ref: "D2:D6", rules: [{ type: "cellIs", operator: "greaterThan", formulae: [0], style: { font: { color: { argb: "FF9C0006" } } } }] });

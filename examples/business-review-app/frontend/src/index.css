@@ -1,0 +1,277 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Neutral greys with a faint green cast, and one accent: the deep green of Artiwright's "spruce" deck
+   theme. File types keep their Office colors (orange decks, green workbooks). */
+:root {
+  --radius: 0.75rem;
+  --background: oklch(0.995 0.001 165);
+  --foreground: oklch(0.21 0.012 175);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.21 0.012 175);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.21 0.012 175);
+  --primary: oklch(0.43 0.08 168);
+  --primary-foreground: oklch(0.985 0.004 165);
+  --primary-soft: oklch(0.955 0.025 168);
+  --secondary: oklch(0.962 0.004 165);
+  --secondary-foreground: oklch(0.25 0.012 175);
+  --muted: oklch(0.965 0.003 165);
+  --muted-foreground: oklch(0.52 0.012 175);
+  --accent: oklch(0.953 0.006 165);
+  --accent-foreground: oklch(0.21 0.012 175);
+  --destructive: oklch(0.55 0.2 27);
+  --destructive-foreground: oklch(0.985 0 0);
+  --warning: oklch(0.6 0.13 70);
+  --warning-soft: oklch(0.97 0.04 85);
+  --border: oklch(0.912 0.005 165);
+  --input: oklch(0.89 0.006 165);
+  --ring: oklch(0.55 0.09 168);
+  --sidebar: oklch(0.977 0.003 165);
+  --sidebar-border: oklch(0.92 0.005 165);
+  --deck: oklch(0.62 0.17 42);
+  --deck-soft: oklch(0.96 0.03 50);
+  --sheet: oklch(0.52 0.12 150);
+  --sheet-soft: oklch(0.955 0.035 150);
+  --code: oklch(0.975 0.003 165);
+  --shadow-color: 175 20% 15%;
+}
+
+.dark {
+  --background: oklch(0.17 0.006 175);
+  --foreground: oklch(0.945 0.005 165);
+  --card: oklch(0.205 0.007 175);
+  --card-foreground: oklch(0.945 0.005 165);
+  --popover: oklch(0.215 0.008 175);
+  --popover-foreground: oklch(0.945 0.005 165);
+  --primary: oklch(0.76 0.105 165);
+  --primary-foreground: oklch(0.2 0.03 170);
+  --primary-soft: oklch(0.27 0.035 168);
+  --secondary: oklch(0.255 0.008 175);
+  --secondary-foreground: oklch(0.93 0.005 165);
+  --muted: oklch(0.235 0.007 175);
+  --muted-foreground: oklch(0.69 0.012 170);
+  --accent: oklch(0.26 0.009 175);
+  --accent-foreground: oklch(0.945 0.005 165);
+  --destructive: oklch(0.65 0.19 25);
+  --destructive-foreground: oklch(0.985 0 0);
+  --warning: oklch(0.8 0.13 80);
+  --warning-soft: oklch(0.29 0.045 75);
+  --border: oklch(0.285 0.008 175);
+  --input: oklch(0.32 0.008 175);
+  --ring: oklch(0.7 0.1 165);
+  --sidebar: oklch(0.15 0.006 175);
+  --sidebar-border: oklch(0.255 0.007 175);
+  --deck: oklch(0.72 0.15 45);
+  --deck-soft: oklch(0.29 0.05 45);
+  --sheet: oklch(0.72 0.13 150);
+  --sheet-soft: oklch(0.27 0.045 150);
+  --code: oklch(0.185 0.006 175);
+  --shadow-color: 0 0% 0%;
+}
+
+@theme inline {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-deck: var(--deck);
+  --color-deck-soft: var(--deck-soft);
+  --color-sheet: var(--sheet);
+  --color-sheet-soft: var(--sheet-soft);
+  --color-code: var(--code);
+  --shadow-soft: 0 1px 2px hsl(var(--shadow-color) / 0.05), 0 2px 8px -2px hsl(var(--shadow-color) / 0.07);
+  --shadow-lift: 0 2px 4px hsl(var(--shadow-color) / 0.05), 0 12px 32px -8px hsl(var(--shadow-color) / 0.16);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "cv11", "ss01";
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: color-mix(in oklch, var(--primary) 22%, transparent);
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in oklch, var(--muted-foreground) 35%, transparent) transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Replies and notes rendered from Markdown. */
+@layer components {
+  .markdown {
+    @apply text-[0.9375rem] leading-7 text-foreground;
+    overflow-wrap: anywhere;
+  }
+  .markdown > * + * {
+    @apply mt-3;
+  }
+  .markdown h1 {
+    @apply text-xl font-semibold tracking-tight mt-5 first:mt-0;
+  }
+  .markdown h2 {
+    @apply text-lg font-semibold tracking-tight mt-5 first:mt-0;
+  }
+  .markdown h3,
+  .markdown h4 {
+    @apply text-[0.9375rem] font-semibold mt-4 first:mt-0;
+  }
+  .markdown p {
+    @apply leading-7;
+  }
+  .markdown a {
+    @apply text-primary underline underline-offset-2 decoration-primary/40 hover:decoration-primary;
+  }
+  .markdown strong {
+    @apply font-semibold;
+  }
+  .markdown ul {
+    @apply list-disc pl-5 space-y-1 marker:text-muted-foreground/70;
+  }
+  .markdown ol {
+    @apply list-decimal pl-5 space-y-1 marker:text-muted-foreground;
+  }
+  .markdown li > ul,
+  .markdown li > ol {
+    @apply mt-1;
+  }
+  .markdown blockquote {
+    @apply border-l-2 border-primary/40 pl-4 text-muted-foreground italic;
+  }
+  .markdown hr {
+    @apply my-5 border-border;
+  }
+  .markdown :not(pre) > code {
+    @apply rounded-md border border-border/70 bg-muted px-1.5 py-0.5 font-mono text-[0.8125em];
+  }
+  .markdown pre {
+    @apply overflow-x-auto rounded-lg border border-border bg-code p-3 font-mono text-[0.8125rem] leading-6;
+  }
+  .markdown .table-wrap {
+    @apply my-4 overflow-x-auto rounded-lg border border-border;
+  }
+  .markdown table {
+    @apply w-full border-collapse text-sm;
+    overflow-wrap: normal;
+  }
+  .markdown thead {
+    @apply bg-muted/70;
+  }
+  .markdown th {
+    @apply px-3 py-2 text-left font-medium text-muted-foreground whitespace-nowrap border-b border-border;
+  }
+  .markdown td {
+    @apply px-3 py-2 border-b border-border/70 align-top;
+    min-width: 6rem;
+  }
+  .markdown tbody tr:last-child td {
+    @apply border-b-0;
+  }
+  .markdown tbody tr {
+    @apply transition-colors hover:bg-muted/40;
+  }
+  .markdown .num {
+    @apply text-right tabular-nums whitespace-nowrap;
+  }
+  .markdown.compact {
+    @apply text-sm leading-6;
+  }
+  .markdown.compact h1 {
+    @apply text-base;
+  }
+  .markdown.compact h2 {
+    @apply text-sm uppercase tracking-wide text-muted-foreground;
+  }
+  .markdown.compact h3 {
+    @apply text-sm;
+  }
+  .markdown.compact .table-wrap {
+    @apply my-2;
+  }
+  .markdown.compact th,
+  .markdown.compact td {
+    @apply px-2.5 py-1.5 text-xs;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes step-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@utility animate-step-in {
+  animation: step-in 260ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@utility animate-shimmer {
+  background-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    color-mix(in oklch, var(--foreground) 6%, transparent) 50%,
+    transparent 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.6s linear infinite;
+}

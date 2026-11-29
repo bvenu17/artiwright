@@ -1,0 +1,47 @@
+name: Bug report
+description: Something went wrong, or a file came out wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: How to reproduce it
+      description: The request or code, and the file if you can share it (drag it here). Files with made-up data help most.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Artiwright version
+      description: Output of `npx artiwright --version`, or `pip show artiwright`.
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: How you use it
+      multiple: true
+      options:
+        - MCP client (Claude, Cursor, Codex, Antigravity, …)
+        - Google ADK
+        - LangGraph
+        - Node.js library
+        - HTTP server or Docker
+        - CLI
+  - type: input
+    id: office
+    attributes:
+      label: Where the file was opened
+      description: For example "PowerPoint for Mac 16.89" or "Excel on the web".
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error or tool output
+      render: text

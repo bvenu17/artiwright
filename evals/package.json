@@ -1,0 +1,13 @@
+{
+  "name": "@artiwright/evals",
+  "author": "Venugopal Balaji",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Agent evals for Artiwright: tasks, pptxgenjs and ExcelJS baselines and graders",
+  "license": "Apache-2.0",
+  "type": "module",
+  "dependencies": {
+    "pptxgenjs": "4.0.1",
+    "exceljs": "4.4.0"
+  }
+}

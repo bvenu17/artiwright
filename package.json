@@ -1,0 +1,38 @@
+{
+  "name": "artiwright-monorepo",
+  "author": "Venugopal Balaji",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "buf generate && turbo run build",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "proto:gen": "buf generate",
+    "engine:wasm": "pnpm --filter @artiwright/engine build:wasm",
+    "proto:lint": "buf lint",
+    "corpus:compare": "pnpm --filter @artiwright/corpus build && node corpus/dist/compare.js",
+    "verify": "pnpm install --frozen-lockfile && pnpm lint && pnpm build && pnpm engine:wasm && pnpm typecheck && pnpm test && dotnet test engine/Artiwright.Engine.slnx",
+    "pack:local": "pnpm --filter artiwright pack:local",
+    "pack:smoke": "node scripts/pack-smoke.mjs",
+    "python:vendor": "node scripts/python-vendor.mjs",
+    "plugin": "node scripts/plugin.mjs",
+    "python:test": "cd python && uv run --extra adk --extra langgraph --extra dev pytest -q",
+    "evals:prepare": "pnpm -s build && pnpm -s pack:local && pnpm -s python:vendor",
+    "evals": "pnpm -s evals:prepare && cd python && PYTHONPATH=../evals uv run --extra adk --extra langgraph --extra dev --with langchain-google-genai --with pyyaml --with pdfplumber --with python-pptx --with openpyxl python -m artiwright_evals.run --out ../evals/results",
+    "evals:offline": "pnpm -s evals:prepare && cd python && PYTHONPATH=../evals uv run --extra adk --extra langgraph --extra dev --with langchain-google-genai --with pyyaml --with pdfplumber --with python-pptx --with openpyxl pytest -q -c ../evals/pyproject.toml --rootdir ../evals ../evals/tests"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@bufbuild/buf": "^1.75.0",
+    "@bufbuild/protoc-gen-es": "^2.17.0",
+    "@types/node": "^22.10.0",
+    "turbo": "^2.11.10",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  }
+}

@@ -1,0 +1,9 @@
+id: review-010
+title: Pros and cons decision
+prompt: |
+  Build a 4 to 6 slide decision deck: should we move support to a 24/7 follow-the-sun model?
+  Pros: faster first response (from 9 hours to under 1), serves APAC customers (22% of revenue). Cons: $780K a year, harder quality control, two new regional leads.
+  Recommend a six-month pilot in APAC first.
+expect:
+  slides: [4, 6]
+  facts: ["22%", "$780K", "pilot", "APAC"]

@@ -1,0 +1,39 @@
+id: saas-103
+kind: workbook
+title: SaaS revenue model
+prompt: |
+  Build a 12-month SaaS revenue model in Excel for 2026. Inputs on a sheet named "Inputs": starting MRR of
+  $50,000 in January and 5% net MRR growth per month. On a sheet named "Model", show each month's MRR
+  (January = starting MRR, each later month grows by the rate) and add a native line chart of MRR by month.
+  Summarize December MRR, ARR (December MRR × 12) and total revenue for the year.
+  Use live formulas tied to the inputs, and format the money.
+expect:
+  sheets: ["Inputs", "Model"]
+  values:
+    - { label: "December MRR", equals: 85516.97, tolerance: 0.05 }
+    - { label: "ARR", equals: 1026203.6, tolerance: 0.5 }
+    - { label: "total revenue", equals: 795856.33, tolerance: 0.5 }
+  nativeCharts: 1
+  formatted: 0.6
+reference:
+  artiwright: |
+    const inputs = workbook.sheets.get("Sheet1");
+    inputs.name = "Inputs";
+    inputs.range("A1").values = [["Input", "Value"], ["Starting MRR ($)", 50000], ["Monthly growth", 0.05]];
+    inputs.range("B2").numberFormat = "currency0";
+    inputs.range("B3").numberFormat = "percent1";
+    inputs.range("B2:B3").format({ color: "blue-700", fill: "blue-50" });
+    inputs.range("A1:B1").format({ bold: true });
+    inputs.setColumnWidth("A", 150).setColumnWidth("B", 110);
+    workbook.names.add("StartMRR", "Inputs!$B$2").add("Growth", "Inputs!$B$3");
+    const m = workbook.sheets.add("Model");
+    m.range("A1").values = [["Month", "MRR ($)"], ["Jan"], ["Feb"], ["Mar"], ["Apr"], ["May"], ["Jun"], ["Jul"], ["Aug"], ["Sep"], ["Oct"], ["Nov"], ["Dec"]];
+    m.range("B2").formula = "=StartMRR";
+    m.range("B3:B13").formulas = "=B2*(1+Growth)";
+    m.range("D1").values = [["December MRR", "=B13"], ["ARR", "=B13*12"], ["Revenue 2026", "=SUM(B2:B13)"]];
+    m.range("B2:B13").numberFormat = "currency0";
+    m.range("E1:E3").numberFormat = "currency0";
+    m.range("A1:B1").format({ bold: true, borderBottom: "medium" });
+    m.setColumnWidth("A", 70).setColumnWidth("B", 110).setColumnWidth("D", 130).setColumnWidth("E", 120);
+    m.charts.add("line", { data: "A1:B13", at: "D6", size: { w: 480, h: 260 }, title: "MRR grows 5% a month" });
+    return m.range("D1:E3");

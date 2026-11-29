@@ -1,0 +1,187 @@
+account_id,account_name,segment,region,industry,plan,seats,arr_usd,customer_since,renewal_date,health,nps,open_tickets,csm
+ACC-1001,Foxglove Components,Enterprise,North America,Manufacturing,Enterprise,4110,3338760,2021-03-23,2027-01-23,Healthy,60,3,Marcus Hale
+ACC-1002,Harrow Insurance,Enterprise,APAC,Insurance,Enterprise,1825,2807160,2022-07-18,2027-07-11,Healthy,69,4,Aisha Rahman
+ACC-1003,Bluewater Industries,Enterprise,EMEA,Manufacturing,Enterprise,1788,2765890,2026-03-20,2027-04-26,Healthy,38,0,Priya Natarajan
+ACC-1004,Oakline Credit Union,Enterprise,North America,Financial services,Enterprise,987,2552010,2024-08-03,2027-06-23,Healthy,46,3,Tom Becker
+ACC-1005,Granite Credit Union,Enterprise,North America,Financial services,Enterprise,2405,1969630,2023-11-05,2027-04-29,Watch,13,6,Aisha Rahman
+ACC-1006,Halberd Energy,Enterprise,North America,Energy,Enterprise,5682,1846520,2026-06-09,2026-11-30,At risk,-12,13,Marcus Hale
+ACC-1007,Halcyon Health,Enterprise,North America,Healthcare,Enterprise,4000,1482300,2026-08-12,2029-08-12,Healthy,61,3,Jonas Lindqvist
+ACC-1008,Novari Insurance,Enterprise,EMEA,Insurance,Enterprise,2626,1263940,2024-02-08,2026-12-15,At risk,-6,9,Tom Becker
+ACC-1009,Bellweather Systems,Enterprise,EMEA,Technology,Enterprise,4932,1211560,2023-09-28,2027-06-15,At risk,-27,12,Priya Natarajan
+ACC-1010,Stonebridge County,Enterprise,EMEA,Public sector,Enterprise,4353,942190,2025-02-18,2027-08-17,Watch,11,12,Priya Natarajan
+ACC-1011,Dunmore Retail,Enterprise,North America,Retail,Enterprise,4743,682310,2021-11-04,2026-12-06,At risk,-28,10,Aisha Rahman
+ACC-1012,Alder Credit Union,Enterprise,North America,Financial services,Enterprise,5464,674370,2021-04-30,2027-02-13,Healthy,43,0,Tom Becker
+ACC-1013,Orchard Credit Union,Enterprise,North America,Financial services,Enterprise,1701,618250,2026-09-03,2027-08-25,Healthy,58,0,Marcus Hale
+ACC-1014,Fairhaven Power,Enterprise,North America,Energy,Enterprise,3311,579040,2022-07-14,2026-12-14,Healthy,75,4,Jonas Lindqvist
+ACC-1015,Elmstead Credit Union,Enterprise,North America,Financial services,Enterprise,2536,572940,2021-03-11,2026-10-20,Healthy,48,4,Elena Duarte
+ACC-1016,Brightwater Insurance,Enterprise,North America,Insurance,Enterprise,5319,530770,2025-03-28,2026-12-13,Healthy,50,4,Jonas Lindqvist
+ACC-1017,Ashgrove Freight,Enterprise,EMEA,Logistics,Enterprise,5637,500550,2022-01-26,2027-05-04,Healthy,36,0,Tom Becker
+ACC-1018,Tidewater Manufacturing,Enterprise,North America,Manufacturing,Enterprise,3383,478380,2025-06-09,2027-05-08,Healthy,40,3,Priya Natarajan
+ACC-1019,Meridian Water District,Enterprise,North America,Public sector,Enterprise,3852,473810,2024-03-15,2027-05-07,Healthy,78,0,Priya Natarajan
+ACC-1020,Tidewater Health,Enterprise,EMEA,Healthcare,Enterprise,3809,464690,2023-11-01,2027-05-05,Healthy,38,3,Tom Becker
+ACC-1021,Meridian Insurance,Enterprise,EMEA,Insurance,Enterprise,4214,418900,2026-05-13,2027-06-25,Healthy,42,3,Priya Natarajan
+ACC-1022,Calder Retail,Enterprise,North America,Retail,Enterprise,3331,391190,2020-01-28,2026-12-22,Watch,36,13,Tom Becker
+ACC-1023,Yarrow Energy,Enterprise,North America,Energy,Enterprise,3981,362170,2021-05-27,2027-05-29,Healthy,49,2,Tom Becker
+ACC-1024,Brightwater Mutual,Enterprise,EMEA,Insurance,Enterprise,5002,354530,2022-02-16,2027-06-01,Healthy,77,4,Aisha Rahman
+ACC-1025,Yarrow Power,Enterprise,North America,Energy,Enterprise,4492,348490,2023-05-01,2027-01-10,Healthy,48,0,Aisha Rahman
+ACC-1026,Ashgrove Logistics,Enterprise,North America,Logistics,Enterprise,2150,344680,2021-08-07,2027-01-28,Healthy,63,1,Tom Becker
+ACC-1027,Alder Industries,Enterprise,EMEA,Manufacturing,Enterprise,1579,343260,2024-03-20,2027-08-12,Healthy,78,1,Priya Natarajan
+ACC-1028,Alder Medical Group,Enterprise,North America,Healthcare,Enterprise,3784,343230,2020-02-24,2026-11-08,Healthy,61,4,Elena Duarte
+ACC-1029,Foxglove Insurance,Enterprise,EMEA,Insurance,Enterprise,4278,293690,2020-02-27,2027-09-14,Healthy,72,4,Priya Natarajan
+ACC-1030,Brightwater Transit Authority,Enterprise,North America,Public sector,Enterprise,5882,292920,2020-02-17,2027-01-16,At risk,-24,1,Aisha Rahman
+ACC-1031,Redfern Water District,Enterprise,EMEA,Public sector,Enterprise,1617,291450,2023-09-17,2027-01-07,Healthy,54,0,Tom Becker
+ACC-1032,Evermont Labs,Enterprise,North America,Technology,Enterprise,3372,290570,2022-01-31,2027-06-04,Healthy,52,2,Tom Becker
+ACC-1033,Elmstead Systems,Enterprise,North America,Technology,Enterprise,4628,289030,2024-06-26,2027-09-30,Healthy,51,0,Aisha Rahman
+ACC-1034,Quarryside Industries,Enterprise,North America,Manufacturing,Enterprise,5671,272060,2020-12-15,2027-07-17,Watch,33,0,Jonas Lindqvist
+ACC-1035,Alder Health,Enterprise,North America,Healthcare,Enterprise,1031,271100,2021-02-18,2027-07-22,Healthy,48,2,Aisha Rahman
+ACC-1036,Zephyrine Industries,Enterprise,North America,Manufacturing,Enterprise,4028,271070,2021-05-16,2027-08-11,Healthy,38,3,Priya Natarajan
+ACC-1037,Elmstead Labs,Enterprise,North America,Technology,Enterprise,1640,259030,2025-12-29,2026-12-25,Healthy,79,4,Jonas Lindqvist
+ACC-1038,Brightwater Logistics,Enterprise,EMEA,Logistics,Enterprise,3013,231760,2020-02-24,2027-04-07,Watch,19,13,Elena Duarte
+ACC-1039,Hollis Credit Union,Mid-market,North America,Financial services,Business,750,1217840,2020-08-23,2027-09-12,Healthy,80,0,Tom Becker
+ACC-1040,Ashgrove Bank,Mid-market,APAC,Financial services,Business,334,708520,2022-09-11,2027-07-17,Healthy,51,1,Aisha Rahman
+ACC-1041,Driftwood Labs,Mid-market,North America,Technology,Business,569,592360,2023-10-05,2027-02-22,Watch,5,14,Tom Becker
+ACC-1042,Driftwood Capital,Mid-market,North America,Financial services,Business,171,525460,2025-07-19,2027-05-17,Healthy,68,1,Priya Natarajan
+ACC-1043,Driftwood Industries,Mid-market,North America,Manufacturing,Business,556,406730,2024-02-23,2027-09-27,Healthy,39,0,Jonas Lindqvist
+ACC-1044,Northgate Energy,Mid-market,North America,Energy,Business,416,378860,2021-09-29,2026-10-14,Healthy,53,3,Priya Natarajan
+ACC-1045,Marlow Transit Authority,Mid-market,EMEA,Public sector,Business,841,359570,2021-12-23,2026-12-24,Healthy,35,2,Aisha Rahman
+ACC-1046,Cedarline Medical Group,Mid-market,EMEA,Healthcare,Business,886,357970,2024-02-15,2027-01-04,At risk,-34,13,Elena Duarte
+ACC-1047,Bellweather Logistics,Mid-market,EMEA,Logistics,Business,673,352330,2022-02-20,2027-01-20,Watch,2,6,Marcus Hale
+ACC-1048,Dunmore Power,Mid-market,EMEA,Energy,Business,793,347660,2024-02-21,2027-02-07,Healthy,37,3,Priya Natarajan
+ACC-1049,Lumen Components,Mid-market,EMEA,Manufacturing,Business,344,343970,2026-04-27,2027-02-13,Healthy,66,4,Elena Duarte
+ACC-1050,Cobalt Logistics,Mid-market,APAC,Logistics,Business,693,343790,2021-04-04,2027-01-22,Watch,6,10,Elena Duarte
+ACC-1051,Yarrow Mutual,Mid-market,North America,Insurance,Business,770,337140,2023-02-20,2026-11-01,Healthy,76,0,Marcus Hale
+ACC-1052,Yarrow Medical Group,Mid-market,North America,Healthcare,Business,578,325990,2025-01-22,2027-07-11,Watch,9,6,Marcus Hale
+ACC-1053,Fairhaven Utilities,Mid-market,EMEA,Energy,Business,190,316160,2022-07-20,2026-12-23,Healthy,75,3,Tom Becker
+ACC-1054,Granite Bank,Mid-market,North America,Financial services,Business,669,314200,2020-08-23,2027-02-28,Healthy,75,2,Aisha Rahman
+ACC-1055,Quarryside Medical Group,Mid-market,EMEA,Healthcare,Business,446,313760,2021-04-07,2026-12-22,Healthy,64,1,Aisha Rahman
+ACC-1056,Kestrel Freight,Mid-market,EMEA,Logistics,Business,323,309710,2026-04-26,2027-02-01,Healthy,49,2,Aisha Rahman
+ACC-1057,Pinecrest Freight,Mid-market,North America,Logistics,Business,557,278470,2025-02-26,2027-07-04,Healthy,57,4,Aisha Rahman
+ACC-1058,Elmstead County,Mid-market,North America,Public sector,Business,187,252920,2021-06-29,2027-09-06,Healthy,46,1,Jonas Lindqvist
+ACC-1059,Ivory Gate Labs,Mid-market,EMEA,Technology,Business,778,252810,2020-02-04,2027-04-02,At risk,0,14,Jonas Lindqvist
+ACC-1060,Alder Bank,Mid-market,EMEA,Financial services,Business,554,251690,2022-10-26,2027-08-31,Healthy,43,1,Elena Duarte
+ACC-1061,Elmstead Health,Mid-market,EMEA,Healthcare,Business,519,217610,2025-03-03,2027-04-26,Watch,18,7,Marcus Hale
+ACC-1062,Ridgeway Logistics,Mid-market,North America,Logistics,Business,300,214380,2026-07-20,2027-05-29,Healthy,72,1,Jonas Lindqvist
+ACC-1063,Northgate Insurance,Mid-market,North America,Insurance,Business,549,199840,2024-12-12,2027-08-31,Healthy,55,0,Elena Duarte
+ACC-1064,Evermont Industries,Mid-market,North America,Manufacturing,Business,189,193800,2025-01-10,2026-12-21,Healthy,50,2,Elena Duarte
+ACC-1065,Silverline Transport,Mid-market,North America,Logistics,Business,202,192360,2023-10-19,2027-01-11,At risk,-39,0,Aisha Rahman
+ACC-1066,Elmstead Mutual,Mid-market,EMEA,Insurance,Business,884,182790,2020-10-21,2026-10-24,Healthy,66,2,Jonas Lindqvist
+ACC-1067,Meridian Manufacturing,Mid-market,EMEA,Manufacturing,Business,214,182300,2023-03-06,2026-11-06,Healthy,67,3,Priya Natarajan
+ACC-1068,Marlow Health,Mid-market,EMEA,Healthcare,Business,745,182260,2022-06-05,2027-06-11,Healthy,45,0,Marcus Hale
+ACC-1069,Quarryside Health,Mid-market,EMEA,Healthcare,Business,868,177120,2020-06-26,2026-10-31,Watch,12,4,Tom Becker
+ACC-1070,Driftwood Transport,Mid-market,North America,Logistics,Business,675,172280,2020-08-30,2027-07-11,Watch,16,11,Jonas Lindqvist
+ACC-1071,Foxglove Clinics,Mid-market,North America,Healthcare,Business,518,169440,2021-07-28,2027-05-15,Healthy,68,3,Priya Natarajan
+ACC-1072,Brightwater Outfitters,Mid-market,EMEA,Retail,Business,527,167300,2023-08-31,2027-04-13,Healthy,57,1,Aisha Rahman
+ACC-1073,Fairhaven Software,Mid-market,North America,Technology,Business,208,163910,2025-05-09,2026-11-29,Healthy,44,1,Jonas Lindqvist
+ACC-1074,Juniper Markets,Mid-market,North America,Retail,Business,355,163850,2023-11-21,2027-07-01,Healthy,70,1,Elena Duarte
+ACC-1075,Redfern Mutual,Mid-market,North America,Insurance,Business,851,151940,2023-06-18,2027-07-27,Healthy,50,3,Aisha Rahman
+ACC-1076,Foxglove Manufacturing,Mid-market,North America,Manufacturing,Business,684,149770,2024-08-02,2027-01-20,Healthy,46,1,Jonas Lindqvist
+ACC-1077,Larkspur Water District,Mid-market,North America,Public sector,Business,606,147540,2024-02-29,2027-07-22,Healthy,35,4,Priya Natarajan
+ACC-1078,Tidewater Utilities,Mid-market,North America,Energy,Business,206,145490,2020-02-11,2026-11-03,Healthy,68,4,Elena Duarte
+ACC-1079,Meridian Clinics,Mid-market,APAC,Healthcare,Business,890,142930,2021-09-24,2027-03-18,Healthy,44,1,Elena Duarte
+ACC-1080,Quarryside Assurance,Mid-market,North America,Insurance,Business,730,138840,2020-05-17,2027-01-13,At risk,-3,3,Elena Duarte
+ACC-1081,Marlow Water District,Mid-market,North America,Public sector,Business,532,136570,2022-03-10,2026-10-19,Healthy,49,1,Tom Becker
+ACC-1082,Ashgrove Capital,Mid-market,North America,Financial services,Business,497,126230,2021-02-01,2027-04-16,Watch,4,5,Marcus Hale
+ACC-1083,Oakline Logistics,Mid-market,North America,Logistics,Business,530,122340,2025-10-19,2026-12-16,Healthy,66,3,Priya Natarajan
+ACC-1084,Bellweather Industries,Mid-market,North America,Manufacturing,Business,730,122320,2024-09-07,2027-06-02,Healthy,63,2,Elena Duarte
+ACC-1085,Pinecrest County,Mid-market,North America,Public sector,Business,284,119320,2023-02-20,2027-05-07,Healthy,63,2,Priya Natarajan
+ACC-1086,Bluewater Credit Union,Mid-market,North America,Financial services,Business,424,116200,2022-08-17,2027-05-20,Healthy,35,3,Marcus Hale
+ACC-1087,Glenmoor Utilities,Mid-market,APAC,Energy,Business,576,113260,2020-12-15,2026-12-15,Healthy,58,2,Aisha Rahman
+ACC-1088,Ashgrove Medical Group,Mid-market,North America,Healthcare,Business,657,111620,2021-12-20,2027-01-09,Healthy,40,2,Marcus Hale
+ACC-1089,Oakline Retail,Mid-market,North America,Retail,Business,668,109070,2021-01-03,2027-02-09,Healthy,49,3,Marcus Hale
+ACC-1090,Ironvale Bank,Mid-market,North America,Financial services,Business,212,104050,2021-05-09,2027-04-01,Healthy,55,2,Priya Natarajan
+ACC-1091,Upland Health,Mid-market,North America,Healthcare,Business,746,103700,2022-04-23,2026-12-10,Healthy,80,2,Marcus Hale
+ACC-1092,Evermont Retail,Mid-market,North America,Retail,Business,162,101910,2025-05-25,2027-04-13,Healthy,50,3,Jonas Lindqvist
+ACC-1093,Silverline Outfitters,Mid-market,North America,Retail,Business,771,100340,2021-10-01,2027-03-11,Healthy,57,0,Priya Natarajan
+ACC-1094,Calder Logistics,Mid-market,APAC,Logistics,Business,844,98340,2023-11-07,2027-06-29,Watch,12,11,Tom Becker
+ACC-1095,Foxglove Medical Group,Mid-market,North America,Healthcare,Business,343,95690,2022-11-29,2027-06-25,Healthy,67,1,Marcus Hale
+ACC-1096,Granite Medical Group,Mid-market,North America,Healthcare,Business,843,90470,2025-06-03,2026-10-29,Healthy,55,2,Aisha Rahman
+ACC-1097,Stonebridge Retail,Mid-market,North America,Retail,Business,727,88950,2021-01-12,2027-01-01,Watch,23,5,Tom Becker
+ACC-1098,Keystone Markets,Mid-market,North America,Retail,Business,575,85320,2022-12-07,2027-01-31,At risk,-22,14,Marcus Hale
+ACC-1099,Elmstead Insurance,Mid-market,North America,Insurance,Business,208,84860,2023-07-26,2027-05-22,Watch,9,10,Jonas Lindqvist
+ACC-1100,Hollis Insurance,Mid-market,North America,Insurance,Business,356,83730,2022-05-14,2027-07-14,Healthy,53,2,Tom Becker
+ACC-1101,Ironvale Water District,Mid-market,North America,Public sector,Business,710,82530,2020-06-22,2027-02-25,Watch,9,10,Tom Becker
+ACC-1102,Zephyrine Water District,Mid-market,APAC,Public sector,Business,812,81410,2023-05-01,2027-07-17,Healthy,58,1,Elena Duarte
+ACC-1103,Thornbury Bank,Small business,North America,Financial services,Team,46,245910,2025-12-29,2027-02-04,Healthy,67,4,Priya Natarajan
+ACC-1104,Dunmore Markets,Small business,EMEA,Retail,Team,50,185620,2025-08-10,2027-02-12,Healthy,71,0,Aisha Rahman
+ACC-1105,Foxglove Systems,Small business,EMEA,Technology,Team,73,162550,2024-05-26,2027-06-01,At risk,-15,13,Aisha Rahman
+ACC-1106,Ashgrove Utilities,Small business,North America,Energy,Team,56,148390,2022-06-16,2027-09-30,Healthy,60,3,Marcus Hale
+ACC-1107,Elmstead Energy,Small business,EMEA,Energy,Team,21,137290,2022-10-22,2027-07-03,At risk,-40,5,Marcus Hale
+ACC-1108,Zephyrine Credit Union,Small business,North America,Financial services,Team,123,120610,2025-12-26,2027-04-16,Healthy,76,2,Aisha Rahman
+ACC-1109,Pinecrest Markets,Small business,North America,Retail,Team,104,116080,2021-11-24,2026-10-17,Healthy,41,1,Tom Becker
+ACC-1110,Silverline Logistics,Small business,APAC,Logistics,Team,57,113900,2023-07-31,2026-12-29,Healthy,51,2,Marcus Hale
+ACC-1111,Yarrow Health,Small business,North America,Healthcare,Team,60,112450,2023-05-26,2026-12-19,Healthy,37,4,Marcus Hale
+ACC-1112,Meridian Credit Union,Small business,APAC,Financial services,Team,51,107340,2024-06-10,2027-07-19,Watch,37,4,Jonas Lindqvist
+ACC-1113,Alder Clinics,Small business,North America,Healthcare,Team,63,94170,2024-05-16,2027-09-29,Healthy,46,0,Priya Natarajan
+ACC-1114,Bluewater Health,Small business,North America,Healthcare,Team,113,73220,2023-03-25,2027-03-30,Healthy,60,2,Priya Natarajan
+ACC-1115,Larkspur County,Small business,APAC,Public sector,Team,63,72610,2023-06-17,2027-02-07,Watch,21,9,Priya Natarajan
+ACC-1116,Silverline County,Small business,EMEA,Public sector,Team,37,71190,2022-05-22,2027-05-24,Healthy,80,4,Marcus Hale
+ACC-1117,Tidewater Capital,Small business,North America,Financial services,Team,25,70410,2021-03-12,2027-03-30,Healthy,75,3,Priya Natarajan
+ACC-1118,Ivory Gate Components,Small business,EMEA,Manufacturing,Team,112,67550,2020-10-29,2027-02-10,Healthy,70,1,Aisha Rahman
+ACC-1119,Glenmoor Manufacturing,Small business,North America,Manufacturing,Team,118,66450,2023-03-27,2026-12-04,Watch,18,13,Tom Becker
+ACC-1120,Juniper Logistics,Small business,North America,Logistics,Team,114,64390,2023-05-28,2027-05-03,Healthy,66,4,Marcus Hale
+ACC-1121,Fairhaven Components,Small business,North America,Manufacturing,Team,75,61160,2020-09-11,2027-08-29,Healthy,72,2,Elena Duarte
+ACC-1122,Pinecrest Systems,Small business,North America,Technology,Team,119,59300,2025-12-26,2026-12-15,Healthy,67,4,Elena Duarte
+ACC-1123,Quarryside Capital,Small business,EMEA,Financial services,Team,149,59150,2020-02-17,2027-02-08,Healthy,58,2,Jonas Lindqvist
+ACC-1124,Hollis Mutual,Small business,North America,Insurance,Team,94,58870,2026-04-20,2027-04-04,Watch,12,1,Marcus Hale
+ACC-1125,Ivory Gate Health,Small business,North America,Healthcare,Team,52,56840,2026-01-31,2027-02-16,Watch,1,4,Priya Natarajan
+ACC-1126,Bluewater Logistics,Small business,APAC,Logistics,Team,131,56130,2022-08-19,2027-03-28,Healthy,48,3,Tom Becker
+ACC-1127,Harrow Manufacturing,Small business,North America,Manufacturing,Team,126,52360,2022-09-30,2027-04-17,Healthy,53,0,Elena Duarte
+ACC-1128,Redfern Medical Group,Small business,North America,Healthcare,Team,55,48360,2021-08-11,2027-07-22,Healthy,73,4,Aisha Rahman
+ACC-1129,Tidewater Insurance,Small business,North America,Insurance,Team,52,45140,2025-08-08,2027-04-13,Healthy,46,3,Aisha Rahman
+ACC-1130,Meridian Assurance,Small business,EMEA,Insurance,Team,20,44570,2023-07-11,2026-10-04,Healthy,65,1,Tom Becker
+ACC-1131,Keystone Outfitters,Small business,EMEA,Retail,Team,102,44010,2026-04-24,2026-11-28,At risk,-17,12,Jonas Lindqvist
+ACC-1132,Brightwater Utilities,Small business,North America,Energy,Team,116,43760,2020-01-18,2027-04-29,Watch,7,9,Marcus Hale
+ACC-1133,Harrow Markets,Small business,North America,Retail,Team,113,43420,2020-05-06,2027-02-02,Healthy,47,4,Tom Becker
+ACC-1134,Bluewater Clinics,Small business,APAC,Healthcare,Team,124,43350,2026-07-23,2026-12-31,Healthy,57,0,Tom Becker
+ACC-1135,Upland Logistics,Small business,EMEA,Logistics,Team,61,40000,2025-06-18,2027-06-14,Healthy,37,4,Jonas Lindqvist
+ACC-1136,Westbrook Medical Group,Small business,North America,Healthcare,Team,37,38350,2021-03-31,2026-10-20,Watch,22,6,Jonas Lindqvist
+ACC-1137,Hollis Clinics,Small business,EMEA,Healthcare,Team,25,36460,2024-03-09,2027-08-13,Healthy,50,0,Jonas Lindqvist
+ACC-1138,Fairhaven Mutual,Small business,North America,Insurance,Team,42,36320,2024-12-07,2027-09-02,Healthy,59,4,Marcus Hale
+ACC-1139,Stonebridge Energy,Small business,North America,Energy,Team,30,35890,2025-09-26,2027-01-15,Healthy,47,4,Aisha Rahman
+ACC-1140,Ironvale Credit Union,Small business,EMEA,Financial services,Team,113,35320,2020-07-04,2027-08-20,Healthy,77,2,Priya Natarajan
+ACC-1141,Silverline Medical Group,Small business,North America,Healthcare,Team,66,35080,2021-09-24,2027-05-02,Healthy,57,4,Aisha Rahman
+ACC-1142,Oakline Markets,Small business,North America,Retail,Team,83,34890,2020-03-04,2027-09-08,Healthy,46,4,Aisha Rahman
+ACC-1143,Thornbury Industries,Small business,EMEA,Manufacturing,Team,48,33980,2025-10-18,2026-11-08,Healthy,68,4,Aisha Rahman
+ACC-1144,Dunmore Medical Group,Small business,EMEA,Healthcare,Team,20,33630,2025-01-03,2026-10-11,Watch,28,7,Priya Natarajan
+ACC-1145,Redfern Freight,Small business,EMEA,Logistics,Team,105,33460,2021-04-07,2026-10-18,At risk,-24,3,Jonas Lindqvist
+ACC-1146,Wrenfield Retail,Small business,North America,Retail,Team,130,32910,2023-10-25,2027-09-20,Healthy,79,4,Priya Natarajan
+ACC-1147,Stonebridge Credit Union,Small business,North America,Financial services,Team,77,32680,2024-08-20,2027-03-08,Healthy,80,0,Marcus Hale
+ACC-1148,Alder Assurance,Small business,North America,Insurance,Team,47,32570,2023-02-07,2027-06-23,Healthy,65,3,Priya Natarajan
+ACC-1149,Westbrook Bank,Small business,EMEA,Financial services,Team,107,32330,2022-09-02,2026-12-12,Healthy,54,4,Jonas Lindqvist
+ACC-1150,Bellweather Bank,Small business,North America,Financial services,Team,44,32320,2024-06-28,2027-03-30,Watch,11,4,Aisha Rahman
+ACC-1151,Ironvale Medical Group,Small business,EMEA,Healthcare,Team,134,31760,2020-06-27,2027-01-17,Healthy,58,3,Elena Duarte
+ACC-1152,Cedarline Assurance,Small business,North America,Insurance,Team,32,31650,2024-01-05,2026-10-21,Healthy,57,4,Marcus Hale
+ACC-1153,Juniper Industries,Small business,North America,Manufacturing,Team,125,31370,2026-01-14,2027-08-14,At risk,6,6,Tom Becker
+ACC-1154,Bluewater Power,Small business,North America,Energy,Team,127,29320,2022-07-19,2027-05-20,Healthy,80,4,Elena Duarte
+ACC-1155,Pinecrest Transport,Small business,North America,Logistics,Team,81,29230,2026-04-09,2027-02-11,Healthy,45,1,Priya Natarajan
+ACC-1156,Elmstead Manufacturing,Small business,North America,Manufacturing,Team,27,28890,2023-03-18,2026-10-22,Watch,38,3,Jonas Lindqvist
+ACC-1157,Stonebridge Utilities,Small business,North America,Energy,Team,95,28840,2022-09-03,2027-02-05,Healthy,45,0,Tom Becker
+ACC-1158,Larkspur Energy,Small business,North America,Energy,Team,59,28390,2024-01-25,2027-03-12,Healthy,39,0,Jonas Lindqvist
+ACC-1159,Evermont Medical Group,Small business,North America,Healthcare,Team,107,28090,2021-11-27,2027-04-02,Healthy,35,0,Elena Duarte
+ACC-1160,Cedarline Insurance,Small business,North America,Insurance,Team,26,27890,2024-04-28,2026-10-11,Healthy,60,3,Priya Natarajan
+ACC-1161,Upland Labs,Small business,North America,Technology,Team,104,27210,2024-05-31,2027-08-12,Watch,33,6,Tom Becker
+ACC-1162,Bellweather Capital,Small business,North America,Financial services,Team,65,26540,2020-04-13,2027-03-24,Watch,8,4,Aisha Rahman
+ACC-1163,Bluewater Outfitters,Small business,North America,Retail,Team,136,26460,2024-07-17,2027-04-11,Healthy,72,4,Marcus Hale
+ACC-1164,Glenmoor Labs,Small business,North America,Technology,Team,54,25170,2021-02-09,2027-04-28,Healthy,60,1,Tom Becker
+ACC-1165,Silverline Transit Authority,Small business,EMEA,Public sector,Team,40,24680,2021-01-25,2027-01-11,Watch,36,5,Elena Duarte
+ACC-1166,Northgate Transit Authority,Small business,North America,Public sector,Team,83,24550,2023-11-24,2027-08-28,Healthy,38,0,Tom Becker
+ACC-1167,Lumen Utilities,Small business,North America,Energy,Team,104,24530,2026-05-24,2027-06-12,Healthy,51,0,Priya Natarajan
+ACC-1168,Silverline Industries,Small business,North America,Manufacturing,Team,105,24350,2021-06-07,2027-07-12,Healthy,50,1,Jonas Lindqvist
+ACC-1169,Northgate Freight,Small business,EMEA,Logistics,Team,98,23650,2025-06-25,2026-10-23,Watch,6,12,Aisha Rahman
+ACC-1170,Driftwood Assurance,Small business,North America,Insurance,Team,98,23490,2020-02-18,2027-03-30,Healthy,50,3,Elena Duarte
+ACC-1171,Cobalt Medical Group,Small business,North America,Healthcare,Team,24,23260,2020-05-20,2027-08-25,Healthy,78,4,Priya Natarajan
+ACC-1172,Thornbury Labs,Small business,EMEA,Technology,Team,30,22970,2022-10-01,2027-03-29,Watch,25,11,Elena Duarte
+ACC-1173,Ivory Gate Power,Small business,North America,Energy,Team,134,22940,2021-03-12,2026-10-15,Healthy,45,4,Tom Becker
+ACC-1174,Lumen County,Small business,North America,Public sector,Team,116,22650,2020-01-12,2027-03-07,Healthy,70,0,Aisha Rahman
+ACC-1175,Alder Capital,Small business,North America,Financial services,Team,55,22480,2023-04-22,2027-09-19,Healthy,67,4,Elena Duarte
+ACC-1176,Keystone County,Small business,North America,Public sector,Team,91,22250,2024-10-12,2026-10-06,Healthy,51,4,Elena Duarte
+ACC-1177,Cobalt Health,Small business,North America,Healthcare,Team,150,22240,2025-06-16,2027-04-24,Healthy,74,0,Marcus Hale
+ACC-1178,Elmstead Retail,Small business,North America,Retail,Team,88,21940,2022-10-23,2026-12-02,Healthy,62,0,Elena Duarte
+ACC-1179,Ironvale Clinics,Small business,North America,Healthcare,Team,130,21940,2024-09-07,2027-02-21,Watch,7,11,Tom Becker
+ACC-1180,Upland Outfitters,Small business,North America,Retail,Team,137,21840,2022-04-04,2027-07-08,Healthy,64,3,Elena Duarte
+ACC-1181,Pinecrest Transit Authority,Small business,North America,Public sector,Team,63,21440,2022-04-23,2027-05-08,Healthy,43,0,Jonas Lindqvist
+ACC-1182,Glenmoor Capital,Small business,North America,Financial services,Team,21,21220,2021-06-25,2027-02-19,Healthy,58,3,Marcus Hale
+ACC-1183,Oakline Systems,Small business,North America,Technology,Team,77,21100,2024-03-24,2027-07-25,Healthy,56,2,Marcus Hale
+ACC-1184,Larkspur Industries,Small business,North America,Manufacturing,Team,71,20900,2023-01-27,2027-02-02,Watch,18,10,Tom Becker
+ACC-1185,Yarrow Utilities,Small business,North America,Energy,Team,32,20730,2023-03-12,2027-01-19,Healthy,36,4,Elena Duarte
+ACC-1186,Pinecrest Retail,Small business,North America,Retail,Team,131,18640,2025-08-29,2026-10-31,At risk,-31,4,Priya Natarajan

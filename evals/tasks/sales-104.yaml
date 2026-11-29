@@ -1,0 +1,48 @@
+id: sales-104
+kind: workbook
+title: Sales summary from transactions
+prompt: |
+  Turn these Q3 sales transactions into an Excel workbook. Put the raw data in an Excel table on a sheet named
+  "Data" (columns Region, Rep, Amount) and build a sheet named "Summary" with total sales by region, the
+  overall total, the top rep by total sales and their total, and a native chart of sales by region.
+  Transactions (region, rep, amount in $): East Ana 1200; East Ben 850; East Ana 2300; East Cara 400;
+  West Dev 1900; West Eve 700; West Dev 1500; West Eve 2100; North Fay 950; North Gus 1250; North Fay 600;
+  South Hal 3100; South Ivy 450; South Hal 800; South Ivy 1700; South Hal 900.
+  The summary must use formulas over the data so it updates when transactions change.
+expect:
+  sheets: ["Data", "Summary"]
+  values:
+    - { label: "total sales", equals: 20700 }
+    - { label: "East", equals: 4750 }
+    - { label: "West", equals: 6200 }
+    - { label: "North", equals: 2800 }
+    - { label: "South", equals: 6950 }
+    - { label: "top rep total", equals: 4800 }
+  tables: 1
+  nativeCharts: 1
+  formatted: 0.5
+reference:
+  artiwright: |
+    const d = workbook.sheets.get("Sheet1");
+    d.name = "Data";
+    const rows = [["East","Ana",1200],["East","Ben",850],["East","Ana",2300],["East","Cara",400],["West","Dev",1900],["West","Eve",700],["West","Dev",1500],["West","Eve",2100],["North","Fay",950],["North","Gus",1250],["North","Fay",600],["South","Hal",3100],["South","Ivy",450],["South","Hal",800],["South","Ivy",1700],["South","Hal",900]];
+    d.range("A1").values = [["Region", "Rep", "Amount"], ...rows];
+    d.range("C2:C17").numberFormat = "currency0";
+    d.tables.add("A1:C17", { name: "Sales" });
+    d.setColumnWidth("A:C", 90);
+    const s = workbook.sheets.add("Summary");
+    s.range("A1").values = [["Region", "Sales ($)"], ["East"], ["West"], ["North"], ["South"], ["Total"]];
+    s.range("B2:B5").formulas = "=SUMIFS(Sales[Amount],Sales[Region],A2)";
+    s.range("B6").formula = "=SUM(B2:B5)";
+    s.range("D1").values = [["Rep", "Total ($)"]];
+    s.range("D2").formula = "=SORT(UNIQUE(Sales[Rep]))";
+    s.range("E2:E10").formulas = "=SUMIFS(Sales[Amount],Sales[Rep],D2)";
+    s.range("G1").values = [["Top rep", "=INDEX(D2:D10,MATCH(MAX(E2:E10),E2:E10,0))"], ["Their total", "=MAX(E2:E10)"]];
+    s.range("B2:B6").numberFormat = "currency0";
+    s.range("E2:E10").numberFormat = "currency0";
+    s.range("H2").numberFormat = "currency0";
+    s.range("A1:B1").format({ bold: true, borderBottom: "medium" });
+    s.range("A6:B6").format({ bold: true, borderTop: "thin" });
+    s.setColumnWidth("A:H", 90);
+    s.charts.add("column", { data: "A1:B5", at: "A13", size: { w: 420, h: 240 }, title: "South and West lead Q3 sales" });
+    return s.range("A1:B6");

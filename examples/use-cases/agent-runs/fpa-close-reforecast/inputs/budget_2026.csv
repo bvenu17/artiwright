@@ -1,0 +1,253 @@
+Account,Account name,Period,Budget
+4000,Product sales,2026-01,11128300
+4050,Service revenue,2026-01,616000
+4090,Sales returns and allowances,2026-01,-178800
+5000,Cost of goods sold,2026-01,-7849400
+5100,Inbound freight,2026-01,-417300
+5150,Outbound freight,2026-01,-357700
+6000,Salaries and wages,2026-01,-1242000
+6010,Payroll taxes and benefits,2026-01,-308000
+6020,Sales commissions,2026-01,-188800
+6100,Rent and facilities,2026-01,-228500
+6110,Utilities,2026-01,-47700
+6200,Fuel,2026-01,-94400
+6210,Vehicle maintenance,2026-01,-39700
+6300,Advertising,2026-01,-84500
+6310,Trade shows,2026-01,-29800
+6400,Software subscriptions,2026-01,-61600
+6410,Professional fees,2026-01,-54600
+6420,Insurance,2026-01,-37800
+6430,Travel and entertainment,2026-01,-43700
+6440,Bank charges,2026-01,-8900
+6450,Recruiting,2026-01,-13900
+4000,Product sales,2026-02,11370200
+4050,Service revenue,2026-02,629400
+4090,Sales returns and allowances,2026-02,-182700
+5000,Cost of goods sold,2026-02,-8020100
+5100,Inbound freight,2026-02,-426400
+5150,Outbound freight,2026-02,-365500
+6000,Salaries and wages,2026-02,-1269000
+6010,Payroll taxes and benefits,2026-02,-314700
+6020,Sales commissions,2026-02,-192900
+6100,Rent and facilities,2026-02,-233500
+6110,Utilities,2026-02,-48700
+6200,Fuel,2026-02,-96400
+6210,Vehicle maintenance,2026-02,-40600
+6300,Advertising,2026-02,-86300
+6310,Trade shows,2026-02,-30500
+6400,Software subscriptions,2026-02,-62900
+6410,Professional fees,2026-02,-55800
+6420,Insurance,2026-02,-38600
+6430,Travel and entertainment,2026-02,-44700
+6440,Bank charges,2026-02,-9100
+6450,Recruiting,2026-02,-14200
+4000,Product sales,2026-03,12096000
+4050,Service revenue,2026-03,669600
+4090,Sales returns and allowances,2026-03,-194400
+5000,Cost of goods sold,2026-03,-8532000
+5100,Inbound freight,2026-03,-453600
+5150,Outbound freight,2026-03,-388800
+6000,Salaries and wages,2026-03,-1350000
+6010,Payroll taxes and benefits,2026-03,-334800
+6020,Sales commissions,2026-03,-205200
+6100,Rent and facilities,2026-03,-248400
+6110,Utilities,2026-03,-51800
+6200,Fuel,2026-03,-102600
+6210,Vehicle maintenance,2026-03,-43200
+6300,Advertising,2026-03,-91800
+6310,Trade shows,2026-03,-32400
+6400,Software subscriptions,2026-03,-67000
+6410,Professional fees,2026-03,-59400
+6420,Insurance,2026-03,-41000
+6430,Travel and entertainment,2026-03,-47500
+6440,Bank charges,2026-03,-9700
+6450,Recruiting,2026-03,-15100
+4000,Product sales,2026-04,12337900
+4050,Service revenue,2026-04,683000
+4090,Sales returns and allowances,2026-04,-198300
+5000,Cost of goods sold,2026-04,-8702600
+5100,Inbound freight,2026-04,-462700
+5150,Outbound freight,2026-04,-396600
+6000,Salaries and wages,2026-04,-1377000
+6010,Payroll taxes and benefits,2026-04,-341500
+6020,Sales commissions,2026-04,-209300
+6100,Rent and facilities,2026-04,-253400
+6110,Utilities,2026-04,-52900
+6200,Fuel,2026-04,-104700
+6210,Vehicle maintenance,2026-04,-44100
+6300,Advertising,2026-04,-93600
+6310,Trade shows,2026-04,-33000
+6400,Software subscriptions,2026-04,-68300
+6410,Professional fees,2026-04,-60600
+6420,Insurance,2026-04,-41900
+6430,Travel and entertainment,2026-04,-48500
+6440,Bank charges,2026-04,-9900
+6450,Recruiting,2026-04,-15400
+4000,Product sales,2026-05,12579800
+4050,Service revenue,2026-05,696400
+4090,Sales returns and allowances,2026-05,-202200
+5000,Cost of goods sold,2026-05,-8873300
+5100,Inbound freight,2026-05,-471700
+5150,Outbound freight,2026-05,-404400
+6000,Salaries and wages,2026-05,-1404000
+6010,Payroll taxes and benefits,2026-05,-348200
+6020,Sales commissions,2026-05,-213400
+6100,Rent and facilities,2026-05,-258300
+6110,Utilities,2026-05,-53900
+6200,Fuel,2026-05,-106700
+6210,Vehicle maintenance,2026-05,-44900
+6300,Advertising,2026-05,-95500
+6310,Trade shows,2026-05,-33700
+6400,Software subscriptions,2026-05,-69600
+6410,Professional fees,2026-05,-61800
+6420,Insurance,2026-05,-42700
+6430,Travel and entertainment,2026-05,-49400
+6440,Bank charges,2026-05,-10100
+6450,Recruiting,2026-05,-15700
+4000,Product sales,2026-06,12458900
+4050,Service revenue,2026-06,689700
+4090,Sales returns and allowances,2026-06,-200200
+5000,Cost of goods sold,2026-06,-8788000
+5100,Inbound freight,2026-06,-467200
+5150,Outbound freight,2026-06,-400500
+6000,Salaries and wages,2026-06,-1390500
+6010,Payroll taxes and benefits,2026-06,-344800
+6020,Sales commissions,2026-06,-211400
+6100,Rent and facilities,2026-06,-255900
+6110,Utilities,2026-06,-53400
+6200,Fuel,2026-06,-105700
+6210,Vehicle maintenance,2026-06,-44500
+6300,Advertising,2026-06,-94600
+6310,Trade shows,2026-06,-33400
+6400,Software subscriptions,2026-06,-69000
+6410,Professional fees,2026-06,-61200
+6420,Insurance,2026-06,-42300
+6430,Travel and entertainment,2026-06,-48900
+6440,Bank charges,2026-06,-10000
+6450,Recruiting,2026-06,-15600
+4000,Product sales,2026-07,12700800
+4050,Service revenue,2026-07,703100
+4090,Sales returns and allowances,2026-07,-204100
+5000,Cost of goods sold,2026-07,-8958600
+5100,Inbound freight,2026-07,-476300
+5150,Outbound freight,2026-07,-408200
+6000,Salaries and wages,2026-07,-1417500
+6010,Payroll taxes and benefits,2026-07,-351500
+6020,Sales commissions,2026-07,-215500
+6100,Rent and facilities,2026-07,-260800
+6110,Utilities,2026-07,-54400
+6200,Fuel,2026-07,-107700
+6210,Vehicle maintenance,2026-07,-45400
+6300,Advertising,2026-07,-96400
+6310,Trade shows,2026-07,-34000
+6400,Software subscriptions,2026-07,-70300
+6410,Professional fees,2026-07,-62400
+6420,Insurance,2026-07,-43100
+6430,Travel and entertainment,2026-07,-49900
+6440,Bank charges,2026-07,-10200
+6450,Recruiting,2026-07,-15900
+4000,Product sales,2026-08,12821800
+4050,Service revenue,2026-08,709800
+4090,Sales returns and allowances,2026-08,-206100
+5000,Cost of goods sold,2026-08,-9043900
+5100,Inbound freight,2026-08,-480800
+5150,Outbound freight,2026-08,-412100
+6000,Salaries and wages,2026-08,-1431000
+6010,Payroll taxes and benefits,2026-08,-354900
+6020,Sales commissions,2026-08,-217500
+6100,Rent and facilities,2026-08,-263300
+6110,Utilities,2026-08,-55000
+6200,Fuel,2026-08,-108800
+6210,Vehicle maintenance,2026-08,-45800
+6300,Advertising,2026-08,-97300
+6310,Trade shows,2026-08,-34300
+6400,Software subscriptions,2026-08,-71000
+6410,Professional fees,2026-08,-63000
+6420,Insurance,2026-08,-43500
+6430,Travel and entertainment,2026-08,-50400
+6440,Bank charges,2026-08,-10300
+6450,Recruiting,2026-08,-16000
+4000,Product sales,2026-09,13063700
+4050,Service revenue,2026-09,723200
+4090,Sales returns and allowances,2026-09,-210000
+5000,Cost of goods sold,2026-09,-9214600
+5100,Inbound freight,2026-09,-489900
+5150,Outbound freight,2026-09,-419900
+6000,Salaries and wages,2026-09,-1458000
+6010,Payroll taxes and benefits,2026-09,-361600
+6020,Sales commissions,2026-09,-221600
+6100,Rent and facilities,2026-09,-268300
+6110,Utilities,2026-09,-56000
+6200,Fuel,2026-09,-110800
+6210,Vehicle maintenance,2026-09,-46700
+6300,Advertising,2026-09,-99100
+6310,Trade shows,2026-09,-35000
+6400,Software subscriptions,2026-09,-72300
+6410,Professional fees,2026-09,-64200
+6420,Insurance,2026-09,-44300
+6430,Travel and entertainment,2026-09,-51300
+6440,Bank charges,2026-09,-10500
+6450,Recruiting,2026-09,-16300
+4000,Product sales,2026-10,12942700
+4050,Service revenue,2026-10,716500
+4090,Sales returns and allowances,2026-10,-208000
+5000,Cost of goods sold,2026-10,-9129200
+5100,Inbound freight,2026-10,-485400
+5150,Outbound freight,2026-10,-416000
+6000,Salaries and wages,2026-10,-1444500
+6010,Payroll taxes and benefits,2026-10,-358200
+6020,Sales commissions,2026-10,-219600
+6100,Rent and facilities,2026-10,-265800
+6110,Utilities,2026-10,-55500
+6200,Fuel,2026-10,-109800
+6210,Vehicle maintenance,2026-10,-46200
+6300,Advertising,2026-10,-98200
+6310,Trade shows,2026-10,-34700
+6400,Software subscriptions,2026-10,-71600
+6410,Professional fees,2026-10,-63600
+6420,Insurance,2026-10,-43900
+6430,Travel and entertainment,2026-10,-50800
+6440,Bank charges,2026-10,-10400
+6450,Recruiting,2026-10,-16200
+4000,Product sales,2026-11,12579800
+4050,Service revenue,2026-11,696400
+4090,Sales returns and allowances,2026-11,-202200
+5000,Cost of goods sold,2026-11,-8873300
+5100,Inbound freight,2026-11,-471700
+5150,Outbound freight,2026-11,-404400
+6000,Salaries and wages,2026-11,-1404000
+6010,Payroll taxes and benefits,2026-11,-348200
+6020,Sales commissions,2026-11,-213400
+6100,Rent and facilities,2026-11,-258300
+6110,Utilities,2026-11,-53900
+6200,Fuel,2026-11,-106700
+6210,Vehicle maintenance,2026-11,-44900
+6300,Advertising,2026-11,-95500
+6310,Trade shows,2026-11,-33700
+6400,Software subscriptions,2026-11,-69600
+6410,Professional fees,2026-11,-61800
+6420,Insurance,2026-11,-42700
+6430,Travel and entertainment,2026-11,-49400
+6440,Bank charges,2026-11,-10100
+6450,Recruiting,2026-11,-15700
+4000,Product sales,2026-12,11733100
+4050,Service revenue,2026-12,649500
+4090,Sales returns and allowances,2026-12,-188600
+5000,Cost of goods sold,2026-12,-8276000
+5100,Inbound freight,2026-12,-440000
+5150,Outbound freight,2026-12,-377100
+6000,Salaries and wages,2026-12,-1309500
+6010,Payroll taxes and benefits,2026-12,-324800
+6020,Sales commissions,2026-12,-199000
+6100,Rent and facilities,2026-12,-240900
+6110,Utilities,2026-12,-50300
+6200,Fuel,2026-12,-99500
+6210,Vehicle maintenance,2026-12,-41900
+6300,Advertising,2026-12,-89000
+6310,Trade shows,2026-12,-31400
+6400,Software subscriptions,2026-12,-65000
+6410,Professional fees,2026-12,-57600
+6420,Insurance,2026-12,-39800
+6430,Travel and entertainment,2026-12,-46100
+6440,Bank charges,2026-12,-9400
+6450,Recruiting,2026-12,-14700

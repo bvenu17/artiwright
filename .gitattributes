@@ -1,0 +1,20 @@
+* text=auto eol=lf
+
+# Office files, fonts and images are binary.
+*.pptx binary
+*.potx binary
+*.xlsx binary
+*.xltx binary
+*.ttf binary
+*.otf binary
+*.png binary
+*.gif binary
+*.jpg binary
+*.emf binary
+*.wmf binary
+*.tgz binary
+
+# Generated sources: collapsed in diffs and left out of language stats.
+packages/render/src/geometry/gen/presets.ts linguist-generated
+packages/fonts/src/metrics-data.ts linguist-generated
+packages/*/src/help-catalog.ts linguist-generated

@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Artiwright.Engine/Artiwright.Engine.csproj" />
+    <Project Path="src/Artiwright.Engine.Cli/Artiwright.Engine.Cli.csproj" />
+    <Project Path="src/Artiwright.Engine.Wasm/Artiwright.Engine.Wasm.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Artiwright.Engine.Tests/Artiwright.Engine.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,42 @@
+{
+  "name": "@artiwright/compose",
+  "author": "Venugopal Balaji",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Compose slides from rows, columns, grids and boxes (JSX or plain objects); lowered to native, editable objects",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./jsx-runtime": {
+      "types": "./dist/jsx-runtime.d.ts",
+      "default": "./dist/jsx-runtime.js"
+    },
+    "./jsx-dev-runtime": {
+      "types": "./dist/jsx-runtime.d.ts",
+      "default": "./dist/jsx-runtime.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "node ../../scripts/clean-dist.mjs && tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --testTimeout=60000"
+  },
+  "dependencies": {
+    "@bufbuild/protobuf": "^2.17.0",
+    "@artiwright/model": "workspace:*",
+    "@artiwright/presentation": "workspace:*",
+    "@artiwright/render": "workspace:*",
+    "@artiwright/tokens": "workspace:*",
+    "yoga-layout": "3.2.1"
+  },
+  "devDependencies": {
+    "ts-morph": "^28.0.0"
+  }
+}

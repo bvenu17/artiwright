@@ -1,0 +1,1739 @@
+Subject ID,Site ID,Country,Screening date,Status,Randomized on,Criterion type,Fail reason
+US-110-001,US-110,United States,2025-03-06,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-108-003,US-108,United States,2025-03-10,Randomized,2025-04-08,,
+PL-102-002,PL-102,Poland,2025-03-12,Randomized,2025-03-30,,
+US-108-002,US-108,United States,2025-03-15,Randomized,2025-04-07,,
+US-108-005,US-108,United States,2025-03-16,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-106-001,US-106,United States,2025-03-17,Randomized,2025-04-05,,
+US-110-003,US-110,United States,2025-03-19,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-108-004,US-108,United States,2025-03-22,Randomized,2025-04-16,,
+PL-104-001,PL-104,Poland,2025-03-24,Randomized,2025-04-11,,
+PL-104-002,PL-104,Poland,2025-03-24,Randomized,2025-04-21,,
+US-105-001,US-105,United States,2025-03-25,Randomized,2025-04-13,,
+US-110-002,US-110,United States,2025-03-27,Randomized,2025-04-26,,
+PL-102-001,PL-102,Poland,2025-03-30,Withdrawn,,Other,Consent withdrawn
+US-105-002,US-105,United States,2025-03-30,Randomized,2025-04-19,,
+US-108-001,US-108,United States,2025-03-30,Randomized,2025-04-24,,
+PL-104-003,PL-104,Poland,2025-04-02,Randomized,2025-05-02,,
+US-108-007,US-108,United States,2025-04-04,Randomized,2025-04-18,,
+US-110-004,US-110,United States,2025-04-05,Withdrawn,,Other,Consent withdrawn
+PL-104-005,PL-104,Poland,2025-04-06,Randomized,2025-05-01,,
+PL-104-008,PL-104,Poland,2025-04-06,Randomized,2025-04-25,,
+PL-104-006,PL-104,Poland,2025-04-08,Randomized,2025-05-08,,
+US-105-003,US-105,United States,2025-04-08,Randomized,2025-05-04,,
+PL-104-004,PL-104,Poland,2025-04-12,Randomized,2025-04-30,,
+US-106-004,US-106,United States,2025-04-14,Screen failed,,Inclusion,I-02 Age outside 30-80
+US-110-005,US-110,United States,2025-04-16,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-108-009,US-108,United States,2025-04-17,Screen failed,,Other,O-02 Screening window expired
+US-106-002,US-106,United States,2025-04-19,Screen failed,,Exclusion,E-11 CV event in past 6 months
+PL-104-007,PL-104,Poland,2025-04-20,Randomized,2025-05-17,,
+US-103-002,US-103,United States,2025-04-20,Randomized,2025-05-07,,
+PL-102-003,PL-102,Poland,2025-04-21,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-102-004,PL-102,Poland,2025-04-21,Randomized,2025-05-10,,
+US-109-002,US-109,United States,2025-04-21,Withdrawn,,Other,Consent withdrawn
+PL-105-001,PL-105,Poland,2025-04-24,Randomized,2025-05-21,,
+US-103-001,US-103,United States,2025-04-24,Randomized,2025-05-11,,
+US-108-010,US-108,United States,2025-04-24,Randomized,2025-05-25,,
+US-108-008,US-108,United States,2025-04-25,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-106-003,US-106,United States,2025-04-26,Randomized,2025-05-22,,
+US-108-006,US-108,United States,2025-04-26,Randomized,2025-05-11,,
+US-109-001,US-109,United States,2025-04-27,Randomized,2025-05-25,,
+US-108-011,US-108,United States,2025-05-02,Withdrawn,,Other,Consent withdrawn
+PL-104-015,PL-104,Poland,2025-05-03,Randomized,2025-05-25,,
+US-103-005,US-103,United States,2025-05-04,Randomized,2025-06-01,,
+PL-104-011,PL-104,Poland,2025-05-06,Withdrawn,,Other,Consent withdrawn
+PL-104-013,PL-104,Poland,2025-05-06,Withdrawn,,Other,Consent withdrawn
+PL-105-002,PL-105,Poland,2025-05-07,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+US-109-005,US-109,United States,2025-05-07,Withdrawn,,Other,Consent withdrawn
+PL-105-006,PL-105,Poland,2025-05-08,Randomized,2025-06-01,,
+PL-105-007,PL-105,Poland,2025-05-08,Randomized,2025-06-04,,
+US-106-005,US-106,United States,2025-05-09,Randomized,2025-06-03,,
+PL-105-005,PL-105,Poland,2025-05-10,Withdrawn,,Other,Consent withdrawn
+US-104-002,US-104,United States,2025-05-10,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+PL-104-012,PL-104,Poland,2025-05-12,Randomized,2025-06-01,,
+PL-104-010,PL-104,Poland,2025-05-13,Randomized,2025-05-28,,
+PL-102-006,PL-102,Poland,2025-05-14,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-104-004,US-104,United States,2025-05-14,Randomized,2025-05-28,,
+US-108-012,US-108,United States,2025-05-16,Screen failed,,Exclusion,E-07 eGFR below 25
+US-101-002,US-101,United States,2025-05-17,Randomized,2025-06-15,,
+PL-103-001,PL-103,Poland,2025-05-18,Screen failed,,Exclusion,E-11 CV event in past 6 months
+US-103-004,US-103,United States,2025-05-18,Randomized,2025-06-19,,
+US-104-005,US-104,United States,2025-05-18,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-106-006,US-106,United States,2025-05-18,Screen failed,,Exclusion,E-07 eGFR below 25
+US-109-003,US-109,United States,2025-05-18,Randomized,2025-06-09,,
+PL-103-002,PL-103,Poland,2025-05-19,Randomized,2025-06-07,,
+PL-104-014,PL-104,Poland,2025-05-19,Randomized,2025-06-18,,
+US-107-002,US-107,United States,2025-05-20,Withdrawn,,Other,Consent withdrawn
+PL-105-004,PL-105,Poland,2025-05-21,Randomized,2025-06-25,,
+US-101-001,US-101,United States,2025-05-21,Randomized,2025-06-07,,
+US-109-004,US-109,United States,2025-05-21,Randomized,2025-06-23,,
+PL-104-009,PL-104,Poland,2025-05-23,Randomized,2025-06-27,,
+US-103-003,US-103,United States,2025-05-23,Randomized,2025-06-18,,
+PL-106-002,PL-106,Poland,2025-05-24,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-104-001,US-104,United States,2025-05-24,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-104-003,US-104,United States,2025-05-25,Randomized,2025-06-25,,
+US-110-007,US-110,United States,2025-05-25,Randomized,2025-06-27,,
+PL-101-001,PL-101,Poland,2025-05-26,Screen failed,,Inclusion,I-02 Age outside 30-80
+PL-102-005,PL-102,Poland,2025-05-27,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-107-001,US-107,United States,2025-05-29,Randomized,2025-06-20,,
+PL-105-003,PL-105,Poland,2025-05-30,Randomized,2025-06-19,,
+PL-106-001,PL-106,Poland,2025-05-30,Screen failed,,Exclusion,E-07 eGFR below 25
+US-110-006,US-110,United States,2025-05-30,Screen failed,,Exclusion,E-11 CV event in past 6 months
+PL-101-006,PL-101,Poland,2025-06-02,Randomized,2025-06-30,,
+US-104-010,US-104,United States,2025-06-03,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-108-014,US-108,United States,2025-06-03,Randomized,2025-06-26,,
+US-108-016,US-108,United States,2025-06-03,Randomized,2025-06-19,,
+PL-101-005,PL-101,Poland,2025-06-04,Randomized,2025-07-09,,
+PL-105-008,PL-105,Poland,2025-06-04,Randomized,2025-06-21,,
+PL-106-005,PL-106,Poland,2025-06-04,Randomized,2025-07-05,,
+US-110-009,US-110,United States,2025-06-04,Randomized,2025-06-22,,
+PL-102-008,PL-102,Poland,2025-06-05,Randomized,2025-07-09,,
+PL-104-018,PL-104,Poland,2025-06-05,Randomized,2025-06-22,,
+PL-106-004,PL-106,Poland,2025-06-05,Screen failed,,Exclusion,E-07 eGFR below 25
+US-101-004,US-101,United States,2025-06-05,Randomized,2025-07-05,,
+US-102-001,US-102,United States,2025-06-05,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-106-007,US-106,United States,2025-06-05,Randomized,2025-06-29,,
+PL-106-003,PL-106,Poland,2025-06-06,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-109-009,US-109,United States,2025-06-06,Randomized,2025-07-07,,
+PL-104-016,PL-104,Poland,2025-06-07,Randomized,2025-06-24,,
+US-107-005,US-107,United States,2025-06-07,Screen failed,,Exclusion,E-07 eGFR below 25
+PL-101-003,PL-101,Poland,2025-06-08,Randomized,2025-06-26,,
+US-101-005,US-101,United States,2025-06-08,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-110-010,US-110,United States,2025-06-08,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-104-009,US-104,United States,2025-06-09,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+PL-105-009,PL-105,Poland,2025-06-10,Randomized,2025-07-01,,
+US-104-008,US-104,United States,2025-06-10,Randomized,2025-06-24,,
+US-109-007,US-109,United States,2025-06-10,Randomized,2025-06-27,,
+PL-106-006,PL-106,Poland,2025-06-11,Randomized,2025-07-13,,
+US-104-007,US-104,United States,2025-06-11,Randomized,2025-06-30,,
+PL-104-017,PL-104,Poland,2025-06-12,Randomized,2025-06-29,,
+US-110-008,US-110,United States,2025-06-12,Screen failed,,Other,O-02 Screening window expired
+PL-103-004,PL-103,Poland,2025-06-13,Randomized,2025-07-03,,
+US-108-015,US-108,United States,2025-06-13,Randomized,2025-07-07,,
+PL-104-019,PL-104,Poland,2025-06-14,Screen failed,,Exclusion,E-11 CV event in past 6 months
+US-106-010,US-106,United States,2025-06-14,Screen failed,,Exclusion,E-07 eGFR below 25
+US-108-017,US-108,United States,2025-06-15,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+US-106-009,US-106,United States,2025-06-16,Randomized,2025-07-10,,
+US-107-003,US-107,United States,2025-06-17,Randomized,2025-07-19,,
+US-102-003,US-102,United States,2025-06-18,Randomized,2025-07-13,,
+US-104-006,US-104,United States,2025-06-18,Randomized,2025-07-12,,
+US-104-011,US-104,United States,2025-06-19,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-103-006,US-103,United States,2025-06-20,Randomized,2025-07-25,,
+PL-102-007,PL-102,Poland,2025-06-21,Randomized,2025-07-06,,
+US-107-004,US-107,United States,2025-06-22,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-101-002,PL-101,Poland,2025-06-23,Randomized,2025-07-23,,
+US-103-008,US-103,United States,2025-06-24,Withdrawn,,Other,Consent withdrawn
+US-106-008,US-106,United States,2025-06-24,Randomized,2025-07-27,,
+US-102-002,US-102,United States,2025-06-25,Randomized,2025-07-17,,
+US-105-004,US-105,United States,2025-06-25,Withdrawn,,Other,Consent withdrawn
+US-109-008,US-109,United States,2025-06-26,Randomized,2025-07-11,,
+DE-104-001,DE-104,Germany,2025-06-27,Randomized,2025-07-23,,
+PL-103-003,PL-103,Poland,2025-06-27,Randomized,2025-07-30,,
+US-103-007,US-103,United States,2025-06-27,Withdrawn,,Other,Consent withdrawn
+PL-101-004,PL-101,Poland,2025-06-28,Randomized,2025-08-02,,
+US-101-003,US-101,United States,2025-06-28,Randomized,2025-07-29,,
+US-108-013,US-108,United States,2025-06-29,Randomized,2025-07-28,,
+US-109-006,US-109,United States,2025-06-29,Randomized,2025-08-03,,
+US-101-006,US-101,United States,2025-07-01,Withdrawn,,Other,Consent withdrawn
+PL-102-009,PL-102,Poland,2025-07-02,Randomized,2025-07-28,,
+PL-105-010,PL-105,Poland,2025-07-02,Randomized,2025-07-29,,
+US-103-009,US-103,United States,2025-07-02,Randomized,2025-08-06,,
+US-108-019,US-108,United States,2025-07-02,Screen failed,,Exclusion,E-11 CV event in past 6 months
+US-110-013,US-110,United States,2025-07-03,Randomized,2025-07-29,,
+ES-102-001,ES-102,Spain,2025-07-05,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+US-108-020,US-108,United States,2025-07-05,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-109-011,US-109,United States,2025-07-05,Randomized,2025-07-26,,
+PL-101-011,PL-101,Poland,2025-07-06,Randomized,2025-08-02,,
+PL-105-011,PL-105,Poland,2025-07-06,Randomized,2025-08-06,,
+DE-104-002,DE-104,Germany,2025-07-07,Withdrawn,,Other,Consent withdrawn
+ES-104-001,ES-104,Spain,2025-07-07,Randomized,2025-08-03,,
+PL-101-010,PL-101,Poland,2025-07-07,Randomized,2025-08-08,,
+DE-104-003,DE-104,Germany,2025-07-09,Randomized,2025-08-12,,
+PL-101-008,PL-101,Poland,2025-07-09,Randomized,2025-08-08,,
+PL-102-010,PL-102,Poland,2025-07-09,Screen failed,,Exclusion,E-11 CV event in past 6 months
+US-102-008,US-102,United States,2025-07-09,Randomized,2025-07-23,,
+US-110-012,US-110,United States,2025-07-09,Randomized,2025-07-23,,
+PL-105-012,PL-105,Poland,2025-07-10,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+US-103-010,US-103,United States,2025-07-11,Randomized,2025-08-08,,
+US-104-017,US-104,United States,2025-07-11,Randomized,2025-08-06,,
+PL-103-007,PL-103,Poland,2025-07-12,Randomized,2025-08-14,,
+PL-104-022,PL-104,Poland,2025-07-12,Randomized,2025-08-10,,
+PL-106-008,PL-106,Poland,2025-07-12,Screen failed,,Exclusion,E-07 eGFR below 25
+US-102-005,US-102,United States,2025-07-12,Withdrawn,,Other,Consent withdrawn
+US-104-016,US-104,United States,2025-07-13,Randomized,2025-07-31,,
+US-106-011,US-106,United States,2025-07-13,Randomized,2025-07-30,,
+PL-101-007,PL-101,Poland,2025-07-14,Randomized,2025-08-07,,
+US-102-004,US-102,United States,2025-07-15,Randomized,2025-08-05,,
+US-104-014,US-104,United States,2025-07-16,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+PL-106-007,PL-106,Poland,2025-07-18,Randomized,2025-08-13,,
+US-103-011,US-103,United States,2025-07-18,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-107-008,US-107,United States,2025-07-18,Randomized,2025-08-18,,
+PL-103-005,PL-103,Poland,2025-07-19,Randomized,2025-08-08,,
+PL-104-024,PL-104,Poland,2025-07-19,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-101-008,US-101,United States,2025-07-19,Randomized,2025-08-12,,
+US-102-009,US-102,United States,2025-07-19,Randomized,2025-08-08,,
+US-104-015,US-104,United States,2025-07-20,Randomized,2025-08-05,,
+US-106-013,US-106,United States,2025-07-21,Randomized,2025-08-18,,
+PL-106-012,PL-106,Poland,2025-07-22,Randomized,2025-08-15,,
+US-109-010,US-109,United States,2025-07-22,Randomized,2025-08-08,,
+DE-101-001,DE-101,Germany,2025-07-23,Randomized,2025-08-15,,
+ES-102-003,ES-102,Spain,2025-07-23,Randomized,2025-08-09,,
+US-104-013,US-104,United States,2025-07-23,Randomized,2025-08-26,,
+US-105-005,US-105,United States,2025-07-23,Randomized,2025-08-23,,
+US-110-011,US-110,United States,2025-07-23,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+DE-101-003,DE-101,Germany,2025-07-24,Randomized,2025-08-17,,
+PL-104-025,PL-104,Poland,2025-07-24,Randomized,2025-08-27,,
+US-102-007,US-102,United States,2025-07-24,Randomized,2025-08-27,,
+US-107-007,US-107,United States,2025-07-24,Randomized,2025-08-21,,
+PL-101-009,PL-101,Poland,2025-07-25,Randomized,2025-08-14,,
+DE-101-002,DE-101,Germany,2025-07-26,Withdrawn,,Other,Consent withdrawn
+PL-105-014,PL-105,Poland,2025-07-26,Randomized,2025-08-30,,
+PL-106-010,PL-106,Poland,2025-07-26,Randomized,2025-08-18,,
+PL-105-013,PL-105,Poland,2025-07-27,Randomized,2025-08-13,,
+PL-106-009,PL-106,Poland,2025-07-27,Screen failed,,Exclusion,E-07 eGFR below 25
+US-101-007,US-101,United States,2025-07-27,Randomized,2025-08-13,,
+ES-102-002,ES-102,Spain,2025-07-28,Screen failed,,Exclusion,E-07 eGFR below 25
+PL-104-021,PL-104,Poland,2025-07-28,Randomized,2025-08-16,,
+PL-106-011,PL-106,Poland,2025-07-28,Randomized,2025-08-19,,
+US-106-012,US-106,United States,2025-07-28,Randomized,2025-08-29,,
+US-108-021,US-108,United States,2025-07-28,Randomized,2025-08-20,,
+US-102-006,US-102,United States,2025-07-29,Randomized,2025-08-31,,
+US-104-012,US-104,United States,2025-07-29,Randomized,2025-08-14,,
+PL-103-006,PL-103,Poland,2025-07-30,Randomized,2025-08-24,,
+PL-104-020,PL-104,Poland,2025-07-30,Randomized,2025-08-23,,
+PL-104-023,PL-104,Poland,2025-07-30,Randomized,2025-08-19,,
+US-107-006,US-107,United States,2025-07-30,Randomized,2025-08-16,,
+US-108-018,US-108,United States,2025-07-30,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+ES-104-004,ES-104,Spain,2025-08-01,Randomized,2025-08-16,,
+PL-101-013,PL-101,Poland,2025-08-01,Withdrawn,,Other,Consent withdrawn
+US-106-014,US-106,United States,2025-08-01,Randomized,2025-09-03,,
+PL-101-017,PL-101,Poland,2025-08-02,Randomized,2025-09-02,,
+PL-106-015,PL-106,Poland,2025-08-02,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+US-108-026,US-108,United States,2025-08-02,Screen failed,,Exclusion,E-11 CV event in past 6 months
+PL-101-019,PL-101,Poland,2025-08-03,Screen failed,,Exclusion,E-07 eGFR below 25
+PL-105-017,PL-105,Poland,2025-08-03,Randomized,2025-09-05,,
+US-101-009,US-101,United States,2025-08-03,Randomized,2025-08-26,,
+US-109-013,US-109,United States,2025-08-03,Randomized,2025-08-23,,
+PL-101-014,PL-101,Poland,2025-08-04,Randomized,2025-08-29,,
+PL-101-020,PL-101,Poland,2025-08-04,Randomized,2025-08-23,,
+PL-102-011,PL-102,Poland,2025-08-04,Randomized,2025-09-05,,
+PL-105-019,PL-105,Poland,2025-08-04,Randomized,2025-08-29,,
+PL-101-012,PL-101,Poland,2025-08-05,Withdrawn,,Other,Consent withdrawn
+US-102-015,US-102,United States,2025-08-05,Randomized,2025-09-02,,
+US-103-014,US-103,United States,2025-08-05,Randomized,2025-08-19,,
+US-101-010,US-101,United States,2025-08-06,Randomized,2025-09-10,,
+US-102-012,US-102,United States,2025-08-06,Randomized,2025-09-02,,
+US-103-012,US-103,United States,2025-08-06,Randomized,2025-08-22,,
+US-104-019,US-104,United States,2025-08-06,Randomized,2025-08-20,,
+US-107-011,US-107,United States,2025-08-06,Screen failed,,Exclusion,E-11 CV event in past 6 months
+PL-103-009,PL-103,Poland,2025-08-07,Randomized,2025-09-06,,
+PL-106-014,PL-106,Poland,2025-08-07,Withdrawn,,Other,Consent withdrawn
+US-104-020,US-104,United States,2025-08-07,Randomized,2025-08-22,,
+US-108-025,US-108,United States,2025-08-07,Randomized,2025-08-24,,
+DE-101-006,DE-101,Germany,2025-08-08,Randomized,2025-08-30,,
+DE-104-004,DE-104,Germany,2025-08-08,Randomized,2025-09-03,,
+US-102-014,US-102,United States,2025-08-08,Randomized,2025-08-27,,
+US-103-013,US-103,United States,2025-08-08,Randomized,2025-09-12,,
+US-109-014,US-109,United States,2025-08-08,Randomized,2025-09-09,,
+DE-101-005,DE-101,Germany,2025-08-09,Screen failed,,Exclusion,E-07 eGFR below 25
+ES-104-002,ES-104,Spain,2025-08-10,Randomized,2025-08-25,,
+DE-101-004,DE-101,Germany,2025-08-11,Screen failed,,Exclusion,E-07 eGFR below 25
+PL-106-013,PL-106,Poland,2025-08-11,Randomized,2025-08-26,,
+US-108-023,US-108,United States,2025-08-11,Randomized,2025-09-14,,
+US-102-010,US-102,United States,2025-08-12,Randomized,2025-09-05,,
+US-102-013,US-102,United States,2025-08-12,Randomized,2025-09-16,,
+ES-102-007,ES-102,Spain,2025-08-13,Randomized,2025-09-14,,
+US-105-006,US-105,United States,2025-08-14,Screen failed,,Exclusion,E-07 eGFR below 25
+PL-105-016,PL-105,Poland,2025-08-15,Randomized,2025-09-17,,
+US-106-015,US-106,United States,2025-08-15,Randomized,2025-09-14,,
+US-107-010,US-107,United States,2025-08-15,Randomized,2025-08-29,,
+US-108-024,US-108,United States,2025-08-15,Screen failed,,Exclusion,E-07 eGFR below 25
+DE-104-005,DE-104,Germany,2025-08-16,Randomized,2025-09-09,,
+ES-103-002,ES-103,Spain,2025-08-16,Screen failed,,Inclusion,I-02 Age outside 30-80
+PL-101-016,PL-101,Poland,2025-08-16,Randomized,2025-09-03,,
+PL-106-017,PL-106,Poland,2025-08-16,Randomized,2025-09-06,,
+US-102-011,US-102,United States,2025-08-16,Randomized,2025-09-12,,
+PL-103-008,PL-103,Poland,2025-08-17,Randomized,2025-09-13,,
+PL-104-027,PL-104,Poland,2025-08-18,Screen failed,,Exclusion,E-11 CV event in past 6 months
+US-104-021,US-104,United States,2025-08-18,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-108-022,US-108,United States,2025-08-18,Randomized,2025-09-07,,
+DE-105-001,DE-105,Germany,2025-08-19,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+ES-102-006,ES-102,Spain,2025-08-20,Randomized,2025-09-07,,
+ES-102-004,ES-102,Spain,2025-08-21,Randomized,2025-09-10,,
+US-104-018,US-104,United States,2025-08-21,Screen failed,,Inclusion,I-02 Age outside 30-80
+PL-101-018,PL-101,Poland,2025-08-22,Randomized,2025-09-26,,
+ES-102-005,ES-102,Spain,2025-08-23,Randomized,2025-09-15,,
+PL-104-026,PL-104,Poland,2025-08-24,Randomized,2025-09-09,,
+US-104-022,US-104,United States,2025-08-24,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-103-015,US-103,United States,2025-08-25,Randomized,2025-09-19,,
+US-106-016,US-106,United States,2025-08-25,Randomized,2025-09-22,,
+US-107-009,US-107,United States,2025-08-25,Randomized,2025-09-21,,
+DE-103-001,DE-103,Germany,2025-08-26,Randomized,2025-09-30,,
+ES-104-003,ES-104,Spain,2025-08-26,Randomized,2025-09-29,,
+DE-101-007,DE-101,Germany,2025-08-27,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-105-018,PL-105,Poland,2025-08-27,Randomized,2025-10-01,,
+US-105-007,US-105,United States,2025-08-27,Randomized,2025-09-25,,
+ES-103-001,ES-103,Spain,2025-08-29,Randomized,2025-09-25,,
+PL-101-015,PL-101,Poland,2025-08-29,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+PL-105-015,PL-105,Poland,2025-08-29,Screen failed,,Other,O-02 Screening window expired
+PL-106-016,PL-106,Poland,2025-08-29,Randomized,2025-09-24,,
+US-110-014,US-110,United States,2025-08-29,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-101-011,US-101,United States,2025-08-30,Randomized,2025-10-03,,
+US-109-012,US-109,United States,2025-08-30,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+DE-101-011,DE-101,Germany,2025-09-01,Randomized,2025-09-21,,
+ES-103-004,ES-103,Spain,2025-09-01,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-102-016,US-102,United States,2025-09-01,Randomized,2025-09-20,,
+US-103-019,US-103,United States,2025-09-01,Randomized,2025-10-05,,
+PL-105-020,PL-105,Poland,2025-09-02,Randomized,2025-10-02,,
+US-108-028,US-108,United States,2025-09-02,Randomized,2025-09-25,,
+ES-104-005,ES-104,Spain,2025-09-03,Randomized,2025-09-27,,
+PL-106-020,PL-106,Poland,2025-09-03,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-106-019,US-106,United States,2025-09-03,Screen failed,,Exclusion,E-07 eGFR below 25
+DE-101-012,DE-101,Germany,2025-09-04,Randomized,2025-10-08,,
+PL-101-023,PL-101,Poland,2025-09-05,Randomized,2025-10-03,,
+US-101-012,US-101,United States,2025-09-05,Randomized,2025-10-03,,
+US-109-015,US-109,United States,2025-09-05,Randomized,2025-09-19,,
+PL-104-030,PL-104,Poland,2025-09-07,Randomized,2025-09-25,,
+US-104-025,US-104,United States,2025-09-07,Screen failed,,Exclusion,E-07 eGFR below 25
+DE-103-002,DE-103,Germany,2025-09-10,Randomized,2025-10-02,,
+PL-104-029,PL-104,Poland,2025-09-10,Randomized,2025-10-06,,
+DE-101-009,DE-101,Germany,2025-09-11,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+US-104-029,US-104,United States,2025-09-11,Randomized,2025-10-09,,
+US-109-016,US-109,United States,2025-09-11,Randomized,2025-10-15,,
+ES-102-008,ES-102,Spain,2025-09-12,Randomized,2025-10-13,,
+US-103-018,US-103,United States,2025-09-12,Randomized,2025-10-07,,
+US-104-024,US-104,United States,2025-09-12,Randomized,2025-10-10,,
+US-105-008,US-105,United States,2025-09-12,Withdrawn,,Other,Consent withdrawn
+US-105-009,US-105,United States,2025-09-12,Randomized,2025-10-04,,
+DE-104-006,DE-104,Germany,2025-09-13,Randomized,2025-10-13,,
+PL-106-018,PL-106,Poland,2025-09-13,Screen failed,,Exclusion,E-07 eGFR below 25
+ES-103-003,ES-103,Spain,2025-09-14,Randomized,2025-10-19,,
+PL-106-019,PL-106,Poland,2025-09-14,Screen failed,,Exclusion,E-11 CV event in past 6 months
+PL-106-021,PL-106,Poland,2025-09-14,Randomized,2025-10-08,,
+US-108-027,US-108,United States,2025-09-15,Randomized,2025-10-02,,
+PL-101-024,PL-101,Poland,2025-09-16,Randomized,2025-10-10,,
+PL-104-031,PL-104,Poland,2025-09-16,Randomized,2025-09-30,,
+ES-104-006,ES-104,Spain,2025-09-17,Randomized,2025-10-09,,
+US-101-014,US-101,United States,2025-09-17,Randomized,2025-10-07,,
+US-106-018,US-106,United States,2025-09-17,Randomized,2025-10-16,,
+US-110-015,US-110,United States,2025-09-17,Screen failed,,Exclusion,E-07 eGFR below 25
+DE-101-010,DE-101,Germany,2025-09-18,Screen failed,,Exclusion,E-07 eGFR below 25
+US-107-013,US-107,United States,2025-09-18,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+US-109-017,US-109,United States,2025-09-18,Randomized,2025-10-23,,
+DE-101-008,DE-101,Germany,2025-09-19,Randomized,2025-10-16,,
+US-102-017,US-102,United States,2025-09-19,Randomized,2025-10-06,,
+US-103-017,US-103,United States,2025-09-19,Randomized,2025-10-12,,
+US-110-016,US-110,United States,2025-09-19,Randomized,2025-10-04,,
+DE-105-002,DE-105,Germany,2025-09-20,Screen failed,,Exclusion,E-11 CV event in past 6 months
+US-103-016,US-103,United States,2025-09-20,Randomized,2025-10-12,,
+DE-103-003,DE-103,Germany,2025-09-21,Randomized,2025-10-16,,
+PL-101-021,PL-101,Poland,2025-09-21,Randomized,2025-10-20,,
+PL-102-012,PL-102,Poland,2025-09-21,Randomized,2025-10-22,,
+ES-103-005,ES-103,Spain,2025-09-22,Randomized,2025-10-23,,
+PL-105-021,PL-105,Poland,2025-09-22,Randomized,2025-10-16,,
+US-104-026,US-104,United States,2025-09-22,Screen failed,,Exclusion,E-11 CV event in past 6 months
+US-107-012,US-107,United States,2025-09-22,Randomized,2025-10-19,,
+PL-104-028,PL-104,Poland,2025-09-23,Screen failed,,Exclusion,E-11 CV event in past 6 months
+US-101-013,US-101,United States,2025-09-24,Randomized,2025-10-16,,
+US-102-019,US-102,United States,2025-09-25,Randomized,2025-10-25,,
+US-106-017,US-106,United States,2025-09-25,Screen failed,,Exclusion,E-07 eGFR below 25
+US-104-027,US-104,United States,2025-09-26,Screen failed,,Exclusion,E-07 eGFR below 25
+KR-104-002,KR-104,South Korea,2025-09-27,Randomized,2025-10-30,,
+US-102-018,US-102,United States,2025-09-27,Randomized,2025-10-23,,
+DE-104-007,DE-104,Germany,2025-09-28,Randomized,2025-10-18,,
+DE-104-008,DE-104,Germany,2025-09-28,Randomized,2025-11-02,,
+KR-104-003,KR-104,South Korea,2025-09-28,Randomized,2025-10-30,,
+PL-103-010,PL-103,Poland,2025-09-28,Randomized,2025-10-30,,
+PL-103-011,PL-103,Poland,2025-09-28,Randomized,2025-11-02,,
+US-104-028,US-104,United States,2025-09-28,Screen failed,,Exclusion,E-07 eGFR below 25
+KR-104-001,KR-104,South Korea,2025-09-29,Randomized,2025-10-25,,
+KR-104-004,KR-104,South Korea,2025-09-29,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+PL-101-022,PL-101,Poland,2025-09-29,Randomized,2025-11-02,,
+US-104-023,US-104,United States,2025-09-29,Withdrawn,,Other,Consent withdrawn
+PL-104-035,PL-104,Poland,2025-10-01,Randomized,2025-11-04,,
+PL-106-022,PL-106,Poland,2025-10-01,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-102-021,US-102,United States,2025-10-01,Randomized,2025-11-04,,
+US-104-035,US-104,United States,2025-10-01,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-108-031,US-108,United States,2025-10-01,Randomized,2025-10-20,,
+PL-101-028,PL-101,Poland,2025-10-02,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-105-024,PL-105,Poland,2025-10-02,Randomized,2025-10-29,,
+US-102-022,US-102,United States,2025-10-02,Screen failed,,Exclusion,E-07 eGFR below 25
+US-104-030,US-104,United States,2025-10-02,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-108-030,US-108,United States,2025-10-02,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+DE-101-018,DE-101,Germany,2025-10-03,Randomized,2025-10-26,,
+KR-104-007,KR-104,South Korea,2025-10-03,Randomized,2025-11-07,,
+US-106-022,US-106,United States,2025-10-03,Randomized,2025-10-19,,
+DE-103-006,DE-103,Germany,2025-10-04,Screen failed,,Exclusion,E-07 eGFR below 25
+US-104-034,US-104,United States,2025-10-04,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+ES-104-010,ES-104,Spain,2025-10-06,Randomized,2025-10-24,,
+PL-105-025,PL-105,Poland,2025-10-06,Randomized,2025-11-06,,
+US-101-015,US-101,United States,2025-10-06,Randomized,2025-10-29,,
+US-106-020,US-106,United States,2025-10-06,Randomized,2025-11-04,,
+DE-101-013,DE-101,Germany,2025-10-07,Randomized,2025-11-03,,
+DE-103-005,DE-103,Germany,2025-10-07,Screen failed,,Other,O-02 Screening window expired
+PL-101-027,PL-101,Poland,2025-10-07,Randomized,2025-11-08,,
+PL-103-013,PL-103,Poland,2025-10-07,Randomized,2025-10-30,,
+US-108-032,US-108,United States,2025-10-07,Randomized,2025-11-04,,
+PL-102-013,PL-102,Poland,2025-10-08,Randomized,2025-10-27,,
+US-103-021,US-103,United States,2025-10-08,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-109-018,US-109,United States,2025-10-10,Screen failed,,Exclusion,E-07 eGFR below 25
+DE-101-017,DE-101,Germany,2025-10-11,Randomized,2025-11-11,,
+DE-103-008,DE-103,Germany,2025-10-11,Randomized,2025-10-30,,
+KR-104-008,KR-104,South Korea,2025-10-11,Randomized,2025-10-31,,
+US-109-019,US-109,United States,2025-10-12,Randomized,2025-11-06,,
+ES-103-007,ES-103,Spain,2025-10-13,Randomized,2025-11-12,,
+US-108-034,US-108,United States,2025-10-13,Randomized,2025-11-06,,
+DE-105-004,DE-105,Germany,2025-10-14,Withdrawn,,Other,Consent withdrawn
+ES-104-008,ES-104,Spain,2025-10-14,Randomized,2025-11-14,,
+KR-104-006,KR-104,South Korea,2025-10-14,Randomized,2025-11-10,,
+PL-104-032,PL-104,Poland,2025-10-14,Randomized,2025-11-11,,
+PL-104-034,PL-104,Poland,2025-10-14,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+US-107-014,US-107,United States,2025-10-14,Randomized,2025-11-18,,
+ES-103-006,ES-103,Spain,2025-10-15,Randomized,2025-11-05,,
+US-110-018,US-110,United States,2025-10-15,Randomized,2025-10-30,,
+DE-104-009,DE-104,Germany,2025-10-16,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+ES-104-007,ES-104,Spain,2025-10-16,Randomized,2025-11-04,,
+US-107-016,US-107,United States,2025-10-16,Randomized,2025-10-30,,
+DE-103-004,DE-103,Germany,2025-10-17,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+DE-103-007,DE-103,Germany,2025-10-17,Randomized,2025-11-17,,
+US-108-029,US-108,United States,2025-10-18,Screen failed,,Exclusion,E-07 eGFR below 25
+BR-104-002,BR-104,Brazil,2025-10-19,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+KR-103-001,KR-103,South Korea,2025-10-19,Randomized,2025-11-17,,
+PL-101-031,PL-101,Poland,2025-10-19,Randomized,2025-11-17,,
+DE-105-003,DE-105,Germany,2025-10-20,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+ES-102-010,ES-102,Spain,2025-10-20,Randomized,2025-11-08,,
+US-102-020,US-102,United States,2025-10-20,Randomized,2025-11-15,,
+US-107-015,US-107,United States,2025-10-20,Randomized,2025-11-13,,
+US-104-031,US-104,United States,2025-10-21,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-104-036,US-104,United States,2025-10-21,Randomized,2025-11-07,,
+PL-101-025,PL-101,Poland,2025-10-22,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+PL-101-030,PL-101,Poland,2025-10-22,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-104-032,US-104,United States,2025-10-22,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+DE-101-015,DE-101,Germany,2025-10-23,Randomized,2025-11-27,,
+DE-102-001,DE-102,Germany,2025-10-23,Randomized,2025-11-07,,
+ES-102-009,ES-102,Spain,2025-10-23,Randomized,2025-11-16,,
+PL-103-012,PL-103,Poland,2025-10-23,Randomized,2025-11-14,,
+BR-104-001,BR-104,Brazil,2025-10-24,Randomized,2025-11-16,,
+BR-104-003,BR-104,Brazil,2025-10-25,Randomized,2025-11-16,,
+DE-102-002,DE-102,Germany,2025-10-25,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+DE-101-014,DE-101,Germany,2025-10-26,Screen failed,,Exclusion,E-07 eGFR below 25
+ES-103-008,ES-103,Spain,2025-10-26,Randomized,2025-11-15,,
+ES-104-009,ES-104,Spain,2025-10-26,Withdrawn,,Other,Consent withdrawn
+PL-104-033,PL-104,Poland,2025-10-26,Randomized,2025-11-16,,
+PL-105-022,PL-105,Poland,2025-10-26,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-102-023,US-102,United States,2025-10-26,Randomized,2025-11-18,,
+US-106-021,US-106,United States,2025-10-26,Randomized,2025-11-11,,
+KR-104-005,KR-104,South Korea,2025-10-27,Randomized,2025-11-14,,
+PL-101-029,PL-101,Poland,2025-10-27,Randomized,2025-11-13,,
+PL-105-023,PL-105,Poland,2025-10-27,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-101-016,US-101,United States,2025-10-27,Randomized,2025-11-30,,
+US-103-020,US-103,United States,2025-10-28,Randomized,2025-11-15,,
+US-109-020,US-109,United States,2025-10-28,Randomized,2025-11-20,,
+US-110-017,US-110,United States,2025-10-28,Randomized,2025-11-12,,
+DE-101-016,DE-101,Germany,2025-10-29,Randomized,2025-11-28,,
+PL-103-014,PL-103,Poland,2025-10-29,Randomized,2025-11-24,,
+PL-105-026,PL-105,Poland,2025-10-29,Randomized,2025-11-30,,
+US-104-033,US-104,United States,2025-10-29,Randomized,2025-12-03,,
+US-105-010,US-105,United States,2025-10-29,Randomized,2025-11-21,,
+KR-104-009,KR-104,South Korea,2025-10-30,Withdrawn,,Other,Consent withdrawn
+PL-101-026,PL-101,Poland,2025-10-30,Randomized,2025-11-27,,
+US-101-017,US-101,United States,2025-10-30,Withdrawn,,Other,Consent withdrawn
+US-108-033,US-108,United States,2025-10-30,Randomized,2025-11-22,,
+KR-103-002,KR-103,South Korea,2025-11-01,Randomized,2025-11-29,,
+US-110-021,US-110,United States,2025-11-01,Withdrawn,,Other,Consent withdrawn
+BR-104-008,BR-104,Brazil,2025-11-02,Randomized,2025-12-06,,
+DE-102-004,DE-102,Germany,2025-11-02,Randomized,2025-12-01,,
+ES-102-013,ES-102,Spain,2025-11-02,Randomized,2025-11-18,,
+KR-104-010,KR-104,South Korea,2025-11-02,Randomized,2025-12-05,,
+PL-106-023,PL-106,Poland,2025-11-02,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-104-038,PL-104,Poland,2025-11-03,Randomized,2025-12-04,,
+US-102-028,US-102,United States,2025-11-03,Randomized,2025-12-08,,
+DE-105-006,DE-105,Germany,2025-11-04,Randomized,2025-11-22,,
+ES-104-011,ES-104,Spain,2025-11-04,Randomized,2025-12-01,,
+DE-104-011,DE-104,Germany,2025-11-05,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-105-028,PL-105,Poland,2025-11-05,Randomized,2025-11-26,,
+DE-101-019,DE-101,Germany,2025-11-06,Randomized,2025-12-10,,
+DE-103-009,DE-103,Germany,2025-11-06,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+DE-103-010,DE-103,Germany,2025-11-06,Randomized,2025-12-08,,
+KR-104-011,KR-104,South Korea,2025-11-06,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+PL-106-025,PL-106,Poland,2025-11-06,Randomized,2025-11-23,,
+US-105-011,US-105,United States,2025-11-06,Randomized,2025-12-05,,
+US-109-021,US-109,United States,2025-11-06,Screen failed,,Exclusion,E-07 eGFR below 25
+BR-104-004,BR-104,Brazil,2025-11-07,Randomized,2025-12-02,,
+DE-101-021,DE-101,Germany,2025-11-07,Randomized,2025-12-12,,
+US-102-024,US-102,United States,2025-11-07,Randomized,2025-11-24,,
+ES-103-009,ES-103,Spain,2025-11-08,Randomized,2025-12-05,,
+PL-105-030,PL-105,Poland,2025-11-08,Randomized,2025-11-29,,
+US-101-018,US-101,United States,2025-11-08,Randomized,2025-11-25,,
+US-102-026,US-102,United States,2025-11-08,Randomized,2025-12-05,,
+US-103-022,US-103,United States,2025-11-08,Withdrawn,,Other,Consent withdrawn
+BR-104-006,BR-104,Brazil,2025-11-10,Randomized,2025-12-15,,
+US-109-022,US-109,United States,2025-11-10,Randomized,2025-11-30,,
+DE-101-020,DE-101,Germany,2025-11-11,Randomized,2025-11-28,,
+DE-102-005,DE-102,Germany,2025-11-11,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-104-037,PL-104,Poland,2025-11-11,Randomized,2025-12-06,,
+ES-101-001,ES-101,Spain,2025-11-12,Randomized,2025-12-01,,
+US-107-018,US-107,United States,2025-11-12,Randomized,2025-11-30,,
+US-108-036,US-108,United States,2025-11-12,Screen failed,,Exclusion,E-11 CV event in past 6 months
+PL-101-034,PL-101,Poland,2025-11-13,Withdrawn,,Other,Consent withdrawn
+US-102-027,US-102,United States,2025-11-13,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+DE-104-010,DE-104,Germany,2025-11-14,Randomized,2025-12-10,,
+DE-105-005,DE-105,Germany,2025-11-14,Randomized,2025-12-12,,
+ES-104-012,ES-104,Spain,2025-11-14,Screen failed,,Exclusion,E-07 eGFR below 25
+KR-102-001,KR-102,South Korea,2025-11-14,Randomized,2025-12-11,,
+DE-103-012,DE-103,Germany,2025-11-15,Randomized,2025-12-13,,
+ES-104-013,ES-104,Spain,2025-11-15,Randomized,2025-12-15,,
+PL-101-035,PL-101,Poland,2025-11-15,Randomized,2025-12-04,,
+US-108-037,US-108,United States,2025-11-15,Randomized,2025-12-16,,
+PL-105-027,PL-105,Poland,2025-11-16,Randomized,2025-12-20,,
+US-106-024,US-106,United States,2025-11-16,Randomized,2025-12-07,,
+PL-104-039,PL-104,Poland,2025-11-17,Screen failed,,Exclusion,E-07 eGFR below 25
+US-106-023,US-106,United States,2025-11-17,Randomized,2025-12-02,,
+US-107-017,US-107,United States,2025-11-17,Randomized,2025-12-20,,
+DE-102-003,DE-102,Germany,2025-11-18,Randomized,2025-12-18,,
+PL-105-029,PL-105,Poland,2025-11-18,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-101-036,PL-101,Poland,2025-11-19,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-106-026,PL-106,Poland,2025-11-19,Randomized,2025-12-19,,
+DE-103-011,DE-103,Germany,2025-11-20,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-104-039,US-104,United States,2025-11-20,Screen failed,,Inclusion,I-02 Age outside 30-80
+ES-105-001,ES-105,Spain,2025-11-21,Randomized,2025-12-17,,
+ES-105-002,ES-105,Spain,2025-11-21,Randomized,2025-12-13,,
+PL-101-032,PL-101,Poland,2025-11-21,Randomized,2025-12-19,,
+US-104-040,US-104,United States,2025-11-21,Randomized,2025-12-10,,
+BR-104-005,BR-104,Brazil,2025-11-22,Randomized,2025-12-11,,
+ES-104-014,ES-104,Spain,2025-11-22,Randomized,2025-12-15,,
+ES-102-012,ES-102,Spain,2025-11-23,Randomized,2025-12-19,,
+DE-101-022,DE-101,Germany,2025-11-24,Randomized,2025-12-16,,
+US-102-029,US-102,United States,2025-11-24,Randomized,2025-12-10,,
+US-104-037,US-104,United States,2025-11-24,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-110-020,US-110,United States,2025-11-24,Randomized,2025-12-09,,
+BR-104-007,BR-104,Brazil,2025-11-26,Randomized,2025-12-22,,
+ES-102-011,ES-102,Spain,2025-11-26,Screen failed,,Inclusion,I-02 Age outside 30-80
+ES-103-010,ES-103,Spain,2025-11-26,Randomized,2025-12-11,,
+PL-106-024,PL-106,Poland,2025-11-26,Screen failed,,Exclusion,E-07 eGFR below 25
+US-104-041,US-104,United States,2025-11-26,Randomized,2025-12-17,,
+BR-101-001,BR-101,Brazil,2025-11-27,Randomized,2025-12-29,,
+US-102-025,US-102,United States,2025-11-27,Screen failed,,Exclusion,E-07 eGFR below 25
+US-108-035,US-108,United States,2025-11-27,Withdrawn,,Other,Consent withdrawn
+US-110-019,US-110,United States,2025-11-27,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+ES-101-002,ES-101,Spain,2025-11-28,Randomized,2025-12-20,,
+US-104-038,US-104,United States,2025-11-28,Screen failed,,Other,O-02 Screening window expired
+PL-101-033,PL-101,Poland,2025-11-29,Randomized,2025-12-22,,
+PL-103-015,PL-103,Poland,2025-11-29,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-104-036,PL-104,Poland,2025-11-29,Randomized,2025-12-18,,
+PL-105-031,PL-105,Poland,2025-11-29,Randomized,2026-01-01,,
+BR-104-009,BR-104,Brazil,2025-12-01,Randomized,2026-01-02,,
+DE-101-026,DE-101,Germany,2025-12-01,Screen failed,,Exclusion,E-07 eGFR below 25
+PL-106-027,PL-106,Poland,2025-12-01,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+PL-101-038,PL-101,Poland,2025-12-02,Randomized,2026-01-04,,
+PL-105-033,PL-105,Poland,2025-12-02,Randomized,2025-12-17,,
+PL-106-029,PL-106,Poland,2025-12-02,Randomized,2025-12-21,,
+PL-106-030,PL-106,Poland,2025-12-02,Randomized,2025-12-31,,
+BR-104-010,BR-104,Brazil,2025-12-03,Randomized,2025-12-17,,
+BR-104-014,BR-104,Brazil,2025-12-03,Randomized,2025-12-17,,
+ES-105-005,ES-105,Spain,2025-12-03,Randomized,2026-01-02,,
+HU-101-002,HU-101,Hungary,2025-12-03,Randomized,2026-01-03,,
+PL-104-040,PL-104,Poland,2025-12-03,Randomized,2026-01-04,,
+US-108-042,US-108,United States,2025-12-03,Randomized,2025-12-26,,
+DE-101-025,DE-101,Germany,2025-12-04,Randomized,2026-01-07,,
+KR-103-005,KR-103,South Korea,2025-12-04,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+PL-102-014,PL-102,Poland,2025-12-04,Randomized,2026-01-07,,
+PL-103-017,PL-103,Poland,2025-12-04,Randomized,2025-12-18,,
+DE-102-006,DE-102,Germany,2025-12-05,Randomized,2025-12-21,,
+ES-102-015,ES-102,Spain,2025-12-05,Randomized,2025-12-22,,
+ES-103-011,ES-103,Spain,2025-12-05,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+HU-101-004,HU-101,Hungary,2025-12-05,Randomized,2026-01-05,,
+US-109-023,US-109,United States,2025-12-05,Randomized,2025-12-23,,
+BR-104-015,BR-104,Brazil,2025-12-06,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+DE-104-013,DE-104,Germany,2025-12-06,Randomized,2026-01-03,,
+PL-106-028,PL-106,Poland,2025-12-06,Randomized,2025-12-31,,
+US-101-020,US-101,United States,2025-12-06,Randomized,2025-12-26,,
+BR-101-005,BR-101,Brazil,2025-12-07,Randomized,2025-12-23,,
+DE-101-024,DE-101,Germany,2025-12-07,Randomized,2025-12-24,,
+DE-103-015,DE-103,Germany,2025-12-07,Screen failed,,Exclusion,E-11 CV event in past 6 months
+DE-105-009,DE-105,Germany,2025-12-07,Randomized,2025-12-24,,
+ES-102-014,ES-102,Spain,2025-12-07,Randomized,2025-12-25,,
+ES-105-003,ES-105,Spain,2025-12-07,Randomized,2026-01-11,,
+PL-104-043,PL-104,Poland,2025-12-07,Randomized,2026-01-05,,
+US-104-043,US-104,United States,2025-12-07,Randomized,2025-12-21,,
+BR-104-013,BR-104,Brazil,2025-12-08,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-107-020,US-107,United States,2025-12-08,Randomized,2026-01-05,,
+US-102-030,US-102,United States,2025-12-09,Randomized,2025-12-27,,
+US-103-024,US-103,United States,2025-12-09,Randomized,2026-01-04,,
+BR-104-012,BR-104,Brazil,2025-12-10,Randomized,2025-12-28,,
+ES-103-013,ES-103,Spain,2025-12-10,Screen failed,,Exclusion,E-07 eGFR below 25
+HU-101-001,HU-101,Hungary,2025-12-10,Randomized,2026-01-09,,
+PL-103-016,PL-103,Poland,2025-12-10,Randomized,2026-01-04,,
+PL-104-042,PL-104,Poland,2025-12-10,Randomized,2026-01-12,,
+US-106-025,US-106,United States,2025-12-10,Screen failed,,Exclusion,E-07 eGFR below 25
+ES-105-004,ES-105,Spain,2025-12-11,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+KR-102-004,KR-102,South Korea,2025-12-11,Randomized,2025-12-31,,
+PL-105-035,PL-105,Poland,2025-12-11,Randomized,2026-01-15,,
+US-101-019,US-101,United States,2025-12-11,Randomized,2026-01-04,,
+US-105-013,US-105,United States,2025-12-11,Randomized,2025-12-28,,
+US-106-028,US-106,United States,2025-12-11,Randomized,2026-01-04,,
+DE-104-012,DE-104,Germany,2025-12-12,Randomized,2026-01-01,,
+PL-101-037,PL-101,Poland,2025-12-12,Randomized,2025-12-27,,
+US-108-041,US-108,United States,2025-12-12,Randomized,2026-01-01,,
+ES-104-017,ES-104,Spain,2025-12-13,Randomized,2025-12-31,,
+HU-103-002,HU-103,Hungary,2025-12-13,Randomized,2026-01-17,,
+US-104-048,US-104,United States,2025-12-13,Randomized,2025-12-27,,
+ES-104-018,ES-104,Spain,2025-12-14,Randomized,2026-01-08,,
+KR-103-003,KR-103,South Korea,2025-12-14,Randomized,2026-01-17,,
+DE-101-028,DE-101,Germany,2025-12-15,Screen failed,,Exclusion,E-07 eGFR below 25
+ES-102-016,ES-102,Spain,2025-12-15,Randomized,2026-01-08,,
+KR-104-015,KR-104,South Korea,2025-12-15,Randomized,2026-01-08,,
+PL-101-040,PL-101,Poland,2025-12-15,Randomized,2026-01-08,,
+PL-105-032,PL-105,Poland,2025-12-15,Randomized,2026-01-10,,
+US-102-032,US-102,United States,2025-12-15,Randomized,2026-01-15,,
+DE-102-008,DE-102,Germany,2025-12-16,Randomized,2026-01-18,,
+KR-104-014,KR-104,South Korea,2025-12-16,Randomized,2026-01-01,,
+US-104-044,US-104,United States,2025-12-16,Randomized,2026-01-08,,
+US-110-022,US-110,United States,2025-12-16,Randomized,2026-01-19,,
+PL-101-039,PL-101,Poland,2025-12-17,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+BR-104-011,BR-104,Brazil,2025-12-18,Randomized,2026-01-05,,
+DE-103-014,DE-103,Germany,2025-12-18,Randomized,2026-01-14,,
+DE-105-007,DE-105,Germany,2025-12-18,Randomized,2026-01-12,,
+KR-104-012,KR-104,South Korea,2025-12-18,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-108-040,US-108,United States,2025-12-18,Randomized,2026-01-09,,
+DE-105-008,DE-105,Germany,2025-12-19,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+ES-101-005,ES-101,Spain,2025-12-19,Screen failed,,Exclusion,E-07 eGFR below 25
+BR-101-002,BR-101,Brazil,2025-12-20,Randomized,2026-01-11,,
+DE-102-009,DE-102,Germany,2025-12-20,Randomized,2026-01-15,,
+US-105-012,US-105,United States,2025-12-20,Randomized,2026-01-24,,
+US-106-026,US-106,United States,2025-12-20,Randomized,2026-01-20,,
+US-106-027,US-106,United States,2025-12-20,Randomized,2026-01-07,,
+ES-101-004,ES-101,Spain,2025-12-21,Randomized,2026-01-13,,
+ES-103-012,ES-103,Spain,2025-12-21,Randomized,2026-01-18,,
+KR-102-002,KR-102,South Korea,2025-12-21,Randomized,2026-01-22,,
+PL-104-041,PL-104,Poland,2025-12-21,Randomized,2026-01-19,,
+US-104-045,US-104,United States,2025-12-21,Randomized,2026-01-10,,
+DE-103-013,DE-103,Germany,2025-12-22,Randomized,2026-01-08,,
+PL-106-031,PL-106,Poland,2025-12-22,Randomized,2026-01-18,,
+US-109-025,US-109,United States,2025-12-22,Randomized,2026-01-20,,
+HU-103-001,HU-103,Hungary,2025-12-23,Randomized,2026-01-22,,
+PL-101-042,PL-101,Poland,2025-12-23,Screen failed,,Exclusion,E-07 eGFR below 25
+US-102-031,US-102,United States,2025-12-23,Randomized,2026-01-23,,
+US-108-038,US-108,United States,2025-12-23,Randomized,2026-01-17,,
+DE-101-023,DE-101,Germany,2025-12-24,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-103-023,US-103,United States,2025-12-24,Randomized,2026-01-24,,
+US-108-039,US-108,United States,2025-12-24,Randomized,2026-01-11,,
+ES-101-007,ES-101,Spain,2025-12-25,Withdrawn,,Other,Consent withdrawn
+HU-101-003,HU-101,Hungary,2025-12-25,Screen failed,,Inclusion,I-02 Age outside 30-80
+KR-104-013,KR-104,South Korea,2025-12-25,Randomized,2026-01-18,,
+PL-105-034,PL-105,Poland,2025-12-25,Randomized,2026-01-14,,
+US-101-021,US-101,United States,2025-12-25,Withdrawn,,Other,Consent withdrawn
+US-107-021,US-107,United States,2025-12-25,Randomized,2026-01-19,,
+KR-101-001,KR-101,South Korea,2025-12-26,Randomized,2026-01-19,,
+PL-101-041,PL-101,Poland,2025-12-26,Randomized,2026-01-29,,
+US-104-042,US-104,United States,2025-12-26,Randomized,2026-01-27,,
+US-104-049,US-104,United States,2025-12-26,Randomized,2026-01-10,,
+BR-101-004,BR-101,Brazil,2025-12-27,Randomized,2026-01-29,,
+BR-103-001,BR-103,Brazil,2025-12-27,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+ES-104-015,ES-104,Spain,2025-12-27,Randomized,2026-01-13,,
+KR-102-003,KR-102,South Korea,2025-12-27,Randomized,2026-01-16,,
+KR-103-004,KR-103,South Korea,2025-12-27,Screen failed,,Exclusion,E-07 eGFR below 25
+US-107-019,US-107,United States,2025-12-27,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+ES-101-006,ES-101,Spain,2025-12-28,Screen failed,,Exclusion,E-07 eGFR below 25
+US-104-047,US-104,United States,2025-12-28,Withdrawn,,Other,Consent withdrawn
+US-109-024,US-109,United States,2025-12-28,Randomized,2026-01-12,,
+BR-101-003,BR-101,Brazil,2025-12-29,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+DE-101-027,DE-101,Germany,2025-12-29,Randomized,2026-01-22,,
+ES-101-003,ES-101,Spain,2025-12-29,Randomized,2026-01-30,,
+US-104-046,US-104,United States,2025-12-29,Randomized,2026-01-15,,
+DE-102-007,DE-102,Germany,2025-12-30,Screen failed,,Exclusion,E-11 CV event in past 6 months
+ES-104-016,ES-104,Spain,2025-12-30,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+HU-104-001,HU-104,Hungary,2025-12-30,Screen failed,,Exclusion,E-07 eGFR below 25
+BR-104-021,BR-104,Brazil,2026-01-01,Randomized,2026-01-31,,
+ES-101-011,ES-101,Spain,2026-01-01,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+PL-106-032,PL-106,Poland,2026-01-01,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+DE-105-010,DE-105,Germany,2026-01-03,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+ES-103-014,ES-103,Spain,2026-01-03,Randomized,2026-01-30,,
+ES-103-015,ES-103,Spain,2026-01-03,Randomized,2026-02-03,,
+KR-104-016,KR-104,South Korea,2026-01-03,Randomized,2026-02-07,,
+PL-105-040,PL-105,Poland,2026-01-04,Randomized,2026-01-22,,
+US-103-026,US-103,United States,2026-01-04,Randomized,2026-02-02,,
+KR-101-003,KR-101,South Korea,2026-01-05,Randomized,2026-01-28,,
+PL-105-039,PL-105,Poland,2026-01-05,Randomized,2026-01-21,,
+US-102-035,US-102,United States,2026-01-05,Randomized,2026-02-08,,
+DE-103-016,DE-103,Germany,2026-01-06,Randomized,2026-02-01,,
+PL-101-045,PL-101,Poland,2026-01-06,Randomized,2026-02-05,,
+PL-104-045,PL-104,Poland,2026-01-06,Randomized,2026-02-01,,
+US-102-034,US-102,United States,2026-01-06,Randomized,2026-01-31,,
+US-109-026,US-109,United States,2026-01-06,Randomized,2026-02-01,,
+ES-104-019,ES-104,Spain,2026-01-07,Randomized,2026-01-30,,
+ES-104-021,ES-104,Spain,2026-01-07,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+ES-105-007,ES-105,Spain,2026-01-07,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+ES-105-009,ES-105,Spain,2026-01-07,Randomized,2026-01-22,,
+KR-101-002,KR-101,South Korea,2026-01-07,Randomized,2026-02-01,,
+PL-106-033,PL-106,Poland,2026-01-07,Randomized,2026-02-10,,
+US-101-023,US-101,United States,2026-01-07,Randomized,2026-01-30,,
+US-107-023,US-107,United States,2026-01-07,Randomized,2026-02-06,,
+US-108-045,US-108,United States,2026-01-07,Screen failed,,Other,O-02 Screening window expired
+US-101-024,US-101,United States,2026-01-08,Randomized,2026-01-26,,
+BR-103-004,BR-103,Brazil,2026-01-09,Randomized,2026-01-31,,
+HU-101-006,HU-101,Hungary,2026-01-09,Randomized,2026-01-30,,
+PL-101-046,PL-101,Poland,2026-01-09,Randomized,2026-02-13,,
+BR-101-008,BR-101,Brazil,2026-01-10,Randomized,2026-02-11,,
+BR-104-017,BR-104,Brazil,2026-01-10,Randomized,2026-01-24,,
+ES-101-009,ES-101,Spain,2026-01-10,Randomized,2026-02-04,,
+ES-101-010,ES-101,Spain,2026-01-10,Randomized,2026-02-14,,
+ES-101-008,ES-101,Spain,2026-01-11,Screen failed,,Exclusion,E-07 eGFR below 25
+HU-103-005,HU-103,Hungary,2026-01-11,Randomized,2026-02-14,,
+PL-105-037,PL-105,Poland,2026-01-11,Randomized,2026-01-28,,
+US-103-027,US-103,United States,2026-01-11,Randomized,2026-01-30,,
+DE-102-011,DE-102,Germany,2026-01-12,Screen failed,,Exclusion,E-07 eGFR below 25
+ES-104-020,ES-104,Spain,2026-01-12,Randomized,2026-02-11,,
+HU-104-002,HU-104,Hungary,2026-01-12,Randomized,2026-02-12,,
+PL-101-043,PL-101,Poland,2026-01-12,Randomized,2026-02-03,,
+US-105-014,US-105,United States,2026-01-12,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-104-048,PL-104,Poland,2026-01-13,Randomized,2026-02-09,,
+PL-105-036,PL-105,Poland,2026-01-13,Randomized,2026-02-06,,
+PL-105-041,PL-105,Poland,2026-01-13,Randomized,2026-01-30,,
+HU-104-003,HU-104,Hungary,2026-01-14,Randomized,2026-02-10,,
+PL-102-015,PL-102,Poland,2026-01-14,Randomized,2026-02-02,,
+US-104-052,US-104,United States,2026-01-14,Randomized,2026-02-10,,
+US-110-023,US-110,United States,2026-01-14,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+BR-104-016,BR-104,Brazil,2026-01-15,Randomized,2026-02-02,,
+HU-103-004,HU-103,Hungary,2026-01-15,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+HU-104-004,HU-104,Hungary,2026-01-15,Randomized,2026-02-05,,
+PL-102-018,PL-102,Poland,2026-01-15,Randomized,2026-02-10,,
+DE-104-014,DE-104,Germany,2026-01-16,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+ES-102-018,ES-102,Spain,2026-01-16,Randomized,2026-02-07,,
+KR-103-007,KR-103,South Korea,2026-01-16,Randomized,2026-02-03,,
+PL-101-047,PL-101,Poland,2026-01-16,Screen failed,,Other,O-02 Screening window expired
+US-101-022,US-101,United States,2026-01-16,Randomized,2026-02-12,,
+BR-103-003,BR-103,Brazil,2026-01-17,Randomized,2026-02-11,,
+BR-104-019,BR-104,Brazil,2026-01-17,Randomized,2026-02-18,,
+KR-103-006,KR-103,South Korea,2026-01-17,Randomized,2026-02-05,,
+US-104-054,US-104,United States,2026-01-17,Withdrawn,,Other,Consent withdrawn
+US-106-029,US-106,United States,2026-01-17,Screen failed,,Exclusion,E-07 eGFR below 25
+US-104-051,US-104,United States,2026-01-18,Randomized,2026-02-15,,
+US-109-029,US-109,United States,2026-01-18,Randomized,2026-02-18,,
+PL-102-016,PL-102,Poland,2026-01-19,Randomized,2026-02-10,,
+PL-104-047,PL-104,Poland,2026-01-19,Randomized,2026-02-19,,
+US-102-036,US-102,United States,2026-01-19,Randomized,2026-02-18,,
+BR-103-006,BR-103,Brazil,2026-01-20,Randomized,2026-02-07,,
+US-102-033,US-102,United States,2026-01-20,Randomized,2026-02-19,,
+BR-101-006,BR-101,Brazil,2026-01-21,Randomized,2026-02-13,,
+DE-102-010,DE-102,Germany,2026-01-21,Screen failed,,Inclusion,I-02 Age outside 30-80
+DE-104-015,DE-104,Germany,2026-01-21,Randomized,2026-02-20,,
+HU-104-005,HU-104,Hungary,2026-01-21,Randomized,2026-02-08,,
+US-104-050,US-104,United States,2026-01-21,Randomized,2026-02-14,,
+US-108-044,US-108,United States,2026-01-21,Randomized,2026-02-19,,
+US-108-046,US-108,United States,2026-01-21,Randomized,2026-02-11,,
+US-109-027,US-109,United States,2026-01-21,Screen failed,,Exclusion,E-11 CV event in past 6 months
+BR-103-005,BR-103,Brazil,2026-01-22,Withdrawn,,Other,Consent withdrawn
+BR-104-018,BR-104,Brazil,2026-01-22,Randomized,2026-02-25,,
+ES-103-016,ES-103,Spain,2026-01-22,Randomized,2026-02-11,,
+KR-102-005,KR-102,South Korea,2026-01-22,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+PL-103-019,PL-103,Poland,2026-01-22,Randomized,2026-02-24,,
+DE-105-012,DE-105,Germany,2026-01-23,Randomized,2026-02-26,,
+KR-102-007,KR-102,South Korea,2026-01-23,Randomized,2026-02-11,,
+PL-101-048,PL-101,Poland,2026-01-23,Screen failed,,Exclusion,E-07 eGFR below 25
+US-104-053,US-104,United States,2026-01-23,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+PL-102-017,PL-102,Poland,2026-01-24,Randomized,2026-02-22,,
+DE-101-029,DE-101,Germany,2026-01-25,Randomized,2026-02-19,,
+HU-103-006,HU-103,Hungary,2026-01-25,Randomized,2026-02-24,,
+PL-101-044,PL-101,Poland,2026-01-25,Withdrawn,,Other,Consent withdrawn
+US-107-022,US-107,United States,2026-01-25,Randomized,2026-02-18,,
+ES-102-017,ES-102,Spain,2026-01-26,Screen failed,,Exclusion,E-07 eGFR below 25
+ES-105-006,ES-105,Spain,2026-01-26,Randomized,2026-02-17,,
+KR-102-006,KR-102,South Korea,2026-01-26,Randomized,2026-02-13,,
+PL-104-044,PL-104,Poland,2026-01-26,Randomized,2026-02-18,,
+BR-101-007,BR-101,Brazil,2026-01-27,Screen failed,,Exclusion,E-11 CV event in past 6 months
+BR-104-020,BR-104,Brazil,2026-01-27,Randomized,2026-02-11,,
+DE-101-030,DE-101,Germany,2026-01-27,Randomized,2026-02-26,,
+US-109-030,US-109,United States,2026-01-27,Randomized,2026-02-25,,
+DE-102-012,DE-102,Germany,2026-01-28,Randomized,2026-02-23,,
+HU-103-003,HU-103,Hungary,2026-01-28,Randomized,2026-02-13,,
+PL-103-018,PL-103,Poland,2026-01-28,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-103-025,US-103,United States,2026-01-28,Withdrawn,,Other,Consent withdrawn
+BR-103-002,BR-103,Brazil,2026-01-29,Randomized,2026-03-05,,
+ES-103-017,ES-103,Spain,2026-01-29,Withdrawn,,Other,Consent withdrawn
+HU-101-005,HU-101,Hungary,2026-01-29,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+HU-104-006,HU-104,Hungary,2026-01-29,Randomized,2026-02-20,,
+US-109-028,US-109,United States,2026-01-29,Randomized,2026-02-18,,
+DE-105-011,DE-105,Germany,2026-01-30,Randomized,2026-02-25,,
+ES-105-008,ES-105,Spain,2026-01-30,Randomized,2026-02-20,,
+PL-104-046,PL-104,Poland,2026-01-30,Randomized,2026-02-23,,
+PL-105-038,PL-105,Poland,2026-01-30,Randomized,2026-03-02,,
+US-108-043,US-108,United States,2026-01-30,Withdrawn,,Other,Consent withdrawn
+PL-102-019,PL-102,Poland,2026-02-01,Randomized,2026-03-08,,
+PL-106-036,PL-106,Poland,2026-02-01,Screen failed,,Other,O-02 Screening window expired
+DE-103-017,DE-103,Germany,2026-02-02,Randomized,2026-02-22,,
+DE-103-018,DE-103,Germany,2026-02-02,Randomized,2026-02-27,,
+HU-103-008,HU-103,Hungary,2026-02-02,Randomized,2026-02-28,,
+ES-101-012,ES-101,Spain,2026-02-03,Randomized,2026-03-08,,
+HU-104-011,HU-104,Hungary,2026-02-03,Randomized,2026-02-18,,
+KR-102-009,KR-102,South Korea,2026-02-03,Randomized,2026-02-18,,
+PL-101-050,PL-101,Poland,2026-02-03,Randomized,2026-03-06,,
+PL-102-020,PL-102,Poland,2026-02-03,Randomized,2026-03-10,,
+PL-103-021,PL-103,Poland,2026-02-03,Randomized,2026-02-21,,
+US-102-038,US-102,United States,2026-02-03,Randomized,2026-02-24,,
+US-103-029,US-103,United States,2026-02-03,Randomized,2026-03-02,,
+US-109-032,US-109,United States,2026-02-03,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+DE-101-034,DE-101,Germany,2026-02-04,Randomized,2026-03-02,,
+ES-101-015,ES-101,Spain,2026-02-04,Randomized,2026-03-01,,
+ES-103-018,ES-103,Spain,2026-02-04,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+ES-105-011,ES-105,Spain,2026-02-04,Randomized,2026-03-11,,
+KR-103-009,KR-103,South Korea,2026-02-04,Screen failed,,Inclusion,I-02 Age outside 30-80
+US-103-031,US-103,United States,2026-02-04,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-108-049,US-108,United States,2026-02-04,Randomized,2026-03-10,,
+US-109-031,US-109,United States,2026-02-04,Randomized,2026-03-03,,
+BR-101-009,BR-101,Brazil,2026-02-05,Randomized,2026-02-20,,
+PL-103-020,PL-103,Poland,2026-02-05,Randomized,2026-03-09,,
+PL-106-037,PL-106,Poland,2026-02-05,Randomized,2026-02-19,,
+US-107-025,US-107,United States,2026-02-05,Randomized,2026-03-05,,
+US-109-034,US-109,United States,2026-02-05,Randomized,2026-02-21,,
+HU-104-008,HU-104,Hungary,2026-02-06,Randomized,2026-02-21,,
+PL-104-049,PL-104,Poland,2026-02-06,Randomized,2026-03-13,,
+PL-104-052,PL-104,Poland,2026-02-06,Screen failed,,Other,O-02 Screening window expired
+BR-104-025,BR-104,Brazil,2026-02-08,Randomized,2026-03-11,,
+DE-102-013,DE-102,Germany,2026-02-08,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+ES-105-010,ES-105,Spain,2026-02-08,Randomized,2026-02-24,,
+KR-103-008,KR-103,South Korea,2026-02-08,Randomized,2026-03-10,,
+KR-104-017,KR-104,South Korea,2026-02-08,Randomized,2026-03-04,,
+PL-106-035,PL-106,Poland,2026-02-08,Randomized,2026-03-13,,
+PL-106-038,PL-106,Poland,2026-02-08,Screen failed,,Exclusion,E-07 eGFR below 25
+BR-104-024,BR-104,Brazil,2026-02-09,Randomized,2026-02-25,,
+BR-104-026,BR-104,Brazil,2026-02-09,Randomized,2026-02-28,,
+ES-104-023,ES-104,Spain,2026-02-09,Randomized,2026-03-02,,
+HU-101-008,HU-101,Hungary,2026-02-09,Withdrawn,,Other,Consent withdrawn
+HU-104-007,HU-104,Hungary,2026-02-09,Randomized,2026-03-11,,
+PL-105-043,PL-105,Poland,2026-02-09,Withdrawn,,Other,Consent withdrawn
+DE-104-016,DE-104,Germany,2026-02-10,Randomized,2026-03-16,,
+ES-102-021,ES-102,Spain,2026-02-10,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+HU-103-007,HU-103,Hungary,2026-02-10,Randomized,2026-02-24,,
+US-105-016,US-105,United States,2026-02-10,Randomized,2026-03-04,,
+US-107-024,US-107,United States,2026-02-10,Randomized,2026-02-26,,
+DE-105-014,DE-105,Germany,2026-02-11,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+ES-104-022,ES-104,Spain,2026-02-11,Randomized,2026-02-27,,
+US-108-048,US-108,United States,2026-02-11,Screen failed,,Exclusion,E-11 CV event in past 6 months
+BR-103-008,BR-103,Brazil,2026-02-12,Randomized,2026-02-27,,
+DE-101-032,DE-101,Germany,2026-02-12,Randomized,2026-03-19,,
+DE-101-033,DE-101,Germany,2026-02-12,Randomized,2026-03-07,,
+ES-102-020,ES-102,Spain,2026-02-12,Randomized,2026-02-28,,
+ES-103-019,ES-103,Spain,2026-02-12,Randomized,2026-03-09,,
+US-108-047,US-108,United States,2026-02-12,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-109-033,US-109,United States,2026-02-12,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-110-025,US-110,United States,2026-02-12,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+DE-102-014,DE-102,Germany,2026-02-13,Randomized,2026-03-01,,
+DE-105-015,DE-105,Germany,2026-02-13,Randomized,2026-03-11,,
+KR-101-005,KR-101,South Korea,2026-02-13,Randomized,2026-02-27,,
+HU-104-009,HU-104,Hungary,2026-02-14,Screen failed,,Exclusion,E-07 eGFR below 25
+BR-102-002,BR-102,Brazil,2026-02-15,Randomized,2026-03-06,,
+DE-101-031,DE-101,Germany,2026-02-15,Randomized,2026-03-13,,
+PL-106-034,PL-106,Poland,2026-02-15,Randomized,2026-03-10,,
+US-102-039,US-102,United States,2026-02-15,Randomized,2026-03-13,,
+US-104-056,US-104,United States,2026-02-15,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+BR-102-003,BR-102,Brazil,2026-02-16,Randomized,2026-03-20,,
+DE-102-015,DE-102,Germany,2026-02-16,Randomized,2026-03-11,,
+KR-102-008,KR-102,South Korea,2026-02-16,Randomized,2026-03-23,,
+US-101-025,US-101,United States,2026-02-16,Randomized,2026-03-07,,
+PL-101-049,PL-101,Poland,2026-02-17,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-102-040,US-102,United States,2026-02-17,Randomized,2026-03-07,,
+ES-103-020,ES-103,Spain,2026-02-18,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+HU-101-007,HU-101,Hungary,2026-02-18,Screen failed,,Exclusion,E-07 eGFR below 25
+PL-104-051,PL-104,Poland,2026-02-18,Randomized,2026-03-05,,
+BR-103-009,BR-103,Brazil,2026-02-19,Randomized,2026-03-07,,
+HU-104-010,HU-104,Hungary,2026-02-19,Randomized,2026-03-05,,
+KR-102-010,KR-102,South Korea,2026-02-19,Randomized,2026-03-05,,
+US-104-055,US-104,United States,2026-02-19,Screen failed,,Exclusion,E-07 eGFR below 25
+BR-103-010,BR-103,Brazil,2026-02-20,Randomized,2026-03-22,,
+PL-106-039,PL-106,Poland,2026-02-20,Randomized,2026-03-06,,
+US-103-030,US-103,United States,2026-02-20,Randomized,2026-03-14,,
+US-110-024,US-110,United States,2026-02-20,Randomized,2026-03-10,,
+BR-102-004,BR-102,Brazil,2026-02-21,Randomized,2026-03-13,,
+ES-101-013,ES-101,Spain,2026-02-21,Randomized,2026-03-22,,
+US-101-027,US-101,United States,2026-02-21,Randomized,2026-03-23,,
+US-105-015,US-105,United States,2026-02-21,Randomized,2026-03-17,,
+US-109-035,US-109,United States,2026-02-21,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+DE-102-016,DE-102,Germany,2026-02-22,Randomized,2026-03-20,,
+ES-101-014,ES-101,Spain,2026-02-22,Randomized,2026-03-18,,
+ES-102-019,ES-102,Spain,2026-02-22,Randomized,2026-03-24,,
+KR-103-010,KR-103,South Korea,2026-02-22,Screen failed,,Exclusion,E-11 CV event in past 6 months
+PL-104-050,PL-104,Poland,2026-02-22,Randomized,2026-03-29,,
+BR-104-023,BR-104,Brazil,2026-02-23,Randomized,2026-03-10,,
+DE-101-035,DE-101,Germany,2026-02-23,Randomized,2026-03-28,,
+DE-104-017,DE-104,Germany,2026-02-23,Randomized,2026-03-18,,
+ES-101-016,ES-101,Spain,2026-02-23,Randomized,2026-03-29,,
+PL-105-044,PL-105,Poland,2026-02-23,Randomized,2026-03-17,,
+US-102-042,US-102,United States,2026-02-23,Withdrawn,,Other,Consent withdrawn
+BR-103-007,BR-103,Brazil,2026-02-24,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+DE-105-013,DE-105,Germany,2026-02-24,Randomized,2026-03-25,,
+ES-104-024,ES-104,Spain,2026-02-24,Randomized,2026-03-12,,
+PL-101-051,PL-101,Poland,2026-02-24,Randomized,2026-03-23,,
+US-104-059,US-104,United States,2026-02-24,Screen failed,,Inclusion,I-02 Age outside 30-80
+PL-102-021,PL-102,Poland,2026-02-25,Withdrawn,,Other,Consent withdrawn
+PL-105-042,PL-105,Poland,2026-02-25,Randomized,2026-03-21,,
+US-101-026,US-101,United States,2026-02-25,Randomized,2026-03-18,,
+BR-104-022,BR-104,Brazil,2026-02-26,Randomized,2026-03-13,,
+HU-103-009,HU-103,Hungary,2026-02-26,Randomized,2026-03-29,,
+KR-101-004,KR-101,South Korea,2026-02-26,Randomized,2026-03-24,,
+US-102-037,US-102,United States,2026-02-26,Randomized,2026-03-15,,
+US-102-041,US-102,United States,2026-02-26,Randomized,2026-03-15,,
+US-103-028,US-103,United States,2026-02-26,Randomized,2026-03-19,,
+US-104-057,US-104,United States,2026-02-26,Screen failed,,Exclusion,E-11 CV event in past 6 months
+BR-102-001,BR-102,Brazil,2026-02-27,Randomized,2026-04-02,,
+US-104-058,US-104,United States,2026-02-27,Randomized,2026-03-19,,
+US-106-030,US-106,United States,2026-02-27,Withdrawn,,Other,Consent withdrawn
+US-110-026,US-110,United States,2026-02-27,Randomized,2026-04-02,,
+BR-102-006,BR-102,Brazil,2026-03-02,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-101-054,PL-101,Poland,2026-03-02,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-101-056,PL-101,Poland,2026-03-02,Randomized,2026-03-17,,
+PL-105-049,PL-105,Poland,2026-03-02,Randomized,2026-03-28,,
+US-102-046,US-102,United States,2026-03-02,Randomized,2026-03-23,,
+DE-105-016,DE-105,Germany,2026-03-03,Randomized,2026-03-21,,
+DE-105-017,DE-105,Germany,2026-03-03,Randomized,2026-03-28,,
+PL-106-040,PL-106,Poland,2026-03-03,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-102-045,US-102,United States,2026-03-03,Randomized,2026-03-30,,
+US-107-027,US-107,United States,2026-03-03,Randomized,2026-03-28,,
+US-110-027,US-110,United States,2026-03-04,Randomized,2026-03-31,,
+HU-102-002,HU-102,Hungary,2026-03-05,Randomized,2026-03-26,,
+HU-104-013,HU-104,Hungary,2026-03-05,Randomized,2026-04-06,,
+KR-101-007,KR-101,South Korea,2026-03-05,Randomized,2026-04-09,,
+PL-102-024,PL-102,Poland,2026-03-05,Randomized,2026-04-02,,
+PL-103-022,PL-103,Poland,2026-03-05,Randomized,2026-04-02,,
+BR-103-012,BR-103,Brazil,2026-03-06,Withdrawn,,Other,Consent withdrawn
+ES-102-024,ES-102,Spain,2026-03-06,Randomized,2026-03-20,,
+HU-102-004,HU-102,Hungary,2026-03-06,Randomized,2026-04-07,,
+KR-104-018,KR-104,South Korea,2026-03-06,Randomized,2026-03-28,,
+US-104-063,US-104,United States,2026-03-06,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+BR-104-028,BR-104,Brazil,2026-03-07,Randomized,2026-04-11,,
+DE-101-036,DE-101,Germany,2026-03-07,Screen failed,,Exclusion,E-07 eGFR below 25
+KR-104-021,KR-104,South Korea,2026-03-07,Randomized,2026-03-21,,
+PL-105-048,PL-105,Poland,2026-03-07,Randomized,2026-04-01,,
+BR-103-011,BR-103,Brazil,2026-03-08,Randomized,2026-03-30,,
+ES-102-022,ES-102,Spain,2026-03-08,Randomized,2026-04-10,,
+US-108-052,US-108,United States,2026-03-08,Randomized,2026-04-06,,
+DE-102-020,DE-102,Germany,2026-03-10,Randomized,2026-03-24,,
+BR-102-005,BR-102,Brazil,2026-03-11,Randomized,2026-03-27,,
+DE-101-037,DE-101,Germany,2026-03-11,Randomized,2026-04-12,,
+HU-102-005,HU-102,Hungary,2026-03-11,Randomized,2026-04-15,,
+HU-103-012,HU-103,Hungary,2026-03-11,Randomized,2026-04-14,,
+HU-104-015,HU-104,Hungary,2026-03-11,Randomized,2026-04-10,,
+PL-102-022,PL-102,Poland,2026-03-11,Randomized,2026-03-31,,
+PL-104-057,PL-104,Poland,2026-03-11,Randomized,2026-04-12,,
+US-104-062,US-104,United States,2026-03-11,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-106-031,US-106,United States,2026-03-11,Randomized,2026-04-10,,
+HU-103-011,HU-103,Hungary,2026-03-12,Randomized,2026-04-07,,
+KR-101-006,KR-101,South Korea,2026-03-12,Randomized,2026-04-06,,
+PL-101-058,PL-101,Poland,2026-03-12,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+US-108-050,US-108,United States,2026-03-12,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+HU-101-011,HU-101,Hungary,2026-03-13,Randomized,2026-04-03,,
+HU-103-010,HU-103,Hungary,2026-03-13,Randomized,2026-04-13,,
+US-109-037,US-109,United States,2026-03-13,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+US-109-040,US-109,United States,2026-03-13,Randomized,2026-04-05,,
+BR-101-011,BR-101,Brazil,2026-03-14,Randomized,2026-04-12,,
+ES-105-012,ES-105,Spain,2026-03-14,Randomized,2026-03-29,,
+ES-105-015,ES-105,Spain,2026-03-14,Randomized,2026-04-10,,
+PL-104-056,PL-104,Poland,2026-03-14,Randomized,2026-03-31,,
+US-109-038,US-109,United States,2026-03-14,Withdrawn,,Other,Consent withdrawn
+US-109-039,US-109,United States,2026-03-14,Randomized,2026-04-11,,
+BR-104-027,BR-104,Brazil,2026-03-15,Randomized,2026-04-16,,
+DE-102-021,DE-102,Germany,2026-03-15,Randomized,2026-04-03,,
+US-108-051,US-108,United States,2026-03-15,Randomized,2026-04-09,,
+HU-104-014,HU-104,Hungary,2026-03-16,Randomized,2026-04-03,,
+KR-102-011,KR-102,South Korea,2026-03-16,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-101-053,PL-101,Poland,2026-03-16,Randomized,2026-04-20,,
+DE-102-018,DE-102,Germany,2026-03-17,Randomized,2026-04-01,,
+ES-103-022,ES-103,Spain,2026-03-17,Randomized,2026-04-06,,
+KR-103-012,KR-103,South Korea,2026-03-17,Randomized,2026-04-11,,
+US-101-029,US-101,United States,2026-03-17,Randomized,2026-04-07,,
+US-104-066,US-104,United States,2026-03-17,Randomized,2026-04-10,,
+DE-102-019,DE-102,Germany,2026-03-18,Randomized,2026-04-14,,
+ES-103-023,ES-103,Spain,2026-03-18,Randomized,2026-04-22,,
+ES-103-024,ES-103,Spain,2026-03-18,Screen failed,,Exclusion,E-07 eGFR below 25
+KR-101-008,KR-101,South Korea,2026-03-18,Randomized,2026-04-20,,
+KR-104-020,KR-104,South Korea,2026-03-18,Randomized,2026-04-10,,
+US-103-033,US-103,United States,2026-03-18,Randomized,2026-04-22,,
+BR-103-014,BR-103,Brazil,2026-03-19,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+DE-103-020,DE-103,Germany,2026-03-19,Randomized,2026-04-04,,
+DE-104-019,DE-104,Germany,2026-03-19,Randomized,2026-04-06,,
+PL-101-057,PL-101,Poland,2026-03-19,Randomized,2026-04-12,,
+PL-104-054,PL-104,Poland,2026-03-19,Randomized,2026-04-11,,
+PL-106-041,PL-106,Poland,2026-03-19,Randomized,2026-04-11,,
+US-110-028,US-110,United States,2026-03-19,Screen failed,,Other,O-02 Screening window expired
+US-103-032,US-103,United States,2026-03-20,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+DE-101-038,DE-101,Germany,2026-03-21,Randomized,2026-04-25,,
+ES-102-023,ES-102,Spain,2026-03-21,Randomized,2026-04-09,,
+ES-104-028,ES-104,Spain,2026-03-21,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+HU-102-003,HU-102,Hungary,2026-03-21,Randomized,2026-04-19,,
+US-102-044,US-102,United States,2026-03-21,Randomized,2026-04-25,,
+US-104-060,US-104,United States,2026-03-21,Randomized,2026-04-14,,
+DE-101-039,DE-101,Germany,2026-03-22,Randomized,2026-04-14,,
+ES-101-017,ES-101,Spain,2026-03-22,Screen failed,,Exclusion,E-07 eGFR below 25
+PL-105-046,PL-105,Poland,2026-03-22,Randomized,2026-04-18,,
+PL-105-047,PL-105,Poland,2026-03-22,Randomized,2026-04-12,,
+ES-104-025,ES-104,Spain,2026-03-23,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+ES-105-013,ES-105,Spain,2026-03-23,Randomized,2026-04-16,,
+HU-104-012,HU-104,Hungary,2026-03-23,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+PL-101-055,PL-101,Poland,2026-03-23,Randomized,2026-04-23,,
+DE-101-040,DE-101,Germany,2026-03-24,Randomized,2026-04-15,,
+ES-101-019,ES-101,Spain,2026-03-24,Randomized,2026-04-26,,
+KR-103-011,KR-103,South Korea,2026-03-24,Randomized,2026-04-14,,
+PL-105-045,PL-105,Poland,2026-03-24,Randomized,2026-04-16,,
+US-103-034,US-103,United States,2026-03-24,Randomized,2026-04-17,,
+US-108-053,US-108,United States,2026-03-24,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+BR-101-012,BR-101,Brazil,2026-03-25,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+BR-103-013,BR-103,Brazil,2026-03-25,Randomized,2026-04-25,,
+ES-104-029,ES-104,Spain,2026-03-25,Randomized,2026-04-10,,
+KR-104-019,KR-104,South Korea,2026-03-25,Randomized,2026-04-24,,
+BR-101-010,BR-101,Brazil,2026-03-26,Randomized,2026-04-13,,
+ES-101-018,ES-101,Spain,2026-03-26,Randomized,2026-04-22,,
+PL-104-055,PL-104,Poland,2026-03-26,Randomized,2026-04-12,,
+US-103-035,US-103,United States,2026-03-26,Screen failed,,Exclusion,E-07 eGFR below 25
+BR-102-007,BR-102,Brazil,2026-03-27,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+DE-104-018,DE-104,Germany,2026-03-27,Randomized,2026-04-28,,
+ES-103-021,ES-103,Spain,2026-03-27,Randomized,2026-04-27,,
+ES-104-026,ES-104,Spain,2026-03-27,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+ES-105-014,ES-105,Spain,2026-03-27,Withdrawn,,Other,Consent withdrawn
+HU-101-010,HU-101,Hungary,2026-03-27,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+HU-102-001,HU-102,Hungary,2026-03-27,Randomized,2026-04-22,,
+PL-101-052,PL-101,Poland,2026-03-27,Screen failed,,Exclusion,E-11 CV event in past 6 months
+PL-103-023,PL-103,Poland,2026-03-27,Screen failed,,Exclusion,E-07 eGFR below 25
+PL-106-042,PL-106,Poland,2026-03-27,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-104-064,US-104,United States,2026-03-27,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-104-065,US-104,United States,2026-03-27,Screen failed,,Exclusion,E-11 CV event in past 6 months
+US-105-017,US-105,United States,2026-03-27,Randomized,2026-05-01,,
+US-107-026,US-107,United States,2026-03-27,Randomized,2026-04-17,,
+DE-103-019,DE-103,Germany,2026-03-28,Randomized,2026-04-16,,
+ES-104-030,ES-104,Spain,2026-03-28,Screen failed,,Exclusion,E-07 eGFR below 25
+US-104-061,US-104,United States,2026-03-28,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+ES-104-027,ES-104,Spain,2026-03-29,Randomized,2026-04-28,,
+HU-101-009,HU-101,Hungary,2026-03-29,Randomized,2026-04-19,,
+PL-102-023,PL-102,Poland,2026-03-29,Randomized,2026-04-26,,
+PL-103-024,PL-103,Poland,2026-03-29,Randomized,2026-04-30,,
+PL-104-053,PL-104,Poland,2026-03-29,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-109-041,US-109,United States,2026-03-29,Randomized,2026-04-26,,
+DE-102-017,DE-102,Germany,2026-03-30,Randomized,2026-04-23,,
+KR-102-012,KR-102,South Korea,2026-03-30,Randomized,2026-04-22,,
+US-101-028,US-101,United States,2026-03-30,Randomized,2026-04-24,,
+US-102-043,US-102,United States,2026-03-30,Withdrawn,,Other,Consent withdrawn
+US-109-036,US-109,United States,2026-03-30,Randomized,2026-05-04,,
+BR-103-018,BR-103,Brazil,2026-04-01,Randomized,2026-04-29,,
+DE-101-041,DE-101,Germany,2026-04-01,Randomized,2026-04-21,,
+HU-101-015,HU-101,Hungary,2026-04-01,Randomized,2026-04-22,,
+KR-101-010,KR-101,South Korea,2026-04-01,Randomized,2026-05-02,,
+PL-102-027,PL-102,Poland,2026-04-01,Randomized,2026-04-16,,
+PL-103-025,PL-103,Poland,2026-04-01,Randomized,2026-04-28,,
+US-107-031,US-107,United States,2026-04-01,Randomized,2026-05-01,,
+BR-102-009,BR-102,Brazil,2026-04-02,Withdrawn,,Other,Consent withdrawn
+ES-102-027,ES-102,Spain,2026-04-02,Screen failed,,Exclusion,E-07 eGFR below 25
+HU-102-008,HU-102,Hungary,2026-04-02,Randomized,2026-04-25,,
+PL-103-026,PL-103,Poland,2026-04-02,Randomized,2026-04-26,,
+US-109-044,US-109,United States,2026-04-02,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-110-031,US-110,United States,2026-04-02,Randomized,2026-04-18,,
+US-110-032,US-110,United States,2026-04-02,Randomized,2026-04-22,,
+DE-101-042,DE-101,Germany,2026-04-03,Randomized,2026-05-07,,
+PL-104-059,PL-104,Poland,2026-04-03,Randomized,2026-04-19,,
+DE-103-022,DE-103,Germany,2026-04-04,Randomized,2026-04-25,,
+PL-101-062,PL-101,Poland,2026-04-04,Randomized,2026-05-01,,
+ES-104-031,ES-104,Spain,2026-04-05,Randomized,2026-05-06,,
+ES-104-034,ES-104,Spain,2026-04-05,Randomized,2026-05-08,,
+PL-102-025,PL-102,Poland,2026-04-05,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+US-108-054,US-108,United States,2026-04-05,Randomized,2026-04-19,,
+BR-101-013,BR-101,Brazil,2026-04-06,Withdrawn,,Other,Consent withdrawn
+ES-102-025,ES-102,Spain,2026-04-06,Randomized,2026-05-01,,
+HU-104-017,HU-104,Hungary,2026-04-06,Screen failed,,Inclusion,I-02 Age outside 30-80
+KR-104-023,KR-104,South Korea,2026-04-06,Withdrawn,,Other,Consent withdrawn
+US-107-030,US-107,United States,2026-04-06,Withdrawn,,Other,Consent withdrawn
+BR-102-008,BR-102,Brazil,2026-04-07,Screen failed,,Exclusion,E-07 eGFR below 25
+HU-101-012,HU-101,Hungary,2026-04-07,Screen failed,,Exclusion,E-07 eGFR below 25
+HU-103-013,HU-103,Hungary,2026-04-07,Randomized,2026-05-07,,
+PL-105-050,PL-105,Poland,2026-04-07,Randomized,2026-04-22,,
+US-104-070,US-104,United States,2026-04-07,Screen failed,,Exclusion,E-07 eGFR below 25
+US-108-056,US-108,United States,2026-04-07,Randomized,2026-04-30,,
+BR-101-014,BR-101,Brazil,2026-04-08,Randomized,2026-05-07,,
+ES-101-023,ES-101,Spain,2026-04-08,Randomized,2026-05-04,,
+PL-103-027,PL-103,Poland,2026-04-08,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+US-102-047,US-102,United States,2026-04-08,Randomized,2026-04-26,,
+BR-101-015,BR-101,Brazil,2026-04-09,Randomized,2026-05-05,,
+BR-103-017,BR-103,Brazil,2026-04-09,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+DE-102-027,DE-102,Germany,2026-04-09,Randomized,2026-04-27,,
+BR-104-029,BR-104,Brazil,2026-04-10,Randomized,2026-04-26,,
+KR-101-009,KR-101,South Korea,2026-04-10,Randomized,2026-05-08,,
+US-109-043,US-109,United States,2026-04-10,Randomized,2026-04-26,,
+BR-103-015,BR-103,Brazil,2026-04-11,Randomized,2026-05-03,,
+DE-104-021,DE-104,Germany,2026-04-11,Randomized,2026-05-09,,
+ES-104-033,ES-104,Spain,2026-04-11,Randomized,2026-04-27,,
+HU-104-020,HU-104,Hungary,2026-04-11,Randomized,2026-04-27,,
+KR-103-013,KR-103,South Korea,2026-04-11,Randomized,2026-05-10,,
+US-108-055,US-108,United States,2026-04-11,Randomized,2026-05-01,,
+DE-102-026,DE-102,Germany,2026-04-12,Randomized,2026-04-30,,
+HU-103-014,HU-103,Hungary,2026-04-12,Screen failed,,Inclusion,I-02 Age outside 30-80
+PL-101-059,PL-101,Poland,2026-04-12,Randomized,2026-05-15,,
+PL-104-061,PL-104,Poland,2026-04-12,Randomized,2026-05-03,,
+ES-101-025,ES-101,Spain,2026-04-13,Screen failed,,Exclusion,E-07 eGFR below 25
+PL-103-028,PL-103,Poland,2026-04-13,Randomized,2026-05-03,,
+PL-104-060,PL-104,Poland,2026-04-13,Randomized,2026-04-30,,
+DE-102-023,DE-102,Germany,2026-04-14,Randomized,2026-05-04,,
+DE-102-025,DE-102,Germany,2026-04-14,Randomized,2026-05-08,,
+DE-103-021,DE-103,Germany,2026-04-14,Randomized,2026-05-18,,
+HU-101-013,HU-101,Hungary,2026-04-14,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-105-051,PL-105,Poland,2026-04-14,Randomized,2026-05-15,,
+ES-101-022,ES-101,Spain,2026-04-15,Randomized,2026-05-06,,
+ES-103-025,ES-103,Spain,2026-04-15,Randomized,2026-05-05,,
+ES-103-028,ES-103,Spain,2026-04-15,Randomized,2026-05-10,,
+DE-102-024,DE-102,Germany,2026-04-16,Randomized,2026-04-30,,
+HU-103-015,HU-103,Hungary,2026-04-16,Randomized,2026-05-03,,
+HU-104-016,HU-104,Hungary,2026-04-16,Randomized,2026-05-21,,
+KR-102-013,KR-102,South Korea,2026-04-16,Randomized,2026-05-18,,
+PL-106-043,PL-106,Poland,2026-04-16,Randomized,2026-05-15,,
+US-106-033,US-106,United States,2026-04-16,Randomized,2026-05-14,,
+US-107-032,US-107,United States,2026-04-16,Randomized,2026-05-17,,
+US-110-030,US-110,United States,2026-04-16,Screen failed,,Exclusion,E-07 eGFR below 25
+DE-102-022,DE-102,Germany,2026-04-17,Randomized,2026-05-22,,
+DE-105-019,DE-105,Germany,2026-04-17,Screen failed,,Exclusion,E-07 eGFR below 25
+KR-104-024,KR-104,South Korea,2026-04-17,Randomized,2026-05-04,,
+US-106-032,US-106,United States,2026-04-17,Randomized,2026-05-14,,
+PL-104-063,PL-104,Poland,2026-04-18,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-103-036,US-103,United States,2026-04-18,Randomized,2026-05-10,,
+BR-103-016,BR-103,Brazil,2026-04-19,Screen failed,,Exclusion,E-07 eGFR below 25
+US-101-031,US-101,United States,2026-04-19,Screen failed,,Exclusion,E-11 CV event in past 6 months
+US-103-037,US-103,United States,2026-04-19,Randomized,2026-05-08,,
+KR-104-022,KR-104,South Korea,2026-04-20,Screen failed,,Inclusion,I-02 Age outside 30-80
+PL-104-062,PL-104,Poland,2026-04-20,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+PL-106-045,PL-106,Poland,2026-04-20,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+US-102-051,US-102,United States,2026-04-20,Randomized,2026-05-12,,
+ES-101-021,ES-101,Spain,2026-04-21,Randomized,2026-05-12,,
+ES-102-026,ES-102,Spain,2026-04-21,Randomized,2026-05-21,,
+HU-104-018,HU-104,Hungary,2026-04-21,Randomized,2026-05-05,,
+HU-104-019,HU-104,Hungary,2026-04-21,Randomized,2026-05-09,,
+PL-102-026,PL-102,Poland,2026-04-21,Randomized,2026-05-10,,
+US-104-068,US-104,United States,2026-04-21,Randomized,2026-05-21,,
+DE-101-043,DE-101,Germany,2026-04-22,Withdrawn,,Other,Consent withdrawn
+ES-103-026,ES-103,Spain,2026-04-22,Randomized,2026-05-21,,
+KR-102-015,KR-102,South Korea,2026-04-22,Randomized,2026-05-23,,
+KR-104-025,KR-104,South Korea,2026-04-22,Randomized,2026-05-14,,
+US-102-050,US-102,United States,2026-04-22,Randomized,2026-05-14,,
+US-107-029,US-107,United States,2026-04-22,Randomized,2026-05-19,,
+BR-104-030,BR-104,Brazil,2026-04-23,Randomized,2026-05-17,,
+ES-105-016,ES-105,Spain,2026-04-23,Randomized,2026-05-13,,
+PL-101-063,PL-101,Poland,2026-04-23,Randomized,2026-05-10,,
+US-101-030,US-101,United States,2026-04-23,Randomized,2026-05-25,,
+US-104-067,US-104,United States,2026-04-23,Randomized,2026-05-09,,
+PL-101-061,PL-101,Poland,2026-04-24,Withdrawn,,Other,Consent withdrawn
+PL-104-058,PL-104,Poland,2026-04-24,Randomized,2026-05-27,,
+PL-106-044,PL-106,Poland,2026-04-24,Randomized,2026-05-29,,
+US-102-049,US-102,United States,2026-04-24,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-110-033,US-110,United States,2026-04-24,Withdrawn,,Other,Consent withdrawn
+DE-105-018,DE-105,Germany,2026-04-25,Randomized,2026-05-25,,
+ES-103-027,ES-103,Spain,2026-04-25,Randomized,2026-05-30,,
+ES-105-018,ES-105,Spain,2026-04-25,Randomized,2026-05-18,,
+KR-103-014,KR-103,South Korea,2026-04-25,Randomized,2026-05-27,,
+PL-105-053,PL-105,Poland,2026-04-25,Randomized,2026-05-09,,
+US-110-029,US-110,United States,2026-04-25,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+DE-104-020,DE-104,Germany,2026-04-26,Randomized,2026-05-31,,
+ES-101-020,ES-101,Spain,2026-04-26,Randomized,2026-05-22,,
+ES-105-017,ES-105,Spain,2026-04-26,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+HU-101-014,HU-101,Hungary,2026-04-26,Randomized,2026-05-27,,
+HU-102-006,HU-102,Hungary,2026-04-26,Randomized,2026-05-26,,
+HU-102-007,HU-102,Hungary,2026-04-26,Randomized,2026-05-23,,
+US-105-018,US-105,United States,2026-04-26,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+US-107-028,US-107,United States,2026-04-26,Randomized,2026-05-21,,
+US-109-045,US-109,United States,2026-04-26,Screen failed,,Exclusion,E-11 CV event in past 6 months
+ES-104-032,ES-104,Spain,2026-04-27,Randomized,2026-05-18,,
+KR-102-014,KR-102,South Korea,2026-04-27,Randomized,2026-05-22,,
+US-109-042,US-109,United States,2026-04-27,Randomized,2026-05-15,,
+US-104-069,US-104,United States,2026-04-28,Randomized,2026-05-26,,
+ES-101-024,ES-101,Spain,2026-04-29,Randomized,2026-05-26,,
+KR-103-015,KR-103,South Korea,2026-04-29,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-101-060,PL-101,Poland,2026-04-29,Randomized,2026-05-29,,
+PL-105-052,PL-105,Poland,2026-04-29,Randomized,2026-06-02,,
+US-102-048,US-102,United States,2026-04-29,Randomized,2026-05-15,,
+HU-103-018,HU-103,Hungary,2026-05-01,Randomized,2026-06-01,,
+US-104-071,US-104,United States,2026-05-01,Randomized,2026-06-04,,
+US-107-035,US-107,United States,2026-05-01,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-108-057,US-108,United States,2026-05-01,Randomized,2026-05-31,,
+DE-104-023,DE-104,Germany,2026-05-02,Randomized,2026-05-16,,
+ES-101-026,ES-101,Spain,2026-05-02,Randomized,2026-06-03,,
+PL-101-066,PL-101,Poland,2026-05-02,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-110-034,US-110,United States,2026-05-02,Randomized,2026-06-03,,
+HU-103-019,HU-103,Hungary,2026-05-03,Randomized,2026-06-05,,
+US-108-058,US-108,United States,2026-05-03,Randomized,2026-06-05,,
+HU-104-024,HU-104,Hungary,2026-05-04,Randomized,2026-06-06,,
+KR-102-017,KR-102,South Korea,2026-05-04,Randomized,2026-05-23,,
+KR-103-016,KR-103,South Korea,2026-05-04,Randomized,2026-05-26,,
+KR-103-018,KR-103,South Korea,2026-05-04,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-104-065,PL-104,Poland,2026-05-04,Randomized,2026-05-27,,
+BR-102-013,BR-102,Brazil,2026-05-05,Randomized,2026-05-24,,
+KR-104-027,KR-104,South Korea,2026-05-05,Randomized,2026-05-23,,
+US-101-032,US-101,United States,2026-05-05,Randomized,2026-05-26,,
+US-105-019,US-105,United States,2026-05-05,Randomized,2026-06-02,,
+US-108-060,US-108,United States,2026-05-05,Randomized,2026-06-09,,
+HU-104-025,HU-104,Hungary,2026-05-06,Randomized,2026-05-26,,
+US-109-047,US-109,United States,2026-05-06,Randomized,2026-06-02,,
+BR-103-019,BR-103,Brazil,2026-05-07,Randomized,2026-06-10,,
+BR-103-020,BR-103,Brazil,2026-05-07,Randomized,2026-05-31,,
+DE-105-021,DE-105,Germany,2026-05-07,Withdrawn,,Other,Consent withdrawn
+US-108-059,US-108,United States,2026-05-07,Screen failed,,Other,O-02 Screening window expired
+US-110-035,US-110,United States,2026-05-07,Randomized,2026-06-08,,
+ES-102-028,ES-102,Spain,2026-05-08,Randomized,2026-05-24,,
+ES-103-029,ES-103,Spain,2026-05-08,Randomized,2026-05-25,,
+ES-105-020,ES-105,Spain,2026-05-08,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+HU-101-017,HU-101,Hungary,2026-05-08,Randomized,2026-05-24,,
+KR-104-026,KR-104,South Korea,2026-05-08,Randomized,2026-05-27,,
+DE-101-044,DE-101,Germany,2026-05-09,Randomized,2026-06-10,,
+ES-103-030,ES-103,Spain,2026-05-09,Screen failed,,Exclusion,E-07 eGFR below 25
+ES-103-032,ES-103,Spain,2026-05-09,Randomized,2026-06-02,,
+HU-102-010,HU-102,Hungary,2026-05-09,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+US-102-053,US-102,United States,2026-05-09,Randomized,2026-05-25,,
+US-104-075,US-104,United States,2026-05-09,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+BR-101-018,BR-101,Brazil,2026-05-10,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+BR-104-031,BR-104,Brazil,2026-05-10,Randomized,2026-06-05,,
+DE-103-024,DE-103,Germany,2026-05-10,Randomized,2026-05-26,,
+HU-103-016,HU-103,Hungary,2026-05-10,Randomized,2026-06-10,,
+HU-104-022,HU-104,Hungary,2026-05-10,Randomized,2026-06-09,,
+PL-101-064,PL-101,Poland,2026-05-10,Screen failed,,Exclusion,E-07 eGFR below 25
+PL-105-055,PL-105,Poland,2026-05-10,Randomized,2026-05-25,,
+DE-102-030,DE-102,Germany,2026-05-11,Screen failed,,Exclusion,E-11 CV event in past 6 months
+DE-103-025,DE-103,Germany,2026-05-11,Randomized,2026-06-10,,
+ES-101-029,ES-101,Spain,2026-05-11,Randomized,2026-05-27,,
+KR-103-017,KR-103,South Korea,2026-05-11,Randomized,2026-06-14,,
+PL-104-064,PL-104,Poland,2026-05-11,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+ES-103-031,ES-103,Spain,2026-05-12,Randomized,2026-06-02,,
+HU-103-017,HU-103,Hungary,2026-05-12,Randomized,2026-06-16,,
+HU-104-023,HU-104,Hungary,2026-05-12,Randomized,2026-06-12,,
+PL-102-028,PL-102,Poland,2026-05-12,Randomized,2026-06-10,,
+BR-101-016,BR-101,Brazil,2026-05-13,Randomized,2026-05-29,,
+BR-102-010,BR-102,Brazil,2026-05-13,Screen failed,,Inclusion,I-02 Age outside 30-80
+BR-102-011,BR-102,Brazil,2026-05-13,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+DE-103-023,DE-103,Germany,2026-05-13,Randomized,2026-05-29,,
+HU-101-019,HU-101,Hungary,2026-05-13,Randomized,2026-06-08,,
+KR-102-018,KR-102,South Korea,2026-05-13,Screen failed,,Exclusion,E-07 eGFR below 25
+PL-101-065,PL-101,Poland,2026-05-13,Randomized,2026-05-28,,
+US-104-072,US-104,United States,2026-05-13,Screen failed,,Exclusion,E-07 eGFR below 25
+US-106-034,US-106,United States,2026-05-13,Randomized,2026-06-17,,
+DE-102-032,DE-102,Germany,2026-05-14,Randomized,2026-06-02,,
+HU-101-016,HU-101,Hungary,2026-05-14,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+ES-104-035,ES-104,Spain,2026-05-15,Randomized,2026-06-02,,
+PL-101-067,PL-101,Poland,2026-05-15,Randomized,2026-06-03,,
+PL-105-054,PL-105,Poland,2026-05-15,Randomized,2026-06-18,,
+US-102-054,US-102,United States,2026-05-15,Randomized,2026-06-03,,
+US-104-076,US-104,United States,2026-05-15,Randomized,2026-06-11,,
+ES-101-028,ES-101,Spain,2026-05-16,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+ES-101-030,ES-101,Spain,2026-05-16,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+KR-102-019,KR-102,South Korea,2026-05-16,Screen failed,,Exclusion,E-07 eGFR below 25
+PL-105-056,PL-105,Poland,2026-05-16,Randomized,2026-06-07,,
+PL-104-066,PL-104,Poland,2026-05-17,Randomized,2026-06-04,,
+DE-102-028,DE-102,Germany,2026-05-18,Randomized,2026-06-13,,
+HU-101-018,HU-101,Hungary,2026-05-18,Randomized,2026-06-03,,
+PL-106-046,PL-106,Poland,2026-05-18,Randomized,2026-06-13,,
+BR-101-019,BR-101,Brazil,2026-05-19,Randomized,2026-06-21,,
+DE-101-045,DE-101,Germany,2026-05-19,Withdrawn,,Other,Consent withdrawn
+DE-101-046,DE-101,Germany,2026-05-19,Randomized,2026-06-19,,
+PL-103-030,PL-103,Poland,2026-05-19,Randomized,2026-06-22,,
+ES-104-036,ES-104,Spain,2026-05-20,Randomized,2026-06-07,,
+PL-104-067,PL-104,Poland,2026-05-20,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-102-052,US-102,United States,2026-05-20,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-104-073,US-104,United States,2026-05-20,Randomized,2026-06-18,,
+BR-103-023,BR-103,Brazil,2026-05-21,Randomized,2026-06-19,,
+DE-102-029,DE-102,Germany,2026-05-21,Randomized,2026-06-04,,
+HU-102-009,HU-102,Hungary,2026-05-21,Randomized,2026-06-09,,
+US-109-049,US-109,United States,2026-05-21,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+DE-105-020,DE-105,Germany,2026-05-22,Randomized,2026-06-21,,
+PL-106-047,PL-106,Poland,2026-05-22,Randomized,2026-06-20,,
+BR-102-012,BR-102,Brazil,2026-05-23,Randomized,2026-06-11,,
+DE-104-022,DE-104,Germany,2026-05-23,Randomized,2026-06-10,,
+KR-102-016,KR-102,South Korea,2026-05-23,Randomized,2026-06-17,,
+US-103-038,US-103,United States,2026-05-23,Randomized,2026-06-14,,
+US-107-033,US-107,United States,2026-05-23,Randomized,2026-06-11,,
+BR-103-021,BR-103,Brazil,2026-05-24,Randomized,2026-06-26,,
+DE-105-022,DE-105,Germany,2026-05-24,Screen failed,,Exclusion,E-07 eGFR below 25
+KR-101-011,KR-101,South Korea,2026-05-24,Screen failed,,Exclusion,E-07 eGFR below 25
+US-104-074,US-104,United States,2026-05-24,Randomized,2026-06-20,,
+US-109-046,US-109,United States,2026-05-24,Randomized,2026-06-18,,
+US-109-048,US-109,United States,2026-05-24,Randomized,2026-06-11,,
+DE-102-031,DE-102,Germany,2026-05-25,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-107-034,US-107,United States,2026-05-25,Screen failed,,Other,O-02 Screening window expired
+BR-103-024,BR-103,Brazil,2026-05-26,Randomized,2026-06-27,,
+HU-104-021,HU-104,Hungary,2026-05-27,Randomized,2026-06-26,,
+PL-105-057,PL-105,Poland,2026-05-27,Randomized,2026-06-28,,
+US-101-033,US-101,United States,2026-05-27,Randomized,2026-07-01,,
+BR-104-033,BR-104,Brazil,2026-05-28,Withdrawn,,Other,Consent withdrawn
+ES-101-031,ES-101,Spain,2026-05-28,Randomized,2026-06-26,,
+US-103-039,US-103,United States,2026-05-28,Randomized,2026-06-17,,
+US-106-035,US-106,United States,2026-05-28,Randomized,2026-06-21,,
+BR-101-017,BR-101,Brazil,2026-05-29,Randomized,2026-06-14,,
+BR-103-022,BR-103,Brazil,2026-05-29,Randomized,2026-06-21,,
+BR-104-032,BR-104,Brazil,2026-05-29,Randomized,2026-06-20,,
+ES-105-019,ES-105,Spain,2026-05-29,Randomized,2026-07-03,,
+KR-104-028,KR-104,South Korea,2026-05-29,Randomized,2026-06-24,,
+PL-103-029,PL-103,Poland,2026-05-29,Randomized,2026-06-23,,
+PL-106-048,PL-106,Poland,2026-05-29,Randomized,2026-07-03,,
+US-102-055,US-102,United States,2026-05-29,Randomized,2026-06-19,,
+BR-104-034,BR-104,Brazil,2026-05-30,Randomized,2026-06-30,,
+ES-101-027,ES-101,Spain,2026-05-30,Randomized,2026-06-18,,
+PL-102-029,PL-102,Poland,2026-05-30,Randomized,2026-06-29,,
+PL-104-068,PL-104,Poland,2026-05-30,Randomized,2026-06-19,,
+BR-103-025,BR-103,Brazil,2026-06-01,Randomized,2026-06-25,,
+BR-104-037,BR-104,Brazil,2026-06-01,Randomized,2026-06-15,,
+PL-104-069,PL-104,Poland,2026-06-01,Randomized,2026-06-15,,
+US-104-078,US-104,United States,2026-06-01,Screen failed,,Exclusion,E-11 CV event in past 6 months
+DE-102-033,DE-102,Germany,2026-06-02,Randomized,2026-06-20,,
+ES-102-029,ES-102,Spain,2026-06-02,Withdrawn,,Other,Consent withdrawn
+US-108-062,US-108,United States,2026-06-02,Randomized,2026-06-18,,
+BR-104-039,BR-104,Brazil,2026-06-03,Randomized,2026-06-24,,
+DE-105-023,DE-105,Germany,2026-06-03,Randomized,2026-06-19,,
+ES-104-039,ES-104,Spain,2026-06-03,Randomized,2026-06-21,,
+PL-102-031,PL-102,Poland,2026-06-03,Randomized,2026-06-29,,
+US-104-081,US-104,United States,2026-06-03,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-109-054,US-109,United States,2026-06-03,Randomized,2026-06-23,,
+BR-101-022,BR-101,Brazil,2026-06-04,Randomized,2026-06-29,,
+BR-103-027,BR-103,Brazil,2026-06-04,Randomized,2026-07-02,,
+ES-104-037,ES-104,Spain,2026-06-04,Withdrawn,,Other,Consent withdrawn
+ES-104-038,ES-104,Spain,2026-06-04,Screen failed,,Exclusion,E-07 eGFR below 25
+US-102-059,US-102,United States,2026-06-04,Randomized,2026-06-20,,
+DE-101-050,DE-101,Germany,2026-06-05,Randomized,2026-07-08,,
+DE-105-027,DE-105,Germany,2026-06-05,Randomized,2026-07-05,,
+PL-104-071,PL-104,Poland,2026-06-05,Withdrawn,,Other,Consent withdrawn
+DE-105-024,DE-105,Germany,2026-06-06,Randomized,2026-07-10,,
+ES-103-035,ES-103,Spain,2026-06-06,Screen failed,,Exclusion,E-07 eGFR below 25
+ES-104-040,ES-104,Spain,2026-06-06,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-103-032,PL-103,Poland,2026-06-06,Withdrawn,,Other,Consent withdrawn
+PL-104-074,PL-104,Poland,2026-06-06,Randomized,2026-07-11,,
+PL-105-058,PL-105,Poland,2026-06-06,Randomized,2026-06-24,,
+ES-103-034,ES-103,Spain,2026-06-07,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+ES-105-023,ES-105,Spain,2026-06-07,Randomized,2026-07-01,,
+PL-101-070,PL-101,Poland,2026-06-07,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+PL-102-033,PL-102,Poland,2026-06-07,Randomized,2026-07-11,,
+HU-101-021,HU-101,Hungary,2026-06-08,Randomized,2026-07-11,,
+HU-104-027,HU-104,Hungary,2026-06-08,Screen failed,,Exclusion,E-07 eGFR below 25
+KR-101-014,KR-101,South Korea,2026-06-08,Randomized,2026-06-28,,
+US-106-036,US-106,United States,2026-06-08,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+BR-102-016,BR-102,Brazil,2026-06-09,Randomized,2026-07-04,,
+DE-105-025,DE-105,Germany,2026-06-09,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+KR-102-020,KR-102,South Korea,2026-06-09,Randomized,2026-07-02,,
+PL-101-069,PL-101,Poland,2026-06-09,Randomized,2026-06-26,,
+PL-101-072,PL-101,Poland,2026-06-09,Randomized,2026-07-05,,
+US-108-061,US-108,United States,2026-06-09,Randomized,2026-07-02,,
+US-109-051,US-109,United States,2026-06-09,Randomized,2026-07-13,,
+DE-104-024,DE-104,Germany,2026-06-10,Randomized,2026-07-12,,
+HU-104-028,HU-104,Hungary,2026-06-10,Randomized,2026-06-27,,
+KR-104-031,KR-104,South Korea,2026-06-10,Randomized,2026-07-10,,
+PL-106-051,PL-106,Poland,2026-06-10,Randomized,2026-07-07,,
+HU-102-011,HU-102,Hungary,2026-06-11,Randomized,2026-07-01,,
+PL-103-031,PL-103,Poland,2026-06-11,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+PL-104-072,PL-104,Poland,2026-06-11,Randomized,2026-07-08,,
+US-102-056,US-102,United States,2026-06-11,Randomized,2026-07-08,,
+US-102-060,US-102,United States,2026-06-11,Randomized,2026-07-08,,
+US-105-020,US-105,United States,2026-06-11,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+DE-103-026,DE-103,Germany,2026-06-12,Randomized,2026-06-30,,
+ES-101-034,ES-101,Spain,2026-06-12,Randomized,2026-07-08,,
+HU-101-022,HU-101,Hungary,2026-06-12,Randomized,2026-07-04,,
+KR-102-021,KR-102,South Korea,2026-06-12,Screen failed,,Other,O-02 Screening window expired
+DE-101-049,DE-101,Germany,2026-06-13,Screen failed,,Exclusion,E-07 eGFR below 25
+DE-103-029,DE-103,Germany,2026-06-13,Randomized,2026-07-12,,
+HU-102-013,HU-102,Hungary,2026-06-13,Randomized,2026-07-01,,
+KR-101-013,KR-101,South Korea,2026-06-13,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+KR-103-019,KR-103,South Korea,2026-06-13,Randomized,2026-07-07,,
+PL-102-030,PL-102,Poland,2026-06-13,Randomized,2026-07-09,,
+PL-106-052,PL-106,Poland,2026-06-13,Randomized,2026-07-04,,
+US-110-037,US-110,United States,2026-06-13,Randomized,2026-06-27,,
+BR-102-014,BR-102,Brazil,2026-06-14,Randomized,2026-07-14,,
+BR-103-028,BR-103,Brazil,2026-06-14,Randomized,2026-07-01,,
+ES-101-032,ES-101,Spain,2026-06-14,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+KR-102-022,KR-102,South Korea,2026-06-14,Randomized,2026-07-15,,
+PL-105-060,PL-105,Poland,2026-06-14,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-104-080,US-104,United States,2026-06-14,Randomized,2026-07-10,,
+US-108-063,US-108,United States,2026-06-14,Randomized,2026-07-13,,
+BR-104-035,BR-104,Brazil,2026-06-15,Randomized,2026-07-06,,
+HU-101-020,HU-101,Hungary,2026-06-15,Randomized,2026-07-05,,
+PL-101-068,PL-101,Poland,2026-06-15,Randomized,2026-07-18,,
+BR-102-015,BR-102,Brazil,2026-06-16,Randomized,2026-07-21,,
+KR-102-023,KR-102,South Korea,2026-06-16,Randomized,2026-07-01,,
+PL-102-032,PL-102,Poland,2026-06-16,Randomized,2026-07-04,,
+US-109-053,US-109,United States,2026-06-16,Randomized,2026-07-13,,
+BR-104-040,BR-104,Brazil,2026-06-17,Screen failed,,Other,O-02 Screening window expired
+HU-101-023,HU-101,Hungary,2026-06-17,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+KR-104-030,KR-104,South Korea,2026-06-17,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+US-102-061,US-102,United States,2026-06-18,Randomized,2026-07-08,,
+US-104-082,US-104,United States,2026-06-18,Withdrawn,,Other,Consent withdrawn
+US-106-037,US-106,United States,2026-06-18,Randomized,2026-07-05,,
+ES-101-036,ES-101,Spain,2026-06-19,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+ES-105-021,ES-105,Spain,2026-06-19,Randomized,2026-07-06,,
+PL-104-070,PL-104,Poland,2026-06-19,Randomized,2026-07-20,,
+US-102-057,US-102,United States,2026-06-19,Withdrawn,,Other,Consent withdrawn
+DE-102-034,DE-102,Germany,2026-06-20,Randomized,2026-07-08,,
+ES-101-035,ES-101,Spain,2026-06-20,Randomized,2026-07-11,,
+ES-103-033,ES-103,Spain,2026-06-20,Randomized,2026-07-13,,
+ES-105-022,ES-105,Spain,2026-06-20,Randomized,2026-07-16,,
+PL-101-071,PL-101,Poland,2026-06-20,Randomized,2026-07-23,,
+DE-103-027,DE-103,Germany,2026-06-21,Randomized,2026-07-05,,
+DE-105-026,DE-105,Germany,2026-06-21,Screen failed,,Exclusion,E-11 CV event in past 6 months
+HU-103-020,HU-103,Hungary,2026-06-21,Withdrawn,,Other,Consent withdrawn
+PL-106-050,PL-106,Poland,2026-06-21,Screen failed,,Exclusion,E-07 eGFR below 25
+BR-104-038,BR-104,Brazil,2026-06-22,Randomized,2026-07-13,,
+DE-104-025,DE-104,Germany,2026-06-22,Randomized,2026-07-11,,
+HU-102-012,HU-102,Hungary,2026-06-22,Randomized,2026-07-11,,
+HU-104-029,HU-104,Hungary,2026-06-22,Randomized,2026-07-09,,
+KR-101-012,KR-101,South Korea,2026-06-22,Randomized,2026-07-27,,
+KR-104-029,KR-104,South Korea,2026-06-22,Randomized,2026-07-09,,
+DE-103-028,DE-103,Germany,2026-06-23,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+ES-102-030,ES-102,Spain,2026-06-23,Randomized,2026-07-08,,
+US-104-079,US-104,United States,2026-06-23,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-105-021,US-105,United States,2026-06-23,Randomized,2026-07-20,,
+BR-101-020,BR-101,Brazil,2026-06-24,Randomized,2026-07-18,,
+PL-101-073,PL-101,Poland,2026-06-24,Randomized,2026-07-25,,
+PL-105-059,PL-105,Poland,2026-06-24,Randomized,2026-07-12,,
+PL-106-049,PL-106,Poland,2026-06-24,Screen failed,,Other,O-02 Screening window expired
+US-104-083,US-104,United States,2026-06-24,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-107-036,US-107,United States,2026-06-24,Screen failed,,Exclusion,E-07 eGFR below 25
+ES-101-033,ES-101,Spain,2026-06-25,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+HU-104-031,HU-104,Hungary,2026-06-25,Randomized,2026-07-12,,
+PL-105-061,PL-105,Poland,2026-06-25,Randomized,2026-07-20,,
+US-102-058,US-102,United States,2026-06-25,Randomized,2026-07-28,,
+US-103-040,US-103,United States,2026-06-25,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+BR-101-023,BR-101,Brazil,2026-06-26,Randomized,2026-07-29,,
+DE-101-048,DE-101,Germany,2026-06-26,Randomized,2026-07-26,,
+HU-104-026,HU-104,Hungary,2026-06-26,Randomized,2026-07-24,,
+US-104-077,US-104,United States,2026-06-26,Randomized,2026-07-28,,
+US-110-036,US-110,United States,2026-06-26,Screen failed,,Exclusion,E-07 eGFR below 25
+BR-101-021,BR-101,Brazil,2026-06-27,Withdrawn,,Other,Consent withdrawn
+BR-104-036,BR-104,Brazil,2026-06-27,Randomized,2026-07-21,,
+HU-103-021,HU-103,Hungary,2026-06-27,Randomized,2026-07-28,,
+DE-101-047,DE-101,Germany,2026-06-28,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+PL-104-073,PL-104,Poland,2026-06-28,Randomized,2026-07-30,,
+US-109-052,US-109,United States,2026-06-28,Randomized,2026-07-26,,
+US-110-038,US-110,United States,2026-06-28,Randomized,2026-07-28,,
+BR-103-026,BR-103,Brazil,2026-06-29,Randomized,2026-07-26,,
+HU-104-030,HU-104,Hungary,2026-06-29,Randomized,2026-07-24,,
+US-101-034,US-101,United States,2026-06-29,Randomized,2026-07-26,,
+US-109-050,US-109,United States,2026-06-29,Screen failed,,Inclusion,I-02 Age outside 30-80
+DE-105-029,DE-105,Germany,2026-07-01,Randomized,2026-07-15,,
+KR-101-015,KR-101,South Korea,2026-07-01,Randomized,2026-07-17,,
+US-108-066,US-108,United States,2026-07-01,Randomized,2026-07-21,,
+US-110-039,US-110,United States,2026-07-01,Screen failed,,Exclusion,E-11 CV event in past 6 months
+BR-102-018,BR-102,Brazil,2026-07-02,Randomized,2026-07-20,,
+US-102-064,US-102,United States,2026-07-02,Randomized,2026-08-04,,
+US-106-038,US-106,United States,2026-07-02,Randomized,2026-08-01,,
+US-109-055,US-109,United States,2026-07-02,Randomized,2026-07-28,,
+DE-103-032,DE-103,Germany,2026-07-03,Randomized,2026-07-21,,
+US-102-063,US-102,United States,2026-07-03,Randomized,2026-07-17,,
+DE-101-051,DE-101,Germany,2026-07-04,Randomized,2026-08-02,,
+DE-102-035,DE-102,Germany,2026-07-04,Randomized,2026-07-29,,
+DE-105-031,DE-105,Germany,2026-07-04,Randomized,2026-08-03,,
+ES-101-041,ES-101,Spain,2026-07-04,Randomized,2026-08-05,,
+HU-101-025,HU-101,Hungary,2026-07-04,Randomized,2026-08-06,,
+PL-105-062,PL-105,Poland,2026-07-04,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-101-035,US-101,United States,2026-07-04,Randomized,2026-07-23,,
+US-104-087,US-104,United States,2026-07-04,Randomized,2026-07-29,,
+ES-104-042,ES-104,Spain,2026-07-05,Randomized,2026-08-07,,
+HU-102-015,HU-102,Hungary,2026-07-05,Randomized,2026-08-05,,
+HU-104-034,HU-104,Hungary,2026-07-05,Randomized,2026-07-24,,
+BR-103-031,BR-103,Brazil,2026-07-06,Randomized,2026-07-30,,
+DE-101-054,DE-101,Germany,2026-07-06,Screen failed,,Exclusion,E-11 CV event in past 6 months
+US-108-065,US-108,United States,2026-07-06,Randomized,2026-07-29,,
+BR-104-043,BR-104,Brazil,2026-07-07,Randomized,2026-07-27,,
+ES-105-025,ES-105,Spain,2026-07-07,Randomized,2026-07-30,,
+HU-104-032,HU-104,Hungary,2026-07-07,Randomized,2026-08-06,,
+HU-104-035,HU-104,Hungary,2026-07-07,Randomized,2026-08-08,,
+PL-101-077,PL-101,Poland,2026-07-07,Randomized,2026-08-07,,
+US-101-036,US-101,United States,2026-07-07,Randomized,2026-07-23,,
+US-102-062,US-102,United States,2026-07-07,Randomized,2026-07-31,,
+US-106-039,US-106,United States,2026-07-07,Screen failed,,Exclusion,E-07 eGFR below 25
+BR-103-030,BR-103,Brazil,2026-07-08,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+ES-104-041,ES-104,Spain,2026-07-08,Withdrawn,,Other,Consent withdrawn
+HU-103-022,HU-103,Hungary,2026-07-08,Randomized,2026-08-07,,
+KR-102-024,KR-102,South Korea,2026-07-08,Randomized,2026-07-30,,
+PL-105-064,PL-105,Poland,2026-07-08,Randomized,2026-08-01,,
+BR-102-019,BR-102,Brazil,2026-07-09,Randomized,2026-07-24,,
+HU-103-023,HU-103,Hungary,2026-07-09,Randomized,2026-08-01,,
+PL-106-053,PL-106,Poland,2026-07-09,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+BR-101-025,BR-101,Brazil,2026-07-10,Randomized,2026-07-27,,
+ES-105-026,ES-105,Spain,2026-07-10,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+DE-101-055,DE-101,Germany,2026-07-11,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+HU-101-024,HU-101,Hungary,2026-07-11,Randomized,2026-08-02,,
+PL-104-075,PL-104,Poland,2026-07-11,Randomized,2026-08-15,,
+PL-105-063,PL-105,Poland,2026-07-11,Randomized,2026-08-07,,
+US-104-086,US-104,United States,2026-07-11,Withdrawn,,Other,Consent withdrawn
+US-110-040,US-110,United States,2026-07-11,Randomized,2026-08-08,,
+DE-105-028,DE-105,Germany,2026-07-12,Screen failed,,Exclusion,E-07 eGFR below 25
+ES-101-037,ES-101,Spain,2026-07-12,Randomized,2026-08-16,,
+KR-102-025,KR-102,South Korea,2026-07-12,Randomized,2026-08-04,,
+KR-102-027,KR-102,South Korea,2026-07-12,Randomized,2026-07-30,,
+ES-101-038,ES-101,Spain,2026-07-13,Randomized,2026-07-31,,
+US-109-058,US-109,United States,2026-07-13,Randomized,2026-08-06,,
+ES-102-031,ES-102,Spain,2026-07-14,Withdrawn,,Other,Consent withdrawn
+PL-101-074,PL-101,Poland,2026-07-14,Randomized,2026-08-13,,
+BR-102-020,BR-102,Brazil,2026-07-15,Randomized,2026-08-02,,
+ES-101-040,ES-101,Spain,2026-07-15,Randomized,2026-08-18,,
+PL-102-034,PL-102,Poland,2026-07-15,Randomized,2026-08-09,,
+US-104-088,US-104,United States,2026-07-15,Randomized,2026-07-30,,
+BR-101-024,BR-101,Brazil,2026-07-16,Randomized,2026-08-07,,
+BR-104-042,BR-104,Brazil,2026-07-16,Randomized,2026-08-18,,
+ES-104-043,ES-104,Spain,2026-07-16,Randomized,2026-08-14,,
+KR-103-020,KR-103,South Korea,2026-07-16,Randomized,2026-07-30,,
+KR-104-032,KR-104,South Korea,2026-07-16,Randomized,2026-08-12,,
+PL-105-065,PL-105,Poland,2026-07-16,Randomized,2026-08-15,,
+US-105-023,US-105,United States,2026-07-16,Randomized,2026-08-08,,
+ES-102-033,ES-102,Spain,2026-07-17,Randomized,2026-08-02,,
+KR-104-033,KR-104,South Korea,2026-07-17,Randomized,2026-08-15,,
+US-109-057,US-109,United States,2026-07-17,Randomized,2026-08-20,,
+DE-102-036,DE-102,Germany,2026-07-18,Randomized,2026-08-10,,
+PL-103-033,PL-103,Poland,2026-07-18,Randomized,2026-08-14,,
+BR-102-017,BR-102,Brazil,2026-07-19,Randomized,2026-08-07,,
+PL-101-076,PL-101,Poland,2026-07-19,Randomized,2026-08-13,,
+PL-101-079,PL-101,Poland,2026-07-19,Randomized,2026-08-19,,
+US-104-085,US-104,United States,2026-07-19,Withdrawn,,Other,Consent withdrawn
+DE-101-052,DE-101,Germany,2026-07-20,Randomized,2026-08-16,,
+PL-106-056,PL-106,Poland,2026-07-20,Screen failed,,Exclusion,E-07 eGFR below 25
+US-109-056,US-109,United States,2026-07-20,Screen failed,,Exclusion,E-07 eGFR below 25
+PL-104-076,PL-104,Poland,2026-07-21,Randomized,2026-08-10,,
+US-107-037,US-107,United States,2026-07-21,Randomized,2026-08-15,,
+US-110-041,US-110,United States,2026-07-21,Screen failed,,Exclusion,E-07 eGFR below 25
+PL-101-075,PL-101,Poland,2026-07-22,Screen failed,,Exclusion,E-07 eGFR below 25
+PL-103-034,PL-103,Poland,2026-07-22,Randomized,2026-08-26,,
+US-104-084,US-104,United States,2026-07-22,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-108-064,US-108,United States,2026-07-22,Randomized,2026-08-05,,
+DE-102-037,DE-102,Germany,2026-07-23,Screen failed,,Exclusion,E-07 eGFR below 25
+DE-103-031,DE-103,Germany,2026-07-23,Randomized,2026-08-10,,
+US-103-042,US-103,United States,2026-07-23,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+BR-104-041,BR-104,Brazil,2026-07-24,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+DE-105-030,DE-105,Germany,2026-07-24,Randomized,2026-08-09,,
+US-103-041,US-103,United States,2026-07-24,Randomized,2026-08-16,,
+US-105-022,US-105,United States,2026-07-24,Randomized,2026-08-26,,
+HU-104-033,HU-104,Hungary,2026-07-25,Randomized,2026-08-24,,
+PL-101-078,PL-101,Poland,2026-07-25,Screen failed,,Exclusion,E-07 eGFR below 25
+BR-103-029,BR-103,Brazil,2026-07-26,Randomized,2026-08-22,,
+DE-101-053,DE-101,Germany,2026-07-26,Screen failed,,Exclusion,E-11 CV event in past 6 months
+ES-105-024,ES-105,Spain,2026-07-26,Randomized,2026-08-12,,
+BR-103-032,BR-103,Brazil,2026-07-27,Screen failed,,Exclusion,E-07 eGFR below 25
+ES-101-039,ES-101,Spain,2026-07-27,Randomized,2026-08-26,,
+ES-102-032,ES-102,Spain,2026-07-27,Randomized,2026-08-14,,
+DE-102-038,DE-102,Germany,2026-07-28,Randomized,2026-08-11,,
+PL-106-054,PL-106,Poland,2026-07-28,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+BR-101-026,BR-101,Brazil,2026-07-29,Randomized,2026-08-26,,
+HU-102-014,HU-102,Hungary,2026-07-29,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+KR-102-026,KR-102,South Korea,2026-07-29,Randomized,2026-09-01,,
+US-103-043,US-103,United States,2026-07-29,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+BR-103-033,BR-103,Brazil,2026-07-30,Randomized,2026-08-13,,
+DE-103-030,DE-103,Germany,2026-07-30,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-106-055,PL-106,Poland,2026-07-30,Randomized,2026-08-31,,
+DE-105-033,DE-105,Germany,2026-08-01,Randomized,2026-09-03,,
+HU-103-025,HU-103,Hungary,2026-08-01,Screen failed,,Exclusion,E-11 CV event in past 6 months
+BR-102-021,BR-102,Brazil,2026-08-02,Randomized,2026-08-21,,
+DE-101-059,DE-101,Germany,2026-08-02,Randomized,2026-08-25,,
+HU-104-036,HU-104,Hungary,2026-08-02,Randomized,2026-09-05,,
+ES-101-045,ES-101,Spain,2026-08-03,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+ES-101-046,ES-101,Spain,2026-08-03,Randomized,2026-08-18,,
+PL-101-082,PL-101,Poland,2026-08-03,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+BR-104-046,BR-104,Brazil,2026-08-04,Randomized,2026-09-06,,
+DE-101-057,DE-101,Germany,2026-08-04,Withdrawn,,Other,Consent withdrawn
+DE-101-060,DE-101,Germany,2026-08-04,Randomized,2026-08-18,,
+ES-102-034,ES-102,Spain,2026-08-04,Randomized,2026-08-25,,
+US-108-068,US-108,United States,2026-08-04,Randomized,2026-09-07,,
+US-106-042,US-106,United States,2026-08-05,Randomized,2026-08-29,,
+DE-102-039,DE-102,Germany,2026-08-06,Randomized,2026-09-03,,
+US-106-040,US-106,United States,2026-08-06,Randomized,2026-08-22,,
+HU-101-029,HU-101,Hungary,2026-08-07,Randomized,2026-09-04,,
+KR-102-030,KR-102,South Korea,2026-08-07,Randomized,2026-08-28,,
+US-102-068,US-102,United States,2026-08-07,Randomized,2026-08-31,,
+DE-103-033,DE-103,Germany,2026-08-08,Randomized,2026-08-22,,
+HU-101-031,HU-101,Hungary,2026-08-08,Withdrawn,,Other,Consent withdrawn
+US-104-090,US-104,United States,2026-08-08,Randomized,2026-09-05,,
+DE-103-034,DE-103,Germany,2026-08-09,Randomized,2026-08-28,,
+ES-101-048,ES-101,Spain,2026-08-09,Randomized,2026-08-25,,
+HU-101-027,HU-101,Hungary,2026-08-09,Randomized,2026-09-12,,
+HU-101-030,HU-101,Hungary,2026-08-10,Screen failed,,Exclusion,E-07 eGFR below 25
+HU-102-019,HU-102,Hungary,2026-08-10,Randomized,2026-08-29,,
+ES-105-027,ES-105,Spain,2026-08-11,Randomized,2026-08-26,,
+HU-104-038,HU-104,Hungary,2026-08-11,Randomized,2026-09-08,,
+PL-102-035,PL-102,Poland,2026-08-11,Randomized,2026-08-27,,
+PL-106-060,PL-106,Poland,2026-08-11,Randomized,2026-09-03,,
+PL-102-036,PL-102,Poland,2026-08-12,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-102-066,US-102,United States,2026-08-12,Randomized,2026-09-15,,
+US-104-089,US-104,United States,2026-08-12,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+DE-101-056,DE-101,Germany,2026-08-13,Randomized,2026-09-07,,
+DE-102-040,DE-102,Germany,2026-08-13,Withdrawn,,Other,Consent withdrawn
+ES-102-035,ES-102,Spain,2026-08-13,Randomized,2026-09-17,,
+HU-102-017,HU-102,Hungary,2026-08-13,Randomized,2026-08-27,,
+PL-104-080,PL-104,Poland,2026-08-13,Randomized,2026-09-11,,
+PL-105-068,PL-105,Poland,2026-08-13,Randomized,2026-09-10,,
+PL-105-069,PL-105,Poland,2026-08-13,Randomized,2026-09-11,,
+PL-105-070,PL-105,Poland,2026-08-13,Randomized,2026-09-09,,
+BR-103-034,BR-103,Brazil,2026-08-14,Withdrawn,,Other,Consent withdrawn
+PL-103-035,PL-103,Poland,2026-08-14,Randomized,2026-09-01,,
+PL-105-066,PL-105,Poland,2026-08-14,Randomized,2026-09-09,,
+US-106-043,US-106,United States,2026-08-14,Randomized,2026-08-30,,
+US-109-061,US-109,United States,2026-08-14,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+ES-101-043,ES-101,Spain,2026-08-15,Randomized,2026-09-09,,
+ES-104-045,ES-104,Spain,2026-08-15,Randomized,2026-09-15,,
+PL-104-077,PL-104,Poland,2026-08-15,Randomized,2026-09-12,,
+US-110-042,US-110,United States,2026-08-15,Randomized,2026-09-05,,
+ES-104-048,ES-104,Spain,2026-08-16,Randomized,2026-09-13,,
+PL-104-079,PL-104,Poland,2026-08-16,Randomized,2026-09-15,,
+BR-101-028,BR-101,Brazil,2026-08-17,Randomized,2026-09-09,,
+HU-101-028,HU-101,Hungary,2026-08-17,Screen failed,,Exclusion,E-07 eGFR below 25
+HU-102-016,HU-102,Hungary,2026-08-17,Randomized,2026-09-18,,
+HU-104-040,HU-104,Hungary,2026-08-17,Randomized,2026-08-31,,
+US-102-065,US-102,United States,2026-08-17,Randomized,2026-09-05,,
+US-108-069,US-108,United States,2026-08-17,Randomized,2026-09-08,,
+DE-103-035,DE-103,Germany,2026-08-18,Randomized,2026-09-18,,
+ES-102-036,ES-102,Spain,2026-08-18,Randomized,2026-09-02,,
+PL-101-083,PL-101,Poland,2026-08-18,Randomized,2026-09-02,,
+US-102-067,US-102,United States,2026-08-18,Randomized,2026-09-14,,
+US-109-060,US-109,United States,2026-08-18,Randomized,2026-09-19,,
+DE-105-034,DE-105,Germany,2026-08-19,Randomized,2026-09-03,,
+PL-103-036,PL-103,Poland,2026-08-19,Randomized,2026-09-17,,
+ES-101-047,ES-101,Spain,2026-08-20,Randomized,2026-09-13,,
+ES-104-047,ES-104,Spain,2026-08-20,Randomized,2026-09-12,,
+HU-104-039,HU-104,Hungary,2026-08-20,Randomized,2026-09-22,,
+KR-102-028,KR-102,South Korea,2026-08-20,Randomized,2026-09-15,,
+PL-105-067,PL-105,Poland,2026-08-20,Randomized,2026-09-22,,
+PL-106-058,PL-106,Poland,2026-08-20,Withdrawn,,Other,Consent withdrawn
+US-108-067,US-108,United States,2026-08-20,Randomized,2026-09-24,,
+PL-101-081,PL-101,Poland,2026-08-21,Screen failed,,Exclusion,E-07 eGFR below 25
+US-109-059,US-109,United States,2026-08-21,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+KR-104-036,KR-104,South Korea,2026-08-22,Randomized,2026-09-19,,
+US-105-025,US-105,United States,2026-08-23,Randomized,2026-09-23,,
+BR-103-035,BR-103,Brazil,2026-08-24,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+HU-101-026,HU-101,Hungary,2026-08-24,Randomized,2026-09-07,,
+US-101-037,US-101,United States,2026-08-24,Randomized,2026-09-24,,
+US-104-091,US-104,United States,2026-08-24,Randomized,2026-09-20,,
+DE-101-058,DE-101,Germany,2026-08-25,Randomized,2026-09-14,,
+ES-105-028,ES-105,Spain,2026-08-25,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+KR-104-035,KR-104,South Korea,2026-08-25,Randomized,2026-09-15,,
+PL-106-059,PL-106,Poland,2026-08-25,Randomized,2026-09-17,,
+US-104-093,US-104,United States,2026-08-25,Randomized,2026-09-21,,
+US-109-062,US-109,United States,2026-08-25,Randomized,2026-09-17,,
+BR-104-044,BR-104,Brazil,2026-08-26,Randomized,2026-09-19,,
+ES-101-042,ES-101,Spain,2026-08-26,Randomized,2026-09-28,,
+PL-106-057,PL-106,Poland,2026-08-26,Randomized,2026-09-26,,
+US-101-038,US-101,United States,2026-08-26,Randomized,2026-09-18,,
+US-104-092,US-104,United States,2026-08-26,Randomized,2026-09-28,,
+BR-101-027,BR-101,Brazil,2026-08-27,Randomized,2026-09-30,,
+ES-101-044,ES-101,Spain,2026-08-27,Randomized,2026-09-12,,
+KR-102-029,KR-102,South Korea,2026-08-27,Randomized,2026-09-18,,
+KR-104-034,KR-104,South Korea,2026-08-27,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+PL-101-080,PL-101,Poland,2026-08-27,Withdrawn,,Other,Consent withdrawn
+PL-104-078,PL-104,Poland,2026-08-27,Randomized,2026-09-24,,
+DE-101-061,DE-101,Germany,2026-08-28,Randomized,2026-09-22,,
+DE-102-041,DE-102,Germany,2026-08-28,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+DE-105-032,DE-105,Germany,2026-08-28,Randomized,2026-09-18,,
+HU-103-024,HU-103,Hungary,2026-08-28,Randomized,2026-09-29,,
+HU-104-037,HU-104,Hungary,2026-08-28,Randomized,2026-09-12,,
+US-107-038,US-107,United States,2026-08-28,Randomized,2026-09-27,,
+ES-104-044,ES-104,Spain,2026-08-29,Randomized,2026-09-28,,
+ES-104-046,ES-104,Spain,2026-08-29,Randomized,2026-09-20,,
+US-101-039,US-101,United States,2026-08-29,Randomized,2026-09-21,,
+BR-104-045,BR-104,Brazil,2026-08-30,Randomized,2026-09-21,,
+ES-105-029,ES-105,Spain,2026-08-30,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+HU-102-018,HU-102,Hungary,2026-08-30,Randomized,2026-09-14,,
+US-105-024,US-105,United States,2026-08-30,Randomized,2026-09-24,,
+US-106-041,US-106,United States,2026-08-30,Randomized,2026-09-26,,
+PL-104-082,PL-104,Poland,2026-09-01,In screening,,,
+BR-101-030,BR-101,Brazil,2026-09-02,Screen failed,,Other,O-02 Screening window expired
+DE-102-044,DE-102,Germany,2026-09-02,Randomized,2026-09-22,,
+DE-102-045,DE-102,Germany,2026-09-02,Randomized,2026-09-30,,
+HU-101-034,HU-101,Hungary,2026-09-02,Randomized,2026-09-21,,
+PL-106-064,PL-106,Poland,2026-09-02,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+BR-101-031,BR-101,Brazil,2026-09-03,In screening,,,
+HU-103-026,HU-103,Hungary,2026-09-03,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+KR-104-038,KR-104,South Korea,2026-09-03,In screening,,,
+US-108-071,US-108,United States,2026-09-03,Randomized,2026-09-20,,
+US-110-044,US-110,United States,2026-09-03,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+BR-103-038,BR-103,Brazil,2026-09-05,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+ES-105-032,ES-105,Spain,2026-09-05,In screening,,,
+PL-102-037,PL-102,Poland,2026-09-05,In screening,,,
+US-104-097,US-104,United States,2026-09-05,In screening,,,
+US-109-065,US-109,United States,2026-09-05,In screening,,,
+DE-101-063,DE-101,Germany,2026-09-06,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+ES-105-030,ES-105,Spain,2026-09-07,Randomized,2026-09-30,,
+US-102-070,US-102,United States,2026-09-07,Randomized,2026-09-29,,
+US-102-071,US-102,United States,2026-09-08,In screening,,,
+ES-101-051,ES-101,Spain,2026-09-09,Randomized,2026-09-28,,
+ES-101-054,ES-101,Spain,2026-09-09,Randomized,2026-09-26,,
+PL-106-063,PL-106,Poland,2026-09-09,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-106-045,US-106,United States,2026-09-09,In screening,,,
+BR-104-051,BR-104,Brazil,2026-09-10,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+PL-105-076,PL-105,Poland,2026-09-10,In screening,,,
+US-109-063,US-109,United States,2026-09-10,In screening,,,
+PL-105-073,PL-105,Poland,2026-09-11,Randomized,2026-09-29,,
+PL-106-062,PL-106,Poland,2026-09-11,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+BR-103-036,BR-103,Brazil,2026-09-12,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+BR-104-047,BR-104,Brazil,2026-09-12,In screening,,,
+ES-101-050,ES-101,Spain,2026-09-12,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+HU-101-033,HU-101,Hungary,2026-09-12,Randomized,2026-09-28,,
+HU-103-027,HU-103,Hungary,2026-09-12,Randomized,2026-09-28,,
+DE-105-035,DE-105,Germany,2026-09-13,Randomized,2026-09-30,,
+HU-101-036,HU-101,Hungary,2026-09-13,In screening,,,
+HU-102-021,HU-102,Hungary,2026-09-13,Withdrawn,,Other,Consent withdrawn
+KR-104-037,KR-104,South Korea,2026-09-13,In screening,,,
+US-104-098,US-104,United States,2026-09-13,In screening,,,
+BR-104-048,BR-104,Brazil,2026-09-14,In screening,,,
+ES-101-052,ES-101,Spain,2026-09-14,Screen failed,,Exclusion,E-07 eGFR below 25
+PL-103-037,PL-103,Poland,2026-09-14,In screening,,,
+US-102-069,US-102,United States,2026-09-14,In screening,,,
+US-109-066,US-109,United States,2026-09-14,In screening,,,
+HU-102-023,HU-102,Hungary,2026-09-15,In screening,,,
+US-104-099,US-104,United States,2026-09-15,In screening,,,
+ES-104-050,ES-104,Spain,2026-09-16,Screen failed,,Other,O-02 Screening window expired
+PL-102-038,PL-102,Poland,2026-09-16,Screen failed,,Exclusion,E-07 eGFR below 25
+PL-105-071,PL-105,Poland,2026-09-16,Screen failed,,Exclusion,E-15 SGLT2 inhibitor in past 8 weeks
+US-107-039,US-107,United States,2026-09-16,In screening,,,
+US-108-072,US-108,United States,2026-09-16,Randomized,2026-09-30,,
+US-110-043,US-110,United States,2026-09-16,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-106-044,US-106,United States,2026-09-17,In screening,,,
+BR-101-029,BR-101,Brazil,2026-09-18,In screening,,,
+BR-101-032,BR-101,Brazil,2026-09-18,In screening,,,
+ES-105-031,ES-105,Spain,2026-09-18,In screening,,,
+PL-101-084,PL-101,Poland,2026-09-18,In screening,,,
+PL-104-084,PL-104,Poland,2026-09-18,In screening,,,
+US-107-040,US-107,United States,2026-09-18,Screen failed,,Exclusion,E-07 eGFR below 25
+HU-104-043,HU-104,Hungary,2026-09-19,In screening,,,
+KR-102-033,KR-102,South Korea,2026-09-19,In screening,,,
+PL-101-085,PL-101,Poland,2026-09-19,In screening,,,
+US-107-041,US-107,United States,2026-09-19,In screening,,,
+US-108-073,US-108,United States,2026-09-19,In screening,,,
+BR-101-033,BR-101,Brazil,2026-09-20,In screening,,,
+DE-101-065,DE-101,Germany,2026-09-20,Withdrawn,,Other,Consent withdrawn
+ES-101-049,ES-101,Spain,2026-09-20,In screening,,,
+ES-101-055,ES-101,Spain,2026-09-20,In screening,,,
+ES-104-049,ES-104,Spain,2026-09-20,In screening,,,
+HU-101-032,HU-101,Hungary,2026-09-20,In screening,,,
+KR-102-031,KR-102,South Korea,2026-09-20,In screening,,,
+PL-104-081,PL-104,Poland,2026-09-20,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+US-104-095,US-104,United States,2026-09-20,In screening,,,
+BR-103-037,BR-103,Brazil,2026-09-21,Screen failed,,Other,O-02 Screening window expired
+HU-103-028,HU-103,Hungary,2026-09-21,In screening,,,
+PL-104-083,PL-104,Poland,2026-09-21,In screening,,,
+PL-105-075,PL-105,Poland,2026-09-21,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+DE-102-042,DE-102,Germany,2026-09-22,In screening,,,
+PL-104-085,PL-104,Poland,2026-09-22,In screening,,,
+US-102-074,US-102,United States,2026-09-22,Screen failed,,Exclusion,E-11 CV event in past 6 months
+US-108-070,US-108,United States,2026-09-22,In screening,,,
+HU-104-044,HU-104,Hungary,2026-09-23,In screening,,,
+KR-102-032,KR-102,South Korea,2026-09-23,In screening,,,
+PL-103-039,PL-103,Poland,2026-09-23,Screen failed,,Exclusion,E-11 CV event in past 6 months
+PL-106-061,PL-106,Poland,2026-09-23,Screen failed,,Exclusion,E-07 eGFR below 25
+US-101-040,US-101,United States,2026-09-23,In screening,,,
+US-108-074,US-108,United States,2026-09-23,In screening,,,
+DE-105-036,DE-105,Germany,2026-09-24,In screening,,,
+ES-104-052,ES-104,Spain,2026-09-24,In screening,,,
+US-102-073,US-102,United States,2026-09-24,In screening,,,
+US-109-064,US-109,United States,2026-09-24,In screening,,,
+BR-104-049,BR-104,Brazil,2026-09-25,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+HU-104-041,HU-104,Hungary,2026-09-25,In screening,,,
+PL-105-072,PL-105,Poland,2026-09-25,In screening,,,
+DE-102-043,DE-102,Germany,2026-09-26,In screening,,,
+ES-101-053,ES-101,Spain,2026-09-26,In screening,,,
+BR-104-050,BR-104,Brazil,2026-09-27,In screening,,,
+DE-101-064,DE-101,Germany,2026-09-27,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+ES-104-051,ES-104,Spain,2026-09-27,Screen failed,,Exclusion,E-07 eGFR below 25
+KR-104-039,KR-104,South Korea,2026-09-27,In screening,,,
+US-104-096,US-104,United States,2026-09-27,In screening,,,
+DE-101-062,DE-101,Germany,2026-09-28,In screening,,,
+ES-102-037,ES-102,Spain,2026-09-28,In screening,,,
+HU-101-035,HU-101,Hungary,2026-09-28,In screening,,,
+HU-102-020,HU-102,Hungary,2026-09-28,In screening,,,
+HU-102-022,HU-102,Hungary,2026-09-28,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-105-074,PL-105,Poland,2026-09-28,In screening,,,
+US-102-072,US-102,United States,2026-09-28,Screen failed,,Exclusion,E-03 Uncontrolled blood pressure
+HU-104-042,HU-104,Hungary,2026-09-29,Screen failed,,Exclusion,E-11 CV event in past 6 months
+KR-104-040,KR-104,South Korea,2026-09-29,Screen failed,,Inclusion,I-04 HbA1c outside 7.0-10.5%
+PL-103-038,PL-103,Poland,2026-09-29,In screening,,,
+US-104-094,US-104,United States,2026-09-29,Screen failed,,Inclusion,I-06 UACR below 200 mg/g
+US-105-026,US-105,United States,2026-09-29,In screening,,,

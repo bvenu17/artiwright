@@ -1,0 +1,10 @@
+id: market-006
+title: Market sizing
+prompt: |
+  Build a 5 to 8 slide market-sizing deck for AI note-taking in clinics. TAM $6.8B, SAM $1.9B, SOM $140M by 2029.
+  Growth by year ($B, TAM): 2025 3.1, 2026 3.9, 2027 4.8, 2028 5.8, 2029 6.8. Segments of SAM: primary care 45%, specialists 35%, dental 20%.
+  Use native charts for the growth and the segments.
+expect:
+  slides: [5, 8]
+  nativeCharts: 2
+  facts: ["$6.8B", "$1.9B", "$140M", "2029"]

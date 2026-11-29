@@ -1,0 +1,34 @@
+[project]
+name = "business-review-app"
+version = "0.1.0"
+description = "A Google ADK agent team that answers questions from company data and makes PowerPoint decks and Excel workbooks with Artiwright."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+dependencies = [
+  "artiwright[adk]>=0.13.0",
+  "google-adk>=2.6.0,<3.0.0",
+  "duckdb>=1.1.0",
+  # The default model (openai/gpt-6.1-sol) and other providers go through LiteLLM.
+  "litellm>=1.84",
+  "python-dotenv>=1.0.0,<2.0.0",
+  "uvicorn[standard]>=0.30.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.3.5", "httpx>=0.28"]
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# ADK announces its experimental features on every run.
+filterwarnings = ["ignore::UserWarning"]
+
+[tool.ruff]
+line-length = 120

@@ -1,0 +1,27 @@
+{
+  "name": "@artiwright/engine",
+  "author": "Venugopal Balaji",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Artiwright OOXML engine (Open XML SDK compiled to WebAssembly)",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "wasm"
+  ],
+  "scripts": {
+    "build": "node ../../scripts/clean-dist.mjs && tsc -p tsconfig.build.json",
+    "build:wasm": "node scripts/build-wasm.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --testTimeout=60000 --passWithNoTests"
+  }
+}

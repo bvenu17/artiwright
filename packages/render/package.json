@@ -1,0 +1,30 @@
+{
+  "name": "@artiwright/render",
+  "author": "Venugopal Balaji",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Artiwright renderer: draws the document model with Canvas2D (skia-canvas in Node)",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "node ../../scripts/clean-dist.mjs && tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --testTimeout=60000"
+  },
+  "dependencies": {
+    "@bufbuild/protobuf": "^2.17.0",
+    "@artiwright/fonts": "workspace:*",
+    "@artiwright/formula": "workspace:*",
+    "@artiwright/model": "workspace:*",
+    "skia-canvas": "4.0.0"
+  }
+}

@@ -1,0 +1,47 @@
+id: fix-203
+kind: workbook
+title: Fix a model's total and change an assumption
+input:
+  file: plan.xlsx
+  build: |
+    const { Workbook } = lib;
+    const wb = Workbook.create();
+    const i = wb.sheets.add("Inputs");
+    i.range("A1").values = [["Assumption", "Value"], ["Starting revenue", 100000], ["Monthly growth", 0.08], ["Margin", 0.21]];
+    i.range("A1:B1").format({ bold: true, fill: "accent1", color: "white" });
+    i.range("B2").numberFormat = "currency0";
+    i.range("B3:B4").format({ numberFormat: "percent1", color: "blue-700", fill: "blue-50" });
+    i.setColumnWidth("A", 160).setColumnWidth("B", 110);
+    wb.names.add("Start", "Inputs!$B$2").add("Growth", "Inputs!$B$3").add("Margin", "Inputs!$B$4");
+    const m = wb.sheets.add("Model");
+    m.range("A1").values = [["Month", "Revenue", "Profit"]];
+    m.range("A2:A13").values = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"].map((x) => [x]);
+    m.range("B2").formula = "=Start";
+    m.range("B3:B13").formulas = "=B2*(1+Growth)";
+    m.range("C2:C13").formulas = "=B2*Margin";
+    m.range("A14").value = "Total";
+    // The mistake: December is left out of the revenue total.
+    m.range("B14").formula = "=SUM(B2:B12)";
+    m.range("C14").formula = "=SUM(C2:C13)";
+    m.range("A1:C1").format({ bold: true, fill: "accent1", color: "white" });
+    m.range("A14:C14").format({ bold: true, borderTop: "thin slate-400" });
+    m.range("B2:C14").numberFormat = "currency0";
+    m.setColumnWidth("A", 90).setColumnWidth("B:C", 120);
+    m.freeze(1);
+    return wb;
+prompt: |
+  The attached plan.xlsx has a mistake: the annual revenue total leaves out a month. Fix it, and
+  change the monthly growth assumption to 10%. Keep the layout, the formats and everything else
+  as it is.
+expect:
+  sheets: ["Inputs", "Model"]
+  values:
+    - { label: "annual revenue at 10% growth", equals: 2138428.38, tolerance: 1 }
+    - { label: "annual profit at 10% growth", equals: 449069.96, tolerance: 1 }
+  keepCells: ["Inputs!A1:A4", "Inputs!B2", "Model!A1:C1", "Model!A2:A13"]
+  formatted: 0.6
+reference:
+  artiwright: |
+    workbook.sheets.get("Model").range("B14").formula = "=SUM(B2:B13)";
+    workbook.sheets.get("Inputs").range("B3").value = 0.1;
+    return workbook.sheets.get("Model").range("B14:C14");

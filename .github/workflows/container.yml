@@ -1,0 +1,48 @@
+name: container
+
+# Builds the tarball, the Python wheel and both images, then smoke-tests the images. Nothing is
+# pushed: the release workflow pushes them. Runs on demand, and when the container or delivery code
+# changes.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "container/**"
+      - "python/**"
+      - "packages/mcp/**"
+      - "packages/artiwright/**"
+      - ".github/workflows/container.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          cache: pnpm
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: 10.0.x
+      - run: dotnet workload install wasm-tools
+      - uses: astral-sh/setup-uv@37802adc94f370d6bfd71619e3f0bf239e1f3b78 # v7.6.0
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: pnpm engine:wasm
+      - run: pnpm pack:local
+      - run: pnpm python:vendor
+      - run: cd python && uv build --wheel
+      - name: Build images (local only)
+        run: |
+          docker build -f container/Dockerfile --target mcp -t artiwright-mcp:dev .
+          docker build -f container/Dockerfile --target python -t artiwright-python:dev .
+      - name: Smoke-test images
+        run: sh container/smoke.sh

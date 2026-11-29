@@ -1,0 +1,501 @@
+syntax = "proto3";
+
+package artiwright.v1;
+
+import "artiwright/v1/chart.proto";
+import "artiwright/v1/common.proto";
+import "artiwright/v1/presentation.proto";
+
+option csharp_namespace = "Artiwright.Model.V1";
+
+// A workbook: sheets of cells, the styles they share, names, and drawings anchored to cells.
+// Addresses are A1 strings ("B2", "A1:C10"); row and column numbers are 0-based.
+message Workbook {
+  repeated Worksheet sheets = 1;
+  // Cell styles, referenced by index from cells, rows and columns. Index 0 is the default style.
+  repeated CellStyle styles = 2;
+  repeated DefinedName names = 3;
+  Theme theme = 4;
+  // Image bytes, deduplicated by content hash and referenced by pictures.
+  repeated ImageAsset images = 5;
+  // The sheet shown when the file opens (index into sheets).
+  uint32 active_sheet = 6;
+  Passthrough extra = 15;
+}
+
+message Worksheet {
+  string creation_id = 1;
+  // Up to 31 characters, unique in the workbook (Excel's rules).
+  string name = 2;
+  // Rows that have cells or their own height or style, in ascending order.
+  repeated CellRow rows = 3;
+  // Column widths and styles, as runs of columns, in ascending order.
+  repeated ColumnProps columns = 4;
+  // Merged ranges, e.g. "A1:D1".
+  repeated string merges = 5;
+  FreezePanes freeze = 6;
+  bool hide_grid_lines = 7;
+  Color tab_color = 8;
+  repeated SheetTable tables = 9;
+  repeated ConditionalFormat conditional_formats = 10;
+  repeated DataValidation validations = 11;
+  // Charts and pictures anchored to cells.
+  repeated Drawing drawings = 12;
+  // Default row height in points (0 = Excel's default, 15).
+  double default_row_height = 13;
+  // Default column width in characters, padding excluded (0 = Excel's default, 8.43).
+  double default_column_width = 14;
+  // "visible" (default), "hidden" or "veryHidden".
+  string state = 16;
+  // The selected cell when the sheet opens, e.g. "B2".
+  string active_cell = 17;
+  // Zoom percent (0 = 100).
+  uint32 zoom = 18;
+  // How the sheet prints. Print area and repeated titles are the defined names _xlnm.Print_Area
+  // and _xlnm.Print_Titles, as Excel keeps them.
+  PageSetup page_setup = 19;
+  // Protected sheet: locked cells can't be changed (unlocked cells stay editable).
+  SheetProtection protection = 20;
+  // Sparklines: small charts inside cells (Excel 2010's x14 extension), in groups that share a look.
+  repeated SparklineGroup sparkline_groups = 21;
+  // Pivot tables made on this sheet (pivots read from a file stay in the file as they are).
+  repeated PivotTable pivot_tables = 22;
+  // Opened workbooks: the pivot tables already in the file (kept as they are), by name and place.
+  repeated FilePivot file_pivots = 23;
+  Passthrough extra = 30;
+  // Opened workbooks: the part this sheet was read from, e.g. "/xl/worksheets/sheet1.xml".
+  string source = 31;
+}
+
+message CellRow {
+  uint32 index = 1;
+  // Cells in ascending column order.
+  repeated Cell cells = 2;
+  // Height in points; unset = the sheet's default.
+  optional double height = 3;
+  bool hidden = 4;
+  // Style for empty cells in the row; 0 = none.
+  uint32 style = 5;
+}
+
+message ColumnProps {
+  // First and last column of the run (0-based, inclusive).
+  uint32 first = 1;
+  uint32 last = 2;
+  // Width as Excel stores it: characters of the default font's widest digit, padding included
+  // (about px / 7 for an 11 pt font; Excel's default column is 8.43 characters, stored as 9.140625).
+  // Unset = the sheet's default.
+  optional double width = 3;
+  bool hidden = 4;
+  uint32 style = 5;
+}
+
+message Cell {
+  uint32 column = 1;
+  // The value, or for a formula cell its last computed (cached) value. No value = empty.
+  oneof value {
+    double number = 2;
+    string text = 3;
+    bool boolean = 4;
+    // An Excel error, e.g. "#DIV/0!", "#N/A".
+    string error = 5;
+  }
+  // Formula without the leading "=", in the form Excel stores ("_xlfn." prefixes included).
+  string formula = 6;
+  // Array formula or dynamic-array spill: the range the result fills, e.g. "C2:C10".
+  string array_range = 7;
+  // Index into Workbook.styles; 0 = default.
+  uint32 style = 8;
+  // A plain-text note shown on hover.
+  string note = 9;
+  // A link target: a URL, or "#Sheet2!A1" for a place in the workbook.
+  string hyperlink = 10;
+  // With array_range: a dynamic array (Excel 365 spills it) rather than a legacy {array formula}.
+  bool dynamic_array = 11;
+  // Opened workbooks: a cell sharing another cell's formula (Excel's shared formulas) names that
+  // cell, e.g. "B2"; its formula is that one with relative references moved by the offset.
+  string shared_master = 12;
+  // The first result cell of a what-if data table (Excel's {=TABLE(row, column)}): the table's
+  // results and its input cells. The other result cells hold values; Excel recomputes them all.
+  DataTable data_table = 13;
+}
+
+message DataTable {
+  // The result cells, e.g. "B4:D8".
+  string range = 1;
+  // Two input cells (a row input and a column input).
+  bool two_dimensional = 2;
+  // One input cell whose values run across a row (rather than down a column).
+  bool row_input = 3;
+  // The input cell (the row input in a two-dimensional table) and the column input of a 2D table.
+  string input1 = 4;
+  string input2 = 5;
+}
+
+message FreezePanes {
+  // Rows above and columns left of the split stay in place.
+  uint32 rows = 1;
+  uint32 columns = 2;
+}
+
+// ---------------------------------------------------------------- styles
+
+message CellStyle {
+  // Excel number format code, e.g. "#,##0.00", "0%", "yyyy-mm-dd"; empty = "General".
+  string number_format = 1;
+  CellFont font = 2;
+  CellFill fill = 3;
+  StyleBorders borders = 4;
+  CellAlignment alignment = 5;
+  // Protection (applies when the sheet is protected). Excel's default is locked.
+  optional bool locked = 6;
+  bool hidden_formula = 7;
+}
+
+message CellFont {
+  // Empty = the theme's body font.
+  string name = 1;
+  // Size in points; unset = 11.
+  optional double size = 2;
+  bool bold = 3;
+  bool italic = 4;
+  // "single", "double", "singleAccounting", "doubleAccounting"; empty = none.
+  string underline = 5;
+  bool strike = 6;
+  Color color = 7;
+  // "superscript" or "subscript"; empty = baseline.
+  string vertical_align = 8;
+}
+
+message CellFill {
+  // ST_PatternType: "solid", "gray125", "lightGray", "darkHorizontal", …; empty = no fill.
+  string pattern = 1;
+  // The pattern's color (the fill color for "solid").
+  Color foreground = 2;
+  Color background = 3;
+  // A gradient fill instead of a pattern.
+  CellGradient gradient = 4;
+}
+
+message CellGradient {
+  // Linear gradient angle in degrees (0 = left to right, 90 = top to bottom).
+  double angle = 1;
+  repeated CellGradientStop stops = 2;
+}
+
+message CellGradientStop {
+  // Position from 0 to 1.
+  double position = 1;
+  Color color = 2;
+}
+
+message BorderEdge {
+  // ST_BorderStyle: "thin", "medium", "thick", "dashed", "dotted", "double", "hair", "mediumDashed",
+  // "dashDot", "mediumDashDot", "dashDotDot", "mediumDashDotDot", "slantDashDot"; empty = none.
+  string style = 1;
+  Color color = 2;
+}
+
+message StyleBorders {
+  BorderEdge left = 1;
+  BorderEdge right = 2;
+  BorderEdge top = 3;
+  BorderEdge bottom = 4;
+  BorderEdge diagonal = 5;
+  bool diagonal_up = 6;
+  bool diagonal_down = 7;
+}
+
+message CellAlignment {
+  // "left", "center", "right", "fill", "justify", "centerContinuous", "distributed"; empty = general.
+  string horizontal = 1;
+  // "top", "center", "bottom", "justify", "distributed"; empty = bottom.
+  string vertical = 2;
+  bool wrap = 3;
+  uint32 indent = 4;
+  // Text rotation in degrees (-90 to 90), or 255 for vertical stacked text.
+  int32 rotation = 5;
+  bool shrink_to_fit = 6;
+}
+
+// ---------------------------------------------------------------- names and tables
+
+message DefinedName {
+  string name = 1;
+  // What the name refers to, without "=": "Inputs!$B$2", "Model!$C$4:$C$20", "0.21", a LAMBDA.
+  string refers_to = 2;
+  // Index of the sheet the name belongs to; unset = workbook scope.
+  optional uint32 sheet = 3;
+  string comment = 4;
+  bool hidden = 5;
+}
+
+message SheetTable {
+  // Unique in the workbook, no spaces (used in structured references like Sales[Amount]).
+  string name = 1;
+  // The whole table including header and totals rows, e.g. "A1:D20".
+  string range = 2;
+  // A built-in style, e.g. "TableStyleMedium2"; empty = none.
+  string style = 3;
+  // Header row on (Excel's default); totals row off.
+  optional bool header_row = 4;
+  bool totals_row = 5;
+  repeated TableColumn columns = 6;
+  bool row_stripes = 7;
+  bool column_stripes = 8;
+  bool first_column = 9;
+  bool last_column = 10;
+  // Filter buttons on the header row (default on when there is a header row).
+  optional bool auto_filter = 11;
+}
+
+message TableColumn {
+  // The header text (must match the header cell).
+  string name = 1;
+  // Totals row: "sum", "average", "count", "countNums", "max", "min", "stdDev", "var", "custom".
+  string totals_function = 2;
+  // Totals row formula when totals_function is "custom", or a label for the totals row.
+  string totals_formula = 3;
+  string totals_label = 4;
+  // A calculated column's formula (the same in every row), without "=".
+  string formula = 5;
+}
+
+// ---------------------------------------------------------------- conditional formats
+
+message ConditionalFormat {
+  // Ranges the rules apply to, e.g. ["B2:B20", "D2:D20"].
+  repeated string ranges = 1;
+  repeated ConditionalRule rules = 2;
+}
+
+message ConditionalRule {
+  // ST_CfType: "cellIs", "expression", "colorScale", "dataBar", "iconSet", "top10", "aboveAverage",
+  // "containsText", "notContainsText", "beginsWith", "endsWith", "containsBlanks",
+  // "notContainsBlanks", "containsErrors", "notContainsErrors", "duplicateValues",
+  // "uniqueValues", "timePeriod".
+  string type = 1;
+  // cellIs: "lessThan", "between", "equal", "greaterThan", …
+  string operator = 2;
+  // Formulas without "=" (cellIs takes one or two; expression takes one).
+  repeated string formulas = 3;
+  // Lower numbers win; 0 = in order of appearance.
+  uint32 priority = 4;
+  bool stop_if_true = 5;
+  // The look applied when the rule matches (number format, font, fill, borders).
+  CellStyle format = 6;
+  ColorScale color_scale = 7;
+  DataBar data_bar = 8;
+  IconSet icon_set = 9;
+  // containsText, beginsWith, endsWith.
+  string text = 10;
+  // top10: how many, as a count or a percent; bottom instead of top.
+  uint32 rank = 11;
+  bool percent = 12;
+  bool bottom = 13;
+  // aboveAverage: below instead of above; include equal values; standard deviations.
+  bool below_average = 14;
+  bool equal_average = 15;
+  uint32 std_dev = 16;
+  // timePeriod: "today", "yesterday", "tomorrow", "last7Days", "thisWeek", "lastWeek", "nextWeek",
+  // "thisMonth", "lastMonth", "nextMonth".
+  string time_period = 17;
+}
+
+message ConditionalValue {
+  // "min", "max", "num", "percent", "percentile", "formula".
+  string type = 1;
+  string value = 2;
+}
+
+message ColorScale {
+  // Two or three points with a color each.
+  repeated ConditionalValue points = 1;
+  repeated Color colors = 2;
+}
+
+message DataBar {
+  ConditionalValue min = 1;
+  ConditionalValue max = 2;
+  Color color = 3;
+  // Gradient fill (Excel's default) or solid.
+  optional bool gradient = 4;
+  bool hide_value = 5;
+}
+
+message IconSet {
+  // ST_IconSetType, e.g. "3Arrows", "3TrafficLights1", "4Rating", "5Quarters".
+  string name = 1;
+  // Thresholds for the second and later icons.
+  repeated ConditionalValue points = 2;
+  bool reverse = 3;
+  bool hide_value = 4;
+}
+
+// ---------------------------------------------------------------- data validation
+
+message DataValidation {
+  repeated string ranges = 1;
+  // "list", "whole", "decimal", "date", "time", "textLength", "custom".
+  string type = 2;
+  // "between" (default), "notBetween", "equal", "notEqual", "greaterThan", "lessThan",
+  // "greaterThanOrEqual", "lessThanOrEqual".
+  string operator = 3;
+  // Without "=". A list is a range ("$F$2:$F$5") or a quoted, comma-separated list ("\"Low,High\"").
+  string formula1 = 4;
+  string formula2 = 5;
+  bool allow_blank = 6;
+  // Lists show an in-cell dropdown unless this is set.
+  bool hide_dropdown = 7;
+  string prompt_title = 8;
+  string prompt = 9;
+  // "stop" (default), "warning", "information".
+  string error_style = 10;
+  string error_title = 11;
+  string error = 12;
+}
+
+// ---------------------------------------------------------------- drawings
+
+// A cell position plus an offset inside it, in EMU.
+message CellAnchor {
+  uint32 row = 1;
+  uint32 column = 2;
+  int64 row_offset = 3;
+  int64 column_offset = 4;
+}
+
+// Where a chart series' data lives in the workbook: formulas without "=", e.g. "Model!$B$2:$B$13".
+message SeriesSource {
+  string name = 1;
+  string values = 2;
+  string x_values = 3;
+  string sizes = 4;
+}
+
+message Drawing {
+  string creation_id = 1;
+  string name = 2;
+  // Top-left and bottom-right corners; the drawing moves and resizes with these cells.
+  CellAnchor from = 3;
+  CellAnchor to = 4;
+  // Alternative text for accessibility.
+  string description = 5;
+  oneof kind {
+    // The chart's categories and values are the cached data; sources say which cells they came from.
+    Chart chart = 10;
+    Picture picture = 11;
+  }
+  // Chart only: the cells behind the categories and each series (in series order).
+  string categories_source = 12;
+  repeated SeriesSource series_sources = 13;
+}
+
+message PageSetup {
+  // "portrait" or "landscape"; empty = Excel's default (portrait).
+  string orientation = 1;
+  // ST_PaperSize: 1 = Letter, 5 = Legal, 8 = A3, 9 = A4; 0 = Excel's default.
+  uint32 paper_size = 2;
+  // Fit to this many pages wide and tall (0 = as many as needed); unset = no fitting.
+  optional uint32 fit_to_width = 3;
+  optional uint32 fit_to_height = 4;
+  // Print scale in percent (10–400); 0 = 100.
+  uint32 scale = 5;
+  // Margins in inches; unset = Excel's defaults.
+  PageMargins margins = 6;
+  bool print_grid_lines = 7;
+  bool print_headings = 8;
+  bool center_horizontally = 9;
+  bool center_vertically = 10;
+  // Header and footer with Excel's codes ("&C&P of &N", "&L&D").
+  string header = 11;
+  string footer = 12;
+}
+
+message PageMargins {
+  double left = 1;
+  double right = 2;
+  double top = 3;
+  double bottom = 4;
+  double header = 5;
+  double footer = 6;
+}
+
+message SheetProtection {
+  // Excel's 16-bit password hash in hex, e.g. "CE4B"; empty = no password.
+  string password_hash = 1;
+  // What users may still do on the protected sheet (Excel allows selecting cells by default).
+  bool format_cells = 2;
+  bool format_columns = 3;
+  bool format_rows = 4;
+  bool insert_rows = 5;
+  bool insert_columns = 6;
+  bool delete_rows = 7;
+  bool delete_columns = 8;
+  bool sort = 9;
+  bool auto_filter = 10;
+  bool no_select_locked = 11;
+  bool no_select_unlocked = 12;
+}
+
+// Sparklines that share a type and look (x14:sparklineGroup).
+message SparklineGroup {
+  // "line" (default), "column" or "stacked" (win/loss).
+  string type = 1;
+  Color color = 2;
+  Color negative_color = 3;
+  Color axis_color = 4;
+  Color markers_color = 5;
+  Color first_color = 6;
+  Color last_color = 7;
+  Color high_color = 8;
+  Color low_color = 9;
+  // Which points are highlighted.
+  bool markers = 10;
+  bool high = 11;
+  bool low = 12;
+  bool first = 13;
+  bool last = 14;
+  bool negative = 15;
+  // Line width in points (0 = Excel's default, 0.75).
+  double line_weight = 16;
+  // Empty cells: "gap" (default), "zero" or "span" (connect the line).
+  string empty_cells = 17;
+  // Draw the horizontal axis at zero.
+  bool show_axis = 18;
+  bool right_to_left = 19;
+  // Vertical scale: "individual" (default, each sparkline its own), "group" (shared) or "custom".
+  string min_axis = 20;
+  string max_axis = 21;
+  optional double min_value = 22;
+  optional double max_value = 23;
+  // Show hidden rows and columns' values.
+  bool show_hidden = 24;
+  repeated Sparkline sparklines = 25;
+}
+
+message Sparkline {
+  // The cell it is drawn in, e.g. "F2".
+  string location = 1;
+  // The values it shows, with the sheet: "Sales!B2:E2".
+  string data = 2;
+}
+
+// A pivot table: the SDK lays it out (its output is also in the sheet's cells) and builds the parts'
+// XML; the engine adds the parts, the cache id and the workbook's pivotCaches entry.
+message PivotTable {
+  string name = 1;
+  // Where the table sits, e.g. "F3:H10".
+  string location = 2;
+  // pivotTableDefinition; the engine fills the cacheId="{cacheId}" placeholder.
+  string table_xml = 3;
+  // pivotCacheDefinition; the engine fills r:id="{records}" with the records part.
+  string cache_xml = 4;
+  // pivotCacheRecords: the source rows as the cache keeps them.
+  string records_xml = 5;
+}
+
+message FilePivot {
+  string name = 1;
+  string location = 2;
+}

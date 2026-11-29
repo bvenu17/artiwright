@@ -1,0 +1,44 @@
+id: tracker-105
+kind: workbook
+title: Project task tracker
+prompt: |
+  Make an Excel task tracker on a sheet named "Tasks" with columns Task, Owner, Status, Due date.
+  Tasks: Define scope (Ana, Done, 2026-09-01); Draft plan (Ben, Done, 2026-09-08); Budget sign-off (Cara, In progress, 2026-09-15);
+  Vendor shortlist (Dev, Open, 2026-09-22); Kickoff deck (Ana, Done, 2026-09-10); Risk register (Ben, In progress, 2026-09-29);
+  Hiring plan (Cara, Open, 2026-10-06); Launch checklist (Dev, Open, 2026-10-13).
+  Status must be a dropdown limited to Open, In progress and Done. Highlight Done tasks with conditional formatting.
+  Add a small summary with formulas: the number of open tasks, in-progress tasks, done tasks and the share of tasks done.
+expect:
+  sheets: ["Tasks"]
+  values:
+    - { label: "open tasks", equals: 3 }
+    - { label: "done tasks", equals: 3 }
+    - { label: "in progress", equals: 2 }
+    - { label: "share done", equals: 0.375, tolerance: 0.001 }
+  validations: 1
+  conditionalFormats: 1
+reference:
+  artiwright: |
+    const s = workbook.sheets.get("Sheet1");
+    s.name = "Tasks";
+    const d = (t) => new Date(t);
+    s.range("A1").values = [
+      ["Task", "Owner", "Status", "Due date"],
+      ["Define scope", "Ana", "Done", d("2026-09-01")],
+      ["Draft plan", "Ben", "Done", d("2026-09-08")],
+      ["Budget sign-off", "Cara", "In progress", d("2026-09-15")],
+      ["Vendor shortlist", "Dev", "Open", d("2026-09-22")],
+      ["Kickoff deck", "Ana", "Done", d("2026-09-10")],
+      ["Risk register", "Ben", "In progress", d("2026-09-29")],
+      ["Hiring plan", "Cara", "Open", d("2026-10-06")],
+      ["Launch checklist", "Dev", "Open", d("2026-10-13")],
+    ];
+    s.validations.add("C2:C50", { type: "list", values: ["Open", "In progress", "Done"], error: "Pick Open, In progress or Done." });
+    s.conditionalFormats.add("A2:D9", { type: "expression", formula: '=$C2="Done"', format: { color: "green-800", fill: "green-50" } });
+    s.range("A1:D1").format({ bold: true, fill: "slate-100", borderBottom: "medium" });
+    s.range("F1").values = [["Summary", ""], ["Open", '=COUNTIF(C2:C50,"Open")'], ["In progress", '=COUNTIF(C2:C50,"In progress")'], ["Done", '=COUNTIF(C2:C50,"Done")'], ["Share done", "=G4/COUNTA(A2:A50)"]];
+    s.range("G5").numberFormat = "percent1";
+    s.range("F1").format({ bold: true });
+    s.setColumnWidth("A", 140).setColumnWidth("B:C", 90).setColumnWidth("D", 100).setColumnWidth("F", 100);
+    s.freeze(1);
+    return s.range("F2:G5");

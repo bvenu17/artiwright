@@ -1,0 +1,10 @@
+id: compare-004
+title: Vendor comparison
+prompt: |
+  Create a 5 to 8 slide recommendation comparing three CRM vendors for a 60-person sales team.
+  Northstar: $95/seat/month, strong forecasting, weak email integration. Pipewise: $65/seat/month, good integrations, limited reporting.
+  Funnelcraft: $120/seat/month, best reporting, 9-month implementation. Recommend Pipewise and explain why, with a comparison table and the annual cost for 60 seats.
+expect:
+  slides: [5, 8]
+  nativeTables: 1
+  facts: ["Pipewise", "Northstar", "Funnelcraft", "$46,800"]

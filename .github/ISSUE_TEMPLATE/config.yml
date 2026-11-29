@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://artiwright.com/docs/
+    about: Setup, guides and the API reference.
+  - name: Report a security problem
+    url: https://github.com/bvenu17/artiwright/security/advisories/new
+    about: Privately, please. Don't open a public issue.

@@ -1,0 +1,33 @@
+id: support-014
+title: Support performance review
+prompt: |
+  Make a 5 to 8 slide support performance review for the head of customer experience.
+  Tickets per month (April to September 2026): 1,840, 1,920, 2,110, 2,050, 2,300, 2,410.
+  Customer satisfaction (CSAT) in the same months: 88%, 89%, 87%, 90%, 91%, 91%.
+  Show tickets and CSAT together in one native combo chart: tickets as columns, CSAT as a line on a secondary axis.
+  First-response times in hours for a sample of 30 tickets:
+  0.5, 0.8, 1.1, 1.4, 1.9, 2.2, 2.5, 2.8, 3.0, 3.3, 3.5, 3.7, 3.9, 4.0, 4.1, 4.3, 4.6, 4.9, 5.2, 5.6, 6.0, 6.5, 7.1, 7.8, 8.4, 9.2, 10.5, 12.0, 14.5, 18.0.
+  Show their spread as a native histogram chart. The median is 4.2 hours; the goal is under 4 hours.
+  Recommend adding weekend cover and a triage bot for password resets.
+expect:
+  slides: [5, 8]
+  nativeCharts: 2
+  chartKinds: [combo, histogram]
+  facts: ["2,410", "91%", "4.2 hours", "weekend"]
+reference:
+  artiwright: |
+    const add = (tree) => compose(deck.slides.add(), tree);
+    add(h(TitleSlide, { eyebrow: "Customer experience", title: "Support: more tickets, happier customers", subtitle: "April to September 2026" }));
+    add(h(ChartTakeaway, { title: "Volume rose 31% while CSAT climbed to 91%", chart: { type: "column",
+      categories: ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+      series: [{ name: "Tickets", values: [1840, 1920, 2110, 2050, 2300, 2410] },
+        { name: "CSAT", values: [0.88, 0.89, 0.87, 0.90, 0.91, 0.91], type: "line", axis: "secondary", format: "0%" }],
+      axes: { y2: { min: 0.8, max: 0.95, format: "0%" } } },
+      takeaways: ["2,410 tickets in September", "CSAT at 91%"] }));
+    add(h(ChartTakeaway, { title: "Half of first responses take over 4.2 hours", chart: { type: "histogram",
+      series: [{ name: "First response (hours)", values: [0.5, 0.8, 1.1, 1.4, 1.9, 2.2, 2.5, 2.8, 3.0, 3.3, 3.5, 3.7, 3.9, 4.0, 4.1, 4.3, 4.6, 4.9, 5.2, 5.6, 6.0, 6.5, 7.1, 7.8, 8.4, 9.2, 10.5, 12.0, 14.5, 18.0] }],
+      bins: { width: 2 } },
+      takeaways: ["Median 4.2 hours", "Goal: under 4 hours", "A long tail past 10 hours"] }));
+    add(h(TitleBullets, { title: "Two moves to hit the goal", bullets: ["Add weekend cover", "A triage bot for password resets"] }));
+    add(h(Closing, { title: "Under 4 hours by Q1", subtitle: "Approve weekend cover today" }));
+    return deck.slides.items.length;

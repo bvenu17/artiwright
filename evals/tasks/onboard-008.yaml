@@ -1,0 +1,9 @@
+id: onboard-008
+title: Onboarding process
+prompt: |
+  Create a 4 to 6 slide onboarding guide for new support agents. Week 1: product training and shadowing. Week 2: handle chat under review.
+  Week 3: take phone queue with a buddy. Week 4: solo, with a quality check of 20 tickets. Tools: Zendesk, Slack, Loom.
+  Show the four weeks as a process.
+expect:
+  slides: [4, 6]
+  facts: ["Week 1", "Week 4", "Zendesk", "20 tickets"]

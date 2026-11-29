@@ -1,0 +1,298 @@
+syntax = "proto3";
+
+package artiwright.v1;
+
+import "artiwright/v1/common.proto";
+
+option csharp_namespace = "Artiwright.Model.V1";
+
+// Native Office charts (DrawingML charts, c:chartSpace). Shared by presentations and, later,
+// spreadsheets, so this file depends only on common.proto.
+
+enum ChartType {
+  CHART_TYPE_UNSPECIFIED = 0;
+  // Horizontal bars.
+  CHART_TYPE_BAR = 1;
+  // Vertical bars.
+  CHART_TYPE_COLUMN = 2;
+  CHART_TYPE_LINE = 3;
+  CHART_TYPE_AREA = 4;
+  CHART_TYPE_PIE = 5;
+  CHART_TYPE_DOUGHNUT = 6;
+  CHART_TYPE_SCATTER = 7;
+  CHART_TYPE_BUBBLE = 8;
+  CHART_TYPE_RADAR = 9;
+  // High-low-close, or open-high-low-close with four series.
+  CHART_TYPE_STOCK = 10;
+  // Office 2016 charts (chartex parts, cx:chartSpace), with a picture for older readers.
+  // Running total: each point rises or falls from the last; subtotals are full bars.
+  CHART_TYPE_WATERFALL = 11;
+  // Stages narrowing from the top, one bar per category.
+  CHART_TYPE_FUNNEL = 12;
+  // Nested rectangles sized by value, grouped by category path.
+  CHART_TYPE_TREEMAP = 13;
+  // Rings by category path, inner ring the top level.
+  CHART_TYPE_SUNBURST = 14;
+  // Counts of the values in bins.
+  CHART_TYPE_HISTOGRAM = 15;
+  // Categories sorted by value, with the cumulative share as a line.
+  CHART_TYPE_PARETO = 16;
+  // Quartiles, whiskers and outliers of each category's values.
+  CHART_TYPE_BOX_WHISKER = 17;
+  // A pie whose smallest slices are pulled out into a second pie (or a stacked bar).
+  CHART_TYPE_PIE_OF_PIE = 18;
+  CHART_TYPE_BAR_OF_PIE = 19;
+  // A grid of values (categories by series) as a 3D surface, or as a flat contour map.
+  CHART_TYPE_SURFACE = 20;
+  CHART_TYPE_CONTOUR = 21;
+}
+
+enum ChartGrouping {
+  CHART_GROUPING_UNSPECIFIED = 0;
+  // Bars side by side (bar and column charts).
+  CHART_GROUPING_CLUSTERED = 1;
+  CHART_GROUPING_STACKED = 2;
+  CHART_GROUPING_PERCENT_STACKED = 3;
+  // Series drawn independently (line and area charts).
+  CHART_GROUPING_STANDARD = 4;
+}
+
+// Text formatting inside a chart (titles, axis labels, legend, data labels).
+message ChartTextProps {
+  // Hundredths of a point.
+  optional int32 size = 1;
+  optional bool bold = 2;
+  optional bool italic = 3;
+  Color color = 4;
+  // Typeface, or "+mn-lt" / "+mj-lt" for the theme fonts.
+  string font = 5;
+}
+
+message ChartTitle {
+  string text = 1;
+  ChartTextProps props = 2;
+  // Draw over the plot area instead of taking space from it.
+  bool overlay = 3;
+}
+
+message DataLabels {
+  bool show_value = 1;
+  bool show_category = 2;
+  bool show_series = 3;
+  // Share of the whole (pie and doughnut charts).
+  bool show_percent = 4;
+  // ST_DLblPos: "ctr", "inEnd", "inBase", "outEnd", "l", "r", "t", "b", "bestFit". Empty = the type's default.
+  string position = 5;
+  // Excel number format, e.g. "0.0%", "$#,##0". Empty = the source data's format.
+  string number_format = 6;
+  ChartTextProps props = 7;
+  // Between the parts of a label (default ", "; pie charts often use a new line).
+  string separator = 8;
+  // Series labels: only these points (0-based) show one; the others' labels are deleted. Empty = every point.
+  repeated uint32 points = 9;
+  // Series labels: a position for some points (0-based) other than `position`, e.g. "b" under a line's dip.
+  map<uint32, string> point_positions = 10;
+}
+
+message ChartMarker {
+  // ST_MarkerStyle: "none", "circle", "square", "diamond", "triangle", "x", "star", "dash", "dot", "plus".
+  string symbol = 1;
+  // 2–72 points.
+  optional int32 size = 2;
+  Fill fill = 3;
+  Line line = 4;
+}
+
+message Trendline {
+  // ST_TrendlineType: "linear", "exp", "log", "poly", "movingAvg", "power".
+  string type = 1;
+  // Polynomial order (2–6).
+  optional int32 order = 2;
+  // Moving-average period.
+  optional int32 period = 3;
+  string name = 4;
+  Line line = 5;
+  bool display_equation = 6;
+  bool display_r_squared = 7;
+  // Extend the line by this many category or x units.
+  optional double forward = 8;
+  optional double backward = 9;
+}
+
+message ErrorBars {
+  // "x" or "y" (only scatter and bubble series have x error bars).
+  string direction = 1;
+  // ST_ErrBarType: "both", "plus", "minus".
+  string bar_type = 2;
+  // ST_ErrValType: "fixedVal", "percentage", "stdDev", "stdErr", "cust".
+  string value_type = 3;
+  double value = 4;
+  // Custom amounts per point (value_type "cust").
+  repeated double plus = 5;
+  repeated double minus = 6;
+  bool no_end_cap = 7;
+  Line line = 8;
+}
+
+// Formatting for one data point (a bar, slice or marker).
+message DataPointFormat {
+  uint32 index = 1;
+  Fill fill = 2;
+  Line line = 3;
+  // Pie slice offset, percent of the radius.
+  optional int32 explosion = 4;
+  ChartMarker marker = 5;
+}
+
+message ChartSeries {
+  string name = 1;
+  // Y values, one per category (or per x value for scatter and bubble). NaN is a blank point.
+  repeated double values = 2;
+  // X values (scatter and bubble).
+  repeated double x_values = 3;
+  // Bubble sizes (bubble).
+  repeated double sizes = 4;
+  Fill fill = 5;
+  Line line = 6;
+  ChartMarker marker = 7;
+  bool smooth = 8;
+  DataLabels labels = 9;
+  repeated DataPointFormat points = 10;
+  repeated Trendline trendlines = 11;
+  repeated ErrorBars error_bars = 12;
+  // Pie slice offset for every slice, percent of the radius.
+  optional int32 explosion = 13;
+  // Bars with negative values use a lighter fill.
+  bool invert_if_negative = 14;
+  // Excel number format of the values, e.g. "0%", "#,##0.0".
+  string number_format = 15;
+  // Combo charts: this series' own type (column, line or area) in a column, line or area chart.
+  // Unspecified = the chart's type.
+  ChartType type = 16;
+  // Plot against the secondary value axis (right side).
+  bool secondary_axis = 17;
+}
+
+message ChartAxis {
+  bool hidden = 1;
+  ChartTitle title = 2;
+  optional double min = 3;
+  optional double max = 4;
+  optional double major_unit = 5;
+  optional double minor_unit = 6;
+  // Excel number format of the tick labels; empty = the series' format.
+  string number_format = 7;
+  bool major_gridlines = 8;
+  bool minor_gridlines = 9;
+  // Categories right to left (or top to bottom), values top to bottom.
+  bool reverse = 10;
+  optional double log_base = 11;
+  ChartTextProps props = 12;
+  Line line = 13;
+  Line gridline = 14;
+  // ST_TickLblPos: "nextTo", "low", "high", "none".
+  string tick_label_position = 15;
+  // Where the other axis crosses this one (value axes).
+  optional double crosses_at = 16;
+  // ST_TickMark: "none", "out", "in", "cross".
+  string major_tick_mark = 17;
+  // Category axes: label every nth category, starting with the first (c:tickLblSkip). 0 = Office decides.
+  uint32 label_every = 18;
+}
+
+message ChartLegend {
+  bool hidden = 1;
+  // ST_LegendPos: "b", "t", "l", "r", "tr". Empty = bottom.
+  string position = 2;
+  bool overlay = 3;
+  ChartTextProps props = 4;
+}
+
+// A category's place in a hierarchy (treemap and sunburst), outermost level first.
+message ChartCategoryPath {
+  repeated string levels = 1;
+}
+
+message BoxWhiskerOptions {
+  // A line through the means of the categories.
+  bool mean_line = 1;
+  // An x at each category's mean (default on).
+  optional bool mean_markers = 2;
+  // Points beyond the whiskers (default on).
+  optional bool outliers = 3;
+  // Every value as a point.
+  bool inner_points = 4;
+  // "exclusive" (default) or "inclusive" median.
+  string quartile_method = 5;
+}
+
+// Pie-of-pie and bar-of-pie: which points go to the second plot.
+message PieSplit {
+  // "position" (the last n points), "value" (points below a value), "percent" (below a share of
+  // the whole) or "custom" (the points listed). Empty = Office's automatic split.
+  string by = 1;
+  double value = 2;
+  repeated uint32 points = 3;
+  // Size of the second plot, percent of the first (5–200, default 75).
+  optional int32 second_size = 4;
+}
+
+message Chart {
+  ChartType type = 1;
+  ChartGrouping grouping = 2;
+  // Category labels (not used by scatter and bubble charts).
+  repeated string categories = 3;
+  repeated ChartSeries series = 4;
+  // Unset = no title.
+  ChartTitle title = 5;
+  ChartLegend legend = 6;
+  // X axis: categories, or x values for scatter and bubble charts.
+  ChartAxis category_axis = 7;
+  ChartAxis value_axis = 8;
+  // Data labels for every series (a series' own labels win).
+  DataLabels labels = 9;
+  // Space between bar groups, percent of a bar's width (0–500).
+  optional int32 gap_width = 10;
+  // Bar overlap within a group, percent (-100–100).
+  optional int32 overlap = 11;
+  // Doughnut hole, percent of the diameter (10–90).
+  optional int32 hole_size = 12;
+  // Pie and doughnut rotation in degrees.
+  optional int32 first_slice_angle = 13;
+  // A different color for every point (pie charts, single-series bars).
+  bool vary_colors = 14;
+  // Radar: "marker", "filled" or "standard".
+  string radar_style = 15;
+  Fill background = 16;
+  Line border = 17;
+  Fill plot_background = 18;
+  // Default text for the whole chart.
+  ChartTextProps props = 19;
+  // How blank points draw: "gap", "zero" or "span".
+  string blanks_as = 20;
+  // Stock charts: up/down bars between open and close, and high-low lines.
+  bool up_down_bars = 21;
+  bool high_low_lines = 22;
+  // The right-hand value axis, used when a series has secondary_axis set.
+  ChartAxis secondary_value_axis = 23;
+  // Waterfall: indexes of the points drawn as totals (full bars from zero).
+  repeated uint32 subtotals = 24;
+  // Waterfall: lines joining the bars (default on).
+  optional bool connector_lines = 25;
+  // Treemap and sunburst: one path per point (instead of categories).
+  repeated ChartCategoryPath category_paths = 26;
+  // Treemap: parent labels "overlapping" (default), "banner" or "none".
+  string parent_labels = 27;
+  // Histogram and pareto of numbers: the number of bins, or their width (default: automatic).
+  optional uint32 bin_count = 28;
+  optional double bin_size = 29;
+  BoxWhiskerOptions box_whisker = 30;
+  // Office 2016 charts: a PNG of the chart, shown by readers that cannot draw it.
+  bytes fallback_png = 31;
+  // Column, bar, line, area and pie charts drawn in 3D (bar3DChart, …).
+  bool three_d = 32;
+  // Pie-of-pie and bar-of-pie.
+  PieSplit split = 33;
+  // Surface charts: lines only, no fill.
+  bool wireframe = 34;
+}

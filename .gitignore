@@ -1,0 +1,40 @@
+node_modules/
+dist/
+coverage/
+.turbo/
+*.tsbuildinfo
+.DS_Store
+# .NET
+bin/
+obj/
+*.user
+.vs/
+# generated code
+packages/model/src/gen/
+# local outputs
+out/
+*.local.*
+
+# built engine runtime (pnpm engine:wasm)
+packages/engine/wasm/
+
+# python
+python/.venv/
+python/src/artiwright/_vendor/*.tgz
+python/dist/
+__pycache__/
+.pytest_cache/
+
+# evals
+evals/results/
+
+# Claude Code session files and agent worktrees
+.claude/
+
+# files a test run can leave in a package folder
+packages/*/x.pptx
+packages/*/*.manifest.ndjson
+packages/*/.artiwright/
+# Copied by pnpm python:vendor for the wheel
+python/LICENSE
+python/NOTICE

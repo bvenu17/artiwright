@@ -1,0 +1,49 @@
+id: update-204
+kind: workbook
+title: Add a month to a sales tracker
+input:
+  file: tracker.xlsx
+  build: |
+    const { Workbook } = lib;
+    const wb = Workbook.create();
+    const s = wb.sheets.add("Sales");
+    s.range("A1").values = [
+      ["Month", "North", "South", "East", "West", "Total"],
+      ["Jan", 50000, 42000, 58000, 36000],
+      ["Feb", 51000, 43500, 57000, 37000],
+      ["Mar", 52500, 44000, 59500, 38500],
+      ["Apr", 53000, 45500, 60000, 38000],
+      ["May", 52000, 46000, 61000, 39500],
+      ["Jun", 55000, 47000, 60500, 40000],
+    ];
+    s.range("F2:F7").formulas = "=SUM(B2:E2)";
+    s.range("B2:F7").numberFormat = "currency0";
+    s.tables.add("A1:F7", { name: "Sales", style: "TableStyleMedium2" });
+    s.conditionalFormats.add("F2:F7", { type: "dataBar", color: "accent1" });
+    s.setColumnWidth("A", 80).setColumnWidth("B:F", 110);
+    const t = wb.sheets.add("Summary");
+    t.range("A1").values = [["Year to date", "=SUM(Sales[Total])"], ["North", "=SUM(Sales[North])"], ["South", "=SUM(Sales[South])"], ["East", "=SUM(Sales[East])"], ["West", "=SUM(Sales[West])"]];
+    t.range("B1:B5").numberFormat = "currency0";
+    t.range("A1:B1").format({ bold: true });
+    t.setColumnWidth("A", 120).setColumnWidth("B", 120);
+    return wb;
+prompt: |
+  Add July to the attached tracker.xlsx: North $56,000, South $47,500, East $61,200, West $39,800.
+  The Sales table and the Summary sheet must include July. Keep the existing formatting and rules.
+expect:
+  sheets: ["Sales", "Summary"]
+  values:
+    - { label: "July total", equals: 204500 }
+    - { label: "year to date with July", equals: 1371000 }
+    - { label: "North year to date", equals: 369500 }
+  tables: 1
+  conditionalFormats: 1
+  keepCells: ["Sales!A1:F7"]
+reference:
+  artiwright: |
+    const s = workbook.sheets.get("Sales");
+    s.range("A8").values = [["Jul", 56000, 47500, 61200, 39800]];
+    s.range("F8").formula = "=SUM(B8:E8)";
+    s.range("B8:F8").numberFormat = "currency0";
+    s.tables.resize("Sales", "A1:F8");
+    return workbook.sheets.get("Summary").range("B1:B2");

@@ -1,0 +1,198 @@
+syntax = "proto3";
+
+package artiwright.v1;
+
+option csharp_namespace = "Artiwright.Model.V1";
+
+// Rectangle in EMU (1 px = 9525 EMU).
+message Rect {
+  int64 x = 1;
+  int64 y = 2;
+  int64 width = 3;
+  int64 height = 4;
+}
+
+// Size in EMU.
+message Size {
+  int64 width = 1;
+  int64 height = 2;
+}
+
+// Theme color slots (ECMA-376 ST_SchemeColorVal subset).
+enum ThemeColor {
+  THEME_COLOR_UNSPECIFIED = 0;
+  THEME_COLOR_DK1 = 1;
+  THEME_COLOR_LT1 = 2;
+  THEME_COLOR_DK2 = 3;
+  THEME_COLOR_LT2 = 4;
+  THEME_COLOR_ACCENT1 = 5;
+  THEME_COLOR_ACCENT2 = 6;
+  THEME_COLOR_ACCENT3 = 7;
+  THEME_COLOR_ACCENT4 = 8;
+  THEME_COLOR_ACCENT5 = 9;
+  THEME_COLOR_ACCENT6 = 10;
+  THEME_COLOR_HLINK = 11;
+  THEME_COLOR_FOL_HLINK = 12;
+  THEME_COLOR_TX1 = 13;
+  THEME_COLOR_BG1 = 14;
+  THEME_COLOR_TX2 = 15;
+  THEME_COLOR_BG2 = 16;
+}
+
+message Color {
+  oneof value {
+    // Hex without '#', e.g. "2346C8".
+    string rgb = 1;
+    ThemeColor theme = 2;
+  }
+  // Opacity in 1/1000 percent (100000 = opaque).
+  optional int32 alpha = 3;
+  // Luminance modulation/offset in 1/1000 percent (lighten 20% = lum_mod 80000 + lum_off 20000).
+  optional int32 lum_mod = 4;
+  optional int32 lum_off = 5;
+  // More transforms, in 1/1000 percent, as found in imported files and themes. Applied in this
+  // order after the luminance ones: tint (toward white), shade (toward black), saturation, hue.
+  optional int32 tint = 6;
+  optional int32 shade = 7;
+  optional int32 sat_mod = 8;
+  optional int32 sat_off = 9;
+  // Hue offset in 1/60000 degree.
+  optional int32 hue_off = 10;
+  // Hue modulation in 1/1000 percent, applied before the offset.
+  optional int32 hue_mod = 11;
+}
+
+message NoFill {}
+
+message SolidFill {
+  Color color = 1;
+}
+
+message GradientStop {
+  // Position in 1/1000 percent (0..100000).
+  int32 position = 1;
+  Color color = 2;
+}
+
+// Linear gradient direction in 1/60000 degree, OOXML semantics (0 = left to right, 5400000 = top to bottom).
+message LinearShade {
+  int32 angle = 1;
+  bool scaled = 2;
+}
+
+enum PathShadeType {
+  PATH_SHADE_TYPE_UNSPECIFIED = 0;
+  PATH_SHADE_TYPE_CIRCLE = 1;
+  PATH_SHADE_TYPE_RECT = 2;
+  PATH_SHADE_TYPE_SHAPE = 3;
+}
+
+message PathShade {
+  PathShadeType type = 1;
+}
+
+message GradientFill {
+  repeated GradientStop stops = 1;
+  oneof shade {
+    LinearShade linear = 2;
+    PathShade path = 3;
+  }
+  bool rotate_with_shape = 4;
+}
+
+message PatternFill {
+  // ECMA-376 ST_PresetPatternVal, e.g. "diagCross", "pct20".
+  string preset = 1;
+  Color foreground = 2;
+  Color background = 3;
+}
+
+// Recolors an image between two colors by its brightness (a:duotone): dark parts take the first.
+message Duotone {
+  Color dark = 1;
+  Color light = 2;
+}
+
+// An image filling a shape or a background (a:blipFill outside pictures).
+message PictureFill {
+  // ImageAsset id.
+  string image_id = 1;
+  // Crop insets in 1/1000 percent of the image.
+  int32 crop_left = 2;
+  int32 crop_top = 3;
+  int32 crop_right = 4;
+  int32 crop_bottom = 5;
+  // Repeat the image at its own size instead of stretching it.
+  bool tile = 6;
+  // Opacity in 1/1000 percent (100000 = opaque).
+  optional int32 alpha = 7;
+  Duotone duotone = 8;
+  Luminance lum = 9;
+}
+
+message Fill {
+  oneof kind {
+    NoFill none = 1;
+    SolidFill solid = 2;
+    GradientFill gradient = 3;
+    PatternFill pattern = 4;
+    PictureFill picture = 5;
+    // The slide's background shows through the shape (p:sp useBgFill).
+    BackgroundFill background = 6;
+  }
+}
+
+message BackgroundFill {}
+
+// a:lum on an image: brightness and contrast, each in 1/1000 percent (-100000 to 100000).
+message Luminance {
+  int32 bright = 1;
+  int32 contrast = 2;
+}
+
+message LineEnd {
+  // ST_LineEndType: none, triangle, stealth, diamond, oval, arrow.
+  string type = 1;
+  // ST_LineEndWidth / ST_LineEndLength: sm, med, lg.
+  string width = 2;
+  string length = 3;
+}
+
+message Line {
+  // Width in EMU.
+  optional int64 width = 1;
+  Fill fill = 2;
+  // ST_PresetLineDashVal, e.g. "solid", "dash", "sysDot".
+  string dash = 3;
+  // ST_LineCap: flat, rnd, sq.
+  string cap = 4;
+  // "round", "bevel" or "miter".
+  string join = 5;
+  LineEnd head = 6;
+  LineEnd tail = 7;
+}
+
+message OuterShadow {
+  // Blur radius and distance in EMU; direction in 1/60000 degree (0 = right, 5400000 = down).
+  int64 blur = 1;
+  int64 distance = 2;
+  int32 direction = 3;
+  Color color = 4;
+}
+
+message Effects {
+  OuterShadow outer_shadow = 1;
+}
+
+// Rotation in 1/60000 degree (clockwise).
+message Transform {
+  int32 rotation = 1;
+  bool flip_h = 2;
+  bool flip_v = 3;
+}
+
+// Keeps OOXML that the model does not represent, so it can be re-emitted unchanged.
+message Passthrough {
+  string outer_xml = 1;
+  repeated string unknown_children = 2;
+}

@@ -1,0 +1,581 @@
+syntax = "proto3";
+
+package artiwright.v1;
+
+import "artiwright/v1/chart.proto";
+import "artiwright/v1/common.proto";
+
+option csharp_namespace = "Artiwright.Model.V1";
+
+message Presentation {
+  Size slide_size = 1;
+  repeated Slide slides = 2;
+  Theme theme = 3;
+  // Image bytes, deduplicated by content hash and referenced by pictures.
+  repeated ImageAsset images = 4;
+  // Slide master and its layouts. When empty, the engine writes a master with one blank layout.
+  Master master = 5;
+  repeated Layout layouts = 6;
+  // People who wrote comments (ppt/authors.xml).
+  repeated CommentAuthor authors = 7;
+  // Masters after the first, in files with more than one (imported decks); layouts name theirs.
+  repeated Master additional_masters = 8;
+  // Text defaults for objects that are not placeholders (presentation.xml defaultTextStyle), levels 1..9.
+  repeated LevelStyle default_text_style = 9;
+  // Fonts embedded in the file (presentation.xml embeddedFontLst), read for drawing previews.
+  repeated EmbeddedFont embedded_fonts = 10;
+  Passthrough extra = 15;
+}
+
+// A font embedded in a deck: the font data parts as stored (usually Embedded OpenType).
+message EmbeddedFont {
+  string typeface = 1;
+  bytes regular = 2;
+  bytes bold = 3;
+  bytes italic = 4;
+  bytes bold_italic = 5;
+}
+
+message Background {
+  Fill fill = 1;
+}
+
+// ---------------------------------------------------------------- masters, layouts, placeholders
+
+// ST_PlaceholderType.
+enum PlaceholderType {
+  PLACEHOLDER_TYPE_UNSPECIFIED = 0;
+  PLACEHOLDER_TYPE_TITLE = 1;
+  PLACEHOLDER_TYPE_CENTER_TITLE = 2;
+  PLACEHOLDER_TYPE_SUBTITLE = 3;
+  PLACEHOLDER_TYPE_BODY = 4;
+  // Generic content ("obj"): text, table, chart or picture.
+  PLACEHOLDER_TYPE_OBJECT = 5;
+  PLACEHOLDER_TYPE_PICTURE = 6;
+  PLACEHOLDER_TYPE_CHART = 7;
+  PLACEHOLDER_TYPE_TABLE = 8;
+  PLACEHOLDER_TYPE_DATE = 9;
+  PLACEHOLDER_TYPE_FOOTER = 10;
+  PLACEHOLDER_TYPE_SLIDE_NUMBER = 11;
+}
+
+enum PlaceholderSize {
+  PLACEHOLDER_SIZE_UNSPECIFIED = 0;
+  PLACEHOLDER_SIZE_FULL = 1;
+  PLACEHOLDER_SIZE_HALF = 2;
+  PLACEHOLDER_SIZE_QUARTER = 3;
+}
+
+message PlaceholderRef {
+  PlaceholderType type = 1;
+  uint32 index = 2;
+  PlaceholderSize size = 3;
+  // Vertical text orientation.
+  bool vertical = 4;
+}
+
+// Default text formatting for one outline level.
+message LevelStyle {
+  RunProps run = 1;
+  ParagraphProps paragraph = 2;
+  ParagraphAlign align = 3;
+}
+
+message MasterTextStyles {
+  LevelStyle title = 1;
+  // Body levels 1..9.
+  repeated LevelStyle body = 2;
+  LevelStyle other = 3;
+}
+
+// Which theme colors bg1, tx1, bg2 and tx2 stand for (p:clrMap), as theme slot names ("lt1", "dk1", …).
+// Empty fields keep the default mapping (bg1 = lt1, tx1 = dk1, bg2 = lt2, tx2 = dk2).
+message ColorMap {
+  string bg1 = 1;
+  string tx1 = 2;
+  string bg2 = 3;
+  string tx2 = 4;
+}
+
+message Master {
+  string creation_id = 1;
+  Background background = 2;
+  // Master placeholders and decorations (logos, rules) shown behind every slide.
+  repeated Element elements = 3;
+  MasterTextStyles text_styles = 4;
+  // Imported decks: the part this master was read from, e.g. "/ppt/slideMasters/slideMaster1.xml".
+  string source = 5;
+  ColorMap color_map = 6;
+  // Theme of this master when it differs from the presentation's (decks with several masters).
+  Theme theme = 7;
+}
+
+message Layout {
+  string creation_id = 1;
+  string name = 2;
+  // ST_SlideLayoutType, e.g. "title", "obj", "twoObj", "blank".
+  string type = 3;
+  repeated Element elements = 4;
+  Background background = 5;
+  // Imported decks: the part this layout was read from.
+  string source = 6;
+  // creation_id of the master this layout belongs to; empty = the first master.
+  string master_id = 7;
+  // The master's own objects (logos, rules) are not shown on slides with this layout.
+  bool hide_master_shapes = 8;
+  // Imported decks: a color map replacing the master's for this layout and its slides
+  // (p:clrMapOvr), e.g. the dark variants of a theme's layouts.
+  ColorMap color_map = 9;
+}
+
+message ImageAsset {
+  // Lowercase hex SHA-256 of the bytes.
+  string id = 1;
+  // image/png, image/jpeg, image/gif or image/svg+xml.
+  string content_type = 2;
+  bytes data = 3;
+  int32 pixel_width = 4;
+  int32 pixel_height = 5;
+}
+
+// ---------------------------------------------------------------- theme
+
+// Theme colors as 6-digit hex without '#'. Empty fields fall back to engine defaults.
+message ThemeColors {
+  string dk1 = 1;
+  string lt1 = 2;
+  string dk2 = 3;
+  string lt2 = 4;
+  string accent1 = 5;
+  string accent2 = 6;
+  string accent3 = 7;
+  string accent4 = 8;
+  string accent5 = 9;
+  string accent6 = 10;
+  string hlink = 11;
+  string fol_hlink = 12;
+}
+
+message ThemeFonts {
+  // Heading ("major") and body ("minor") fonts, per script.
+  string major_latin = 1;
+  string minor_latin = 2;
+  string major_east_asian = 3;
+  string minor_east_asian = 4;
+  string major_complex = 5;
+  string minor_complex = 6;
+}
+
+message Theme {
+  string name = 1;
+  ThemeColors colors = 2;
+  ThemeFonts fonts = 3;
+}
+
+// ---------------------------------------------------------------- slides and elements
+
+message Slide {
+  string creation_id = 1;
+  repeated Element elements = 2;
+  // creation_id of the layout; empty = the first layout.
+  string layout_id = 3;
+  Background background = 4;
+  // Speaker notes.
+  TextBody notes = 5;
+  // Modern (threaded) comments, in order.
+  repeated Comment comments = 6;
+  // Skipped in slide shows.
+  bool hidden = 7;
+  // The master's own objects are not shown on this slide.
+  bool hide_master_shapes = 8;
+  // Imported decks: a color map replacing the layout's for this slide (p:clrMapOvr).
+  ColorMap color_map = 17;
+  Passthrough extra = 15;
+  // Imported decks: the part this slide was read from, e.g. "/ppt/slides/slide3.xml". Two slides
+  // with the same source are the original and a duplicate of it.
+  string source = 16;
+}
+
+message Element {
+  string creation_id = 1;
+  // Role name, e.g. "primary-heading".
+  string name = 2;
+  Rect frame = 3;
+  Transform transform = 4;
+  // Alternative text for accessibility.
+  string description = 5;
+  // Set when the element is (or fills) a placeholder. A placeholder without a frame inherits its layout position.
+  PlaceholderRef placeholder = 6;
+  oneof kind {
+    Shape shape = 10;
+    Picture picture = 11;
+    Table table = 12;
+    Group group = 13;
+    Connector connector = 14;
+    Chart chart = 15;
+  }
+  Passthrough extra = 30;
+  // Imported decks: where the object is in its source part, as its position in the shape tree
+  // ("4", or "4/2" for the second child of the fifth object). Unchanged objects are written back
+  // from there byte for byte; changed ones keep what the model does not cover.
+  string source = 31;
+  // Imported objects the model can only show, not edit: "smartart", "ole", "media", "ink",
+  // "chart" (a chart that could not be read) or "unknown". kind then holds what to draw, if anything.
+  string source_kind = 32;
+  // SmartArt read from a file: the text of each content node, by its model id (dgm:pt), editable.
+  repeated SmartArtNode smart_art = 33;
+}
+
+// Children keep slide coordinates (the group's child space equals its frame).
+message Group {
+  repeated Element children = 1;
+}
+
+message ConnectionEnd {
+  // creation_id of the shape the connector is glued to.
+  string element_id = 1;
+  // Connection site index on that shape's geometry.
+  uint32 site = 2;
+}
+
+message Connector {
+  // "straightConnector1", "bentConnector3" or "curvedConnector3".
+  string preset = 1;
+  Line line = 2;
+  ConnectionEnd start = 3;
+  ConnectionEnd end = 4;
+}
+
+message TableFlags {
+  bool first_row = 1;
+  bool first_column = 2;
+  bool last_row = 3;
+  bool last_column = 4;
+  bool band_rows = 5;
+  bool band_columns = 6;
+}
+
+message CellBorders {
+  Line left = 1;
+  Line right = 2;
+  Line top = 3;
+  Line bottom = 4;
+}
+
+message TableCell {
+  TextBody text = 1;
+  Fill fill = 2;
+  CellBorders borders = 3;
+  // Cell margins in EMU.
+  optional int64 margin_left = 4;
+  optional int64 margin_top = 5;
+  optional int64 margin_right = 6;
+  optional int64 margin_bottom = 7;
+  VerticalAnchor anchor = 8;
+  // Merge origin: number of grid columns / rows this cell spans (0 or 1 = none).
+  int32 grid_span = 9;
+  int32 row_span = 10;
+  // Covered by a merge from the left / from above.
+  bool h_merge = 11;
+  bool v_merge = 12;
+}
+
+message TableRow {
+  // Minimum height in EMU (rows grow to fit text).
+  int64 height = 1;
+  repeated TableCell cells = 2;
+}
+
+message Table {
+  // Grid column widths in EMU.
+  repeated int64 column_widths = 1;
+  repeated TableRow rows = 2;
+  // Built-in or deck table style GUID, e.g. "{2D5ABB26-0587-4C30-8999-92F81FD0307C}" (No Style, No Grid).
+  string style_id = 3;
+  TableFlags flags = 4;
+}
+
+// Crop insets in 1/1000 percent of the source image (10000 = 10%).
+message Crop {
+  int32 left = 1;
+  int32 top = 2;
+  int32 right = 3;
+  int32 bottom = 4;
+}
+
+message Picture {
+  // ImageAsset id of the raster image (for SVG this is the PNG fallback).
+  string image_id = 1;
+  // ImageAsset id of the SVG original, when the picture is vector.
+  string svg_image_id = 2;
+  Crop crop = 3;
+  // Clip geometry (ST_ShapeType), e.g. "ellipse"; empty = "rect".
+  string preset = 4;
+  repeated AdjustValue adjust = 5;
+  Line line = 6;
+  Effects effects = 7;
+  // Opacity in 1/1000 percent (100000 = opaque), e.g. a texture laid over a background.
+  optional int32 alpha = 8;
+  Duotone duotone = 9;
+  // Brightness and contrast (a:lum), e.g. a texture washed out behind a title.
+  Luminance lum = 10;
+}
+
+message Shape {
+  // ECMA-376 ST_ShapeType name, e.g. "rect", "roundRect", "rightArrow". Empty = "rect".
+  // Ignored when custom geometry is set.
+  string preset = 1;
+  Fill fill = 2;
+  Line line = 3;
+  TextBody text = 4;
+  Effects effects = 5;
+  // Marks the shape as a text box (PowerPoint's text box tool).
+  bool text_box = 6;
+  repeated AdjustValue adjust = 7;
+  CustomGeometry custom = 8;
+}
+
+// A preset geometry adjust value, e.g. name "adj", value 16667 (1/100000 of the shorter side).
+message AdjustValue {
+  string name = 1;
+  int64 value = 2;
+}
+
+message Point {
+  int64 x = 1;
+  int64 y = 2;
+}
+
+message CubicTo {
+  Point control1 = 1;
+  Point control2 = 2;
+  Point end = 3;
+}
+
+message QuadTo {
+  Point control = 1;
+  Point end = 2;
+}
+
+message ArcTo {
+  int64 width_radius = 1;
+  int64 height_radius = 2;
+  // 1/60000 degree.
+  int32 start_angle = 3;
+  int32 swing_angle = 4;
+}
+
+message ClosePath {}
+
+message PathCommand {
+  oneof command {
+    Point move_to = 1;
+    Point line_to = 2;
+    CubicTo cubic_to = 3;
+    QuadTo quad_to = 4;
+    ArcTo arc_to = 5;
+    ClosePath close = 6;
+  }
+}
+
+// Coordinates are in the path's own space (width x height), scaled to the element frame.
+message GeometryPath {
+  int64 width = 1;
+  int64 height = 2;
+  repeated PathCommand commands = 3;
+  bool no_fill = 4;
+  bool no_stroke = 5;
+}
+
+message CustomGeometry {
+  repeated GeometryPath paths = 1;
+}
+
+// ---------------------------------------------------------------- text
+
+enum VerticalAnchor {
+  VERTICAL_ANCHOR_UNSPECIFIED = 0;
+  VERTICAL_ANCHOR_TOP = 1;
+  VERTICAL_ANCHOR_MIDDLE = 2;
+  VERTICAL_ANCHOR_BOTTOM = 3;
+}
+
+enum AutoFit {
+  AUTO_FIT_UNSPECIFIED = 0;
+  AUTO_FIT_NONE = 1;
+  AUTO_FIT_SHRINK_TEXT = 2;
+  AUTO_FIT_RESIZE_SHAPE = 3;
+}
+
+message BodyProps {
+  // Insets in EMU.
+  optional int64 inset_left = 1;
+  optional int64 inset_top = 2;
+  optional int64 inset_right = 3;
+  optional int64 inset_bottom = 4;
+  VerticalAnchor anchor = 5;
+  bool no_wrap = 6;
+  AutoFit auto_fit = 7;
+  optional int32 columns = 8;
+  optional int64 column_spacing = 9;
+  // ST_TextVerticalType: "vert", "vert270", "eaVert" (empty = horizontal).
+  string vertical = 10;
+  // With shrink autofit: the scale PowerPoint shows the text at (1/1000 percent), and how much line
+  // spacing is reduced. PowerPoint stores these and only recomputes them when the text is edited;
+  // unset means not computed yet (the renderer computes it).
+  optional int32 font_scale = 11;
+  optional int32 line_spacing_reduction = 12;
+}
+
+message TextBody {
+  repeated Paragraph paragraphs = 1;
+  BodyProps body = 2;
+  // Per-level defaults for this text body (a:lstStyle), e.g. a layout's subtitle without bullets.
+  repeated LevelStyle list_style = 3;
+}
+
+enum ParagraphAlign {
+  PARAGRAPH_ALIGN_UNSPECIFIED = 0;
+  PARAGRAPH_ALIGN_LEFT = 1;
+  PARAGRAPH_ALIGN_CENTER = 2;
+  PARAGRAPH_ALIGN_RIGHT = 3;
+  PARAGRAPH_ALIGN_JUSTIFY = 4;
+}
+
+message Spacing {
+  oneof value {
+    // 1/1000 percent of the line (100000 = single).
+    int32 percent = 1;
+    // Hundredths of a point.
+    int32 points = 2;
+  }
+}
+
+message NoBullet {}
+
+message CharBullet {
+  string char = 1;
+}
+
+message AutoNumberBullet {
+  // ST_TextAutonumberScheme, e.g. "arabicPeriod", "alphaLcParenR".
+  string scheme = 1;
+  optional int32 start_at = 2;
+}
+
+message Bullet {
+  oneof kind {
+    NoBullet none = 1;
+    CharBullet char = 2;
+    AutoNumberBullet auto_number = 3;
+  }
+  Color color = 4;
+  // 1/1000 percent of the text size.
+  optional int32 size_percent = 5;
+  string font = 6;
+}
+
+message ParagraphProps {
+  optional int32 level = 1;
+  // EMU.
+  optional int64 margin_left = 2;
+  optional int64 indent = 3;
+  Spacing line_spacing = 4;
+  Spacing space_before = 5;
+  Spacing space_after = 6;
+  Bullet bullet = 7;
+}
+
+message Paragraph {
+  repeated Run runs = 1;
+  ParagraphAlign align = 2;
+  ParagraphProps props = 3;
+  // Run properties for the paragraph end mark (size of empty paragraphs).
+  RunProps end_props = 4;
+  // An Office equation shown as this paragraph (a display equation): OMML, the children of
+  // m:oMath. `runs` then hold its plain-text form, for readers that cannot show equations.
+  string math = 5;
+}
+
+message Hyperlink {
+  string url = 1;
+  string tooltip = 2;
+}
+
+message Run {
+  string text = 1;
+  RunProps props = 2;
+  // A soft line break (<a:br/>) instead of text.
+  bool line_break = 3;
+  // A field instead of literal text: "slidenum" or "datetime" (text is the cached value).
+  string field = 4;
+}
+
+message RunProps {
+  // Hundredths of a point (2800 = 28 pt).
+  optional int32 size = 1;
+  optional bool bold = 2;
+  optional bool italic = 3;
+  Color color = 4;
+  optional string latin_font = 5;
+  // ST_TextUnderlineType, e.g. "sng", "dbl", "none".
+  string underline = 6;
+  // ST_TextStrikeType: "sngStrike", "dblStrike", "noStrike".
+  string strike = 7;
+  // 1/1000 percent (30000 = superscript, -25000 = subscript).
+  optional int32 baseline = 8;
+  // Letter spacing in hundredths of a point.
+  optional int32 spacing = 9;
+  // ST_TextCapsType: "all", "small", "none".
+  string caps = 10;
+  Color highlight = 11;
+  Hyperlink link = 12;
+  optional string east_asian_font = 13;
+  optional string complex_font = 14;
+}
+
+// ---------------------------------------------------------------- comments
+
+// Someone who comments.
+message CommentAuthor {
+  // GUID, e.g. "0b7a9e2c-1111-4222-8333-944455556666".
+  string id = 1;
+  string name = 2;
+  string initials = 3;
+  // Account id such as an e-mail address; empty = none.
+  string user_id = 4;
+  // Identity provider ("None", "AD", "Windows Live"); empty = "None".
+  string provider_id = 5;
+}
+
+message CommentReply {
+  // GUID.
+  string id = 1;
+  string author_id = 2;
+  // Plain text; "\n" starts a new paragraph.
+  string text = 3;
+  // ISO 8601 date-time, UTC.
+  string created = 4;
+}
+
+// A comment thread on a slide or on one of its objects.
+message Comment {
+  // GUID.
+  string id = 1;
+  string author_id = 2;
+  string text = 3;
+  string created = 4;
+  // creation_id of the element the comment is on; empty = the slide itself.
+  string target_id = 5;
+  // Marker position in EMU (slide comments); unset = top left.
+  optional int64 x = 6;
+  optional int64 y = 7;
+  repeated CommentReply replies = 8;
+  bool resolved = 9;
+}
+
+message SmartArtNode {
+  string model_id = 1;
+  // Paragraphs joined by "\n".
+  string text = 2;
+}

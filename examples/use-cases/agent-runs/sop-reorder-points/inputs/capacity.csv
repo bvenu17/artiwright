@@ -1,0 +1,25 @@
+Month,Line,Line name,Capacity (units)
+2026-10-01,L1,Oats line,75300
+2026-10-01,L2,Baking line,156100
+2026-10-01,L3,Mill line,84200
+2026-10-01,L4,Bar line,89600
+2026-11-01,L1,Oats line,74300
+2026-11-01,L2,Baking line,134264
+2026-11-01,L3,Mill line,77100
+2026-11-01,L4,Bar line,77081
+2026-12-01,L1,Oats line,75300
+2026-12-01,L2,Baking line,146800
+2026-12-01,L3,Mill line,80100
+2026-12-01,L4,Bar line,89300
+2027-01-01,L1,Oats line,76900
+2027-01-01,L2,Baking line,150500
+2027-01-01,L3,Mill line,83100
+2027-01-01,L4,Bar line,88000
+2027-02-01,L1,Oats line,68900
+2027-02-01,L2,Baking line,132600
+2027-02-01,L3,Mill line,75800
+2027-02-01,L4,Bar line,79100
+2027-03-01,L1,Oats line,78900
+2027-03-01,L2,Baking line,146900
+2027-03-01,L3,Mill line,79200
+2027-03-01,L4,Bar line,84700

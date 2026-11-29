@@ -1,0 +1,36 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "artiwright",
+  "displayName": "Artiwright",
+  "version": "0.13.17",
+  "description": "Create PowerPoint decks and Excel workbooks with live charts, tables and formulas.",
+  "author": {
+    "name": "Venugopal Balaji",
+    "url": "https://artiwright.com"
+  },
+  "homepage": "https://artiwright.com",
+  "repository": "https://github.com/bvenu17/artiwright",
+  "license": "Apache-2.0",
+  "keywords": [
+    "powerpoint",
+    "excel",
+    "pptx",
+    "xlsx",
+    "slides",
+    "spreadsheets"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://artiwright.com/docs/integrations/claude/",
+  "supportUrl": "https://github.com/bvenu17/artiwright/issues",
+  "privacyPolicyUrl": "https://artiwright.com/privacy/",
+  "mcpServers": {
+    "artiwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "artiwright@0.13.17",
+        "mcp"
+      ]
+    }
+  }
+}

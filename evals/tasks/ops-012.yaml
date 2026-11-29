@@ -1,0 +1,32 @@
+id: ops-012
+title: Order-to-cash process review
+prompt: |
+  Make a 5 to 8 slide deck reviewing our order-to-cash process for the operations team.
+  The process: order received, then a credit check. Approved orders go to fulfilment, then invoicing, then payment received.
+  Orders that fail the credit check go to a sales review and back to the credit check.
+  Draw the process as a native diagram whose arrows are connectors attached to the boxes, so it stays editable when someone moves a box.
+  Facts: order-to-cash takes 38 days on average against a 30-day target; 12% of orders fail the credit check;
+  invoicing delays add 6 days. Proposals: e-invoicing by March, and pre-approved credit limits for repeat customers.
+expect:
+  slides: [5, 8]
+  connectors: 5
+  facts: ["38 days", "30-day", "12%", "6 days", "e-invoicing"]
+reference:
+  artiwright: |
+    const add = (tree) => compose(deck.slides.add(), tree);
+    add(h(TitleSlide, { eyebrow: "Operations review", title: "Order-to-cash: from 38 days to 30", subtitle: "Where the time goes and how we cut it" }));
+    const flow = deck.slides.add({ layout: "title-only", title: "Every order passes a credit check" });
+    mermaid(flow, `flowchart LR
+      A[Order received] --> B{Credit check}
+      B -->|approved| C[Fulfilment]
+      B -->|failed| D(Sales review)
+      D --> B
+      C --> E[Invoicing]
+      E --> F([Payment received])`, { frame: { x: 64, y: 180, w: 1152, h: 440 } });
+    add(h(KpiCards, { title: "Where we are", kpis: [
+      { label: "Order-to-cash", value: "38 days", delta: "target 30-day", trend: "down" },
+      { label: "Fail credit check", value: "12%" },
+      { label: "Invoicing delay", value: "6 days" } ] }));
+    add(h(TitleBullets, { title: "Two changes close most of the gap", bullets: ["Move to e-invoicing by March", "Pre-approved credit limits for repeat customers"] }));
+    add(h(Closing, { title: "Back to a 30-day cycle", subtitle: "Decisions needed today" }));
+    return deck.slides.items.length;

@@ -1,0 +1,18 @@
+Artiwright
+Copyright 2026-present Venugopal Balaji
+
+This product includes software developed by third parties. The npm package lists the software
+it bundles, with their licenses, in THIRD_PARTY_NOTICES.md (written by
+packages/artiwright/scripts/pack.mjs).
+
+packages/tokens/src/palette.ts contains the Tailwind CSS color palette values,
+Copyright (c) Tailwind Labs, Inc., used under the MIT License.
+
+packages/render/src/geometry/gen/presets.ts contains preset shape geometry derived from
+ECMA-376 Part 1, Office Open XML File Formats (presetShapeDefinitions.xml), © Ecma International,
+used in accordance with the Ecma copyright notice reproduced in that file and in
+scripts/ecma-copyright.txt.
+
+packages/fonts/fonts contains Carlito, Liberation and Figtree fonts, licensed under the SIL Open
+Font License 1.1, and Caladea (Copyright (c) 2012 Huerta Tipografia), licensed under the Apache
+License 2.0; their copyright notices and licenses are in packages/fonts/licenses.

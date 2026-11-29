@@ -1,0 +1,12 @@
+{
+  "name": "artiwright",
+  "description": "Artiwright: native PowerPoint decks and Excel workbooks for Claude.",
+  "owner": { "name": "Venugopal Balaji", "url": "https://artiwright.com" },
+  "plugins": [
+    {
+      "name": "artiwright",
+      "source": "./plugin",
+      "description": "Create PowerPoint decks and Excel workbooks with live charts, tables and formulas."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+id: case-007
+title: Customer case study
+prompt: |
+  Write a 4 to 6 slide case study about Kestrel Bay Logistics using our routing product.
+  Before: 18% late deliveries, 3 dispatchers per shift. After six months: 6% late deliveries, 2 dispatchers per shift, fuel costs down 11%.
+  Quote from Maya Chen, COO: "We stopped firefighting and started planning."
+expect:
+  slides: [4, 6]
+  facts: ["Kestrel Bay Logistics", "18%", "6%", "11%", "Maya Chen"]

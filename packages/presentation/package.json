@@ -1,0 +1,33 @@
+{
+  "name": "@artiwright/presentation",
+  "author": "Venugopal Balaji",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Artiwright presentation SDK",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "node ../../scripts/clean-dist.mjs && tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --testTimeout=60000"
+  },
+  "dependencies": {
+    "@bufbuild/protobuf": "^2.17.0",
+    "@artiwright/engine": "workspace:*",
+    "@artiwright/model": "workspace:*",
+    "@artiwright/render": "workspace:*",
+    "@artiwright/tokens": "workspace:^"
+  },
+  "devDependencies": {
+    "ts-morph": "^28.0.0"
+  }
+}

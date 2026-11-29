@@ -1,0 +1,35 @@
+id: launch-002
+title: Product launch pitch
+prompt: |
+  Make a 6 to 9 slide launch pitch for "Ledgerly", a bookkeeping assistant for freelancers.
+  Problem: freelancers spend 5 hours a month on bookkeeping. Solution: automatic categorisation and quarterly tax estimates.
+  Pricing: Starter $0 (1 account), Pro $12/month (unlimited accounts, tax estimates), Business $29/month (team access, accountant export).
+  Launch timeline: beta in October, public launch in January, mobile app in April.
+  Beta results: 1,200 users, 4.7/5 rating, 38% converted to Pro.
+expect:
+  slides: [6, 9]
+  nativeCharts: 0
+  facts: ["Ledgerly", "$12", "$29", "1,200", "4.7", "38%"]
+reference:
+  artiwright: |
+    const add = (tree) => compose(deck.slides.add(), tree);
+    add(h(TitleSlide, { title: "Ledgerly", subtitle: "Bookkeeping that does itself, for freelancers" }));
+    add(h(BigNumber, { value: "5 hours", label: "a month freelancers lose to bookkeeping" }));
+    add(h(TwoColumns, { title: "Ledgerly does the books for you", left: { heading: "Automatic", bullets: ["Categorises every transaction", "Matches receipts"] }, right: { heading: "Ahead of tax time", bullets: ["Quarterly tax estimates", "Accountant export"] } }));
+    add(h(KpiCards, { title: "The beta worked", kpis: [{ label: "Beta users", value: "1,200" }, { label: "Rating", value: "4.7/5" }, { label: "Converted to Pro", value: "38%" }] }));
+    add(h(PricingTiers, { title: "Simple pricing", tiers: [
+      { name: "Starter", price: "$0", features: ["1 account"] },
+      { name: "Pro", price: "$12", period: "month", features: ["Unlimited accounts", "Tax estimates"], highlight: true },
+      { name: "Business", price: "$29", period: "month", features: ["Team access", "Accountant export"] } ] }));
+    add(h(Timeline, { title: "Launch plan", steps: [{ date: "Oct", title: "Beta" }, { date: "Jan", title: "Public launch" }, { date: "Apr", title: "Mobile app" }] }));
+    add(h(Closing, { title: "Ledgerly", subtitle: "Launching in January" }));
+    return deck.slides.items.length;
+  baseline: |
+    const slide = (t, body) => { const s = pptx.addSlide(); s.addText(t, { x: 0.5, y: 0.3, w: 9, h: 0.8, fontSize: 28, bold: true }); if (body) s.addText(body, { x: 0.5, y: 1.4, w: 9, h: 3.5, fontSize: 20 }); return s; };
+    slide("Ledgerly", "Bookkeeping that does itself, for freelancers");
+    slide("The problem", "Freelancers spend 5 hours a month on bookkeeping");
+    slide("The solution", "Automatic categorisation and quarterly tax estimates");
+    slide("Beta results", "1,200 users · 4.7/5 rating · 38% converted to Pro");
+    const p = slide("Pricing");
+    p.addTable([["Plan", "Price", "Includes"], ["Starter", "$0", "1 account"], ["Pro", "$12/month", "Unlimited accounts, tax estimates"], ["Business", "$29/month", "Team access, accountant export"]], { x: 0.5, y: 1.4, w: 9 });
+    slide("Launch plan", "October: beta · January: public launch · April: mobile app");

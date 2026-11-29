@@ -1,0 +1,41 @@
+id: qbr-001
+title: Quarterly business review from figures
+prompt: |
+  Build a quarterly business review deck (8 to 12 slides) for the executive team from these Q3 2026 figures.
+  Revenue $87M (up 18% year on year); gross margin 71% (up 3 points); net revenue retention 124%; SMB churn 3.1% (worse by 0.4 points).
+  New ARR by segment ($M): Enterprise 12.4, Mid-market 8.1, SMB 5.3.
+  Quarterly revenue ($M): Q4 2025 74, Q1 2026 78, Q2 2026 82, Q3 2026 87.
+  Plan for Q4: hire two enterprise AEs, launch in EMEA starting with the UK, retire the legacy tier.
+  Show the numbers in native, editable charts, not pictures.
+expect:
+  slides: [8, 12]
+  nativeCharts: 2
+  facts: ["$87M", "18%", "71%", "124%", "3.1%", "EMEA"]
+reference:
+  artiwright: |
+    const add = (tree) => compose(deck.slides.add(), tree);
+    add(h(TitleSlide, { eyebrow: "Quarterly business review", title: "Q3 2026: growth with discipline", subtitle: "Results, drivers and the plan for Q4" }));
+    add(h(KpiCards, { title: "Q3 at a glance", kpis: [
+      { label: "Revenue", value: "$87M", delta: "18% YoY", trend: "up" },
+      { label: "Gross margin", value: "71%", delta: "3 pts", trend: "up" },
+      { label: "Net retention", value: "124%", trend: "up" },
+      { label: "SMB churn", value: "3.1%", delta: "worse by 0.4", trend: "down" } ] }));
+    add(h(ChartTakeaway, { title: "Revenue grew every quarter", chart: { type: "line", categories: ["Q4 2025", "Q1 2026", "Q2 2026", "Q3 2026"], series: [{ name: "Revenue ($M)", values: [74, 78, 82, 87] }] }, takeaways: ["Up 18% year on year", "Growth held each quarter"] }));
+    add(h(ChartTakeaway, { title: "Enterprise drove most new ARR", chart: { type: "bar", categories: ["Enterprise", "Mid-market", "SMB"], series: [{ name: "New ARR ($M)", values: [12.4, 8.1, 5.3] }] }, takeaways: ["Enterprise is 48% of new ARR", "SMB softer on churn"] }));
+    add(h(BigNumber, { value: "124%", label: "net revenue retention", context: "Customers expand faster than they churn." }));
+    add(h(TitleBullets, { title: "Churn is the watch item", bullets: ["SMB churn rose to 3.1%", "Worse by 0.4 points on last quarter", "Pricing change is the likely cause"] }));
+    add(h(TitleBullets, { title: "Plan for Q4", bullets: ["Hire two enterprise AEs", { text: "Launch in EMEA", sub: ["Start with the UK"] }, "Retire the legacy tier"] }));
+    add(h(Closing, { title: "Decisions we need today", subtitle: "Approve the EMEA launch and the two hires" }));
+    return deck.slides.items.length;
+  baseline: |
+    const title = (s, t) => s.addText(t, { x: 0.5, y: 0.3, w: 9, h: 0.8, fontSize: 28, bold: true });
+    let s = pptx.addSlide(); s.addText("Q3 2026: growth with discipline", { x: 0.5, y: 2, w: 9, h: 1, fontSize: 36, bold: true });
+    s = pptx.addSlide(); title(s, "Q3 at a glance");
+    s.addText("Revenue $87M (18% YoY) · Gross margin 71% · Net retention 124% · SMB churn 3.1%", { x: 0.5, y: 1.5, w: 9, h: 1, fontSize: 18 });
+    s = pptx.addSlide(); title(s, "Revenue grew every quarter");
+    s.addChart(pptx.ChartType.line, [{ name: "Revenue ($M)", labels: ["Q4 2025", "Q1 2026", "Q2 2026", "Q3 2026"], values: [74, 78, 82, 87] }], { x: 0.5, y: 1.2, w: 9, h: 4 });
+    s = pptx.addSlide(); title(s, "Enterprise drove most new ARR");
+    s.addChart(pptx.ChartType.bar, [{ name: "New ARR ($M)", labels: ["Enterprise", "Mid-market", "SMB"], values: [12.4, 8.1, 5.3] }], { x: 0.5, y: 1.2, w: 9, h: 4 });
+    for (const [t, body] of [["Churn is the watch item", "SMB churn rose to 3.1%"], ["Plan for Q4", "Hire two enterprise AEs; launch in EMEA (UK first); retire the legacy tier"], ["Retention", "124% net revenue retention"], ["Decisions", "Approve the EMEA launch and two hires"]]) {
+      s = pptx.addSlide(); title(s, t); s.addText(body, { x: 0.5, y: 1.5, w: 9, h: 2, fontSize: 20 });
+    }

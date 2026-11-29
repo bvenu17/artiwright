@@ -1,0 +1,39 @@
+Site ID,Investigator,Country,Activated,Planned per month
+US-101,Dr. T. Halvorsen,United States,2025-05-09,3
+US-102,Dr. B. Mbeki,United States,2025-06-05,3
+US-103,Dr. J. Castellano,United States,2025-04-19,3
+US-104,Dr. S. Nowak,United States,2025-05-10,3
+US-105,Dr. E. Okafor,United States,2025-03-08,1.5
+US-106,Dr. C. Lindqvist,United States,2025-03-08,2.5
+US-107,Dr. M. Ferreira,United States,2025-05-10,1.5
+US-108,Dr. S. Tanaka,United States,2025-03-07,2.5
+US-109,Dr. H. Brennan,United States,2025-04-10,3
+US-110,Dr. E. Kowalczyk,United States,2025-03-05,2.5
+PL-101,Dr. E. Varga,Poland,2025-05-19,3.5
+PL-102,Dr. H. Ruiz,Poland,2025-03-11,2
+PL-103,Dr. G. Schreiber,Poland,2025-04-10,3
+PL-104,Dr. A. Petrov,Poland,2025-03-12,3
+PL-105,Dr. K. Achterberg,Poland,2025-04-17,3
+PL-106,Dr. E. Moreau,Poland,2025-05-12,3
+ES-101,Dr. S. Delgado,Spain,2025-11-09,3.5
+ES-102,Dr. B. Szabo,Spain,2025-07-05,2
+ES-103,Dr. R. Whitfield,Spain,2025-08-10,3.5
+ES-104,Dr. E. Ibarra,Spain,2025-07-05,3
+ES-105,Dr. A. Kim,Spain,2025-11-10,2.5
+DE-101,Dr. E. Lehmann,Germany,2025-07-13,3.5
+DE-102,Dr. E. Duarte,Germany,2025-10-19,3
+DE-103,Dr. H. Novak,Germany,2025-08-11,3
+DE-104,Dr. L. Osei,Germany,2025-06-19,2
+DE-105,Dr. E. Park,Germany,2025-08-16,2.5
+HU-101,Dr. P. Grabowski,Hungary,2025-12-03,2.5
+HU-102,Dr. G. Esposito,Hungary,2026-02-25,3
+HU-103,Dr. T. Hartley,Hungary,2025-12-11,2
+HU-104,Dr. T. Molnar,Hungary,2025-12-17,3.5
+BR-101,Dr. N. Santos,Brazil,2025-11-22,3.5
+BR-102,Dr. R. Vogel,Brazil,2026-02-10,3.5
+BR-103,Dr. R. Reyes,Brazil,2025-12-22,3
+BR-104,Dr. N. Abara,Brazil,2025-10-13,3
+KR-101,Dr. D. Lee,South Korea,2025-12-21,2
+KR-102,Dr. E. Kaminski,South Korea,2025-11-10,3
+KR-103,Dr. P. Ortega,South Korea,2025-10-05,2.5
+KR-104,Dr. E. Fischer,South Korea,2025-09-06,2

@@ -1,0 +1,86 @@
+Rep ID,Name,Segment,Region,Start date,Status
+R-1001,Owen Zeller,Enterprise,NA East,2025-10-01,Active
+R-1002,Emeka Abara,Enterprise,NA East,2020-03-18,Active
+R-1003,Clara Thorne,Enterprise,NA East,2022-12-20,Active
+R-1004,Ravi Brandt,Enterprise,NA East,2024-07-14,Active
+R-1005,Sofia Varga,Enterprise,NA East,2019-11-24,Active
+R-1006,Ben Brandt,Enterprise,NA East,2026-02-24,Active
+R-1007,Emeka Nakamura,Mid-market,NA East,2025-09-11,Active
+R-1008,Mateo Duarte,Mid-market,NA East,2020-08-24,Active
+R-1009,Farah Galloway,Mid-market,NA East,2022-07-24,Active
+R-1010,Jonas Pereira,Mid-market,NA East,2026-05-02,Active
+R-1011,Nadia Kovac,Mid-market,NA East,2026-08-24,Active
+R-1012,Lena Pereira,Mid-market,NA East,2026-05-29,Active
+R-1013,Ivan Whitlock,Mid-market,NA East,2024-04-28,Active
+R-1014,Viktor Moreau,Mid-market,NA East,2024-10-25,Active
+R-1015,Lucia Lindqvist,Mid-market,NA East,2020-09-18,Active
+R-1016,Farah Dunmore,Commercial,NA East,2025-02-13,Active
+R-1017,Emeka Yilmaz,Commercial,NA East,2024-08-15,Active
+R-1018,Viktor Eriksen,Commercial,NA East,2021-12-15,Active
+R-1019,Kai Sato,Commercial,NA East,2026-11-02,Pre-start
+R-1020,Leila Varga,Commercial,NA East,2021-01-16,Active
+R-1021,Hannah Abara,Commercial,NA East,2025-04-15,Active
+R-1022,Niko Brandt,Commercial,NA East,2019-10-20,Active
+R-1023,Daniel Ellery,Commercial,NA East,2023-01-17,Active
+R-1024,Ravi Abara,Commercial,NA East,2020-02-11,Active
+R-1025,Clara Duarte,Commercial,NA East,2024-05-20,Active
+R-1026,Kai Kovac,Enterprise,NA West,2026-07-29,Active
+R-1027,Daniel Galloway,Enterprise,NA West,2021-11-27,Active
+R-1028,Chloe Achebe,Enterprise,NA West,2022-09-13,Active
+R-1029,Niko Ferro,Enterprise,NA West,2025-05-18,Active
+R-1030,Marco Varga,Enterprise,NA West,2025-10-22,Active
+R-1031,Ivan Calloway,Enterprise,NA West,2020-03-26,Active
+R-1032,Leila Ellery,Mid-market,NA West,2023-08-23,Active
+R-1033,Clara Brandt,Mid-market,NA West,2026-03-31,Active
+R-1034,Leila Thorne,Mid-market,NA West,2022-01-19,Active
+R-1035,Oscar Calloway,Mid-market,NA West,2025-01-25,Active
+R-1036,Hugo Bellamy,Mid-market,NA West,2025-02-15,Active
+R-1037,Jonas Achebe,Mid-market,NA West,2024-12-27,Active
+R-1038,Niko Jansen,Mid-market,NA West,2023-11-19,Active
+R-1039,Kai Ishida,Mid-market,NA West,2025-06-11,Active
+R-1040,Jonas Dunmore,Mid-market,NA West,2024-11-12,Active
+R-1041,Rosa Galloway,Commercial,NA West,2024-03-25,Active
+R-1042,Owen Dunmore,Commercial,NA West,2022-05-30,Active
+R-1043,Kwame Sato,Commercial,NA West,2022-02-14,Active
+R-1044,Priya Castell,Commercial,NA West,2020-04-11,Active
+R-1045,Tess Nakamura,Commercial,NA West,2020-06-11,Active
+R-1046,Paula Castell,Commercial,NA West,2020-06-01,Active
+R-1047,Oscar Eriksen,Commercial,NA West,2024-07-16,Active
+R-1048,Grace Ishida,Commercial,NA West,2025-09-18,Active
+R-1049,Ivan Achebe,Commercial,NA West,2026-11-02,Pre-start
+R-1050,Maya Jansen,Enterprise,EMEA,2024-01-29,Active
+R-1051,Clara Ellery,Enterprise,EMEA,2023-11-11,Active
+R-1052,Ravi Duarte,Enterprise,EMEA,2023-06-29,Active
+R-1053,Leila Rasmussen,Enterprise,EMEA,2023-02-13,Active
+R-1054,Lena Zeller,Enterprise,EMEA,2021-12-22,Active
+R-1055,Viktor Nakamura,Mid-market,EMEA,2024-12-12,Active
+R-1056,Felix Calloway,Mid-market,EMEA,2024-09-16,Active
+R-1057,Emeka Hale,Mid-market,EMEA,2020-07-01,Active
+R-1058,Viktor Lindqvist,Mid-market,EMEA,2026-09-26,Active
+R-1059,Samir Duarte,Mid-market,EMEA,2020-12-28,Active
+R-1060,Niko Rasmussen,Mid-market,EMEA,2021-10-01,Active
+R-1061,Ben Ellery,Mid-market,EMEA,2025-09-20,Active
+R-1062,Ben Bellamy,Mid-market,EMEA,2023-12-29,Active
+R-1063,Farah Achebe,Commercial,EMEA,2021-11-28,Active
+R-1064,Ravi Jansen,Commercial,EMEA,2026-04-15,Active
+R-1065,Yara Pereira,Commercial,EMEA,2024-07-01,Active
+R-1066,Hannah Ishida,Commercial,EMEA,2020-06-15,Active
+R-1067,Sofia Hale,Commercial,EMEA,2025-12-14,Active
+R-1068,Ben Galloway,Commercial,EMEA,2022-05-22,Active
+R-1069,Clara Achebe,Commercial,EMEA,2020-07-26,Active
+R-1070,Elif Ishida,Commercial,EMEA,2024-03-17,Active
+R-1071,Freya Duarte,Enterprise,APAC,2023-07-14,Active
+R-1072,Freya Calloway,Enterprise,APAC,2026-06-23,Active
+R-1073,Tess Thorne,Enterprise,APAC,2021-12-21,Active
+R-1074,Hugo Quill,Enterprise,APAC,2026-11-02,Pre-start
+R-1075,Yara Achebe,Mid-market,APAC,2022-03-20,Active
+R-1076,Ines Nakamura,Mid-market,APAC,2026-03-22,Active
+R-1077,Felix Castell,Mid-market,APAC,2025-03-28,Active
+R-1078,Tess Abara,Mid-market,APAC,2022-12-23,Active
+R-1079,Felix Ellery,Mid-market,APAC,2021-12-29,Active
+R-1080,Viktor Zeller,Mid-market,APAC,2023-03-02,Active
+R-1081,Daniel Ueda,Commercial,APAC,2023-12-20,Active
+R-1082,Aiko Ferro,Commercial,APAC,2025-05-02,Active
+R-1083,Niko Duarte,Commercial,APAC,2021-07-01,Active
+R-1084,Chloe Kovac,Commercial,APAC,2023-01-31,Active
+R-1085,Hugo Varga,Commercial,APAC,2022-11-19,Active

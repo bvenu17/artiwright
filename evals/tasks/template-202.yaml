@@ -1,0 +1,29 @@
+id: template-202
+title: A short deck on the company template
+input:
+  file: brand.pptx
+  template: true
+  build: |
+    const { Presentation } = lib;
+    const deck = Presentation.create();
+    deck.theme.set({ name: "Northwind", colors: { accent1: "#0F766E", accent2: "#B45309", dk2: "#134E4A" }, fonts: { heading: "Georgia", body: "Verdana" } });
+    deck.slides.add({ layout: "title", title: "Sample title slide", subtitle: "Replace me with your subtitle" });
+    deck.slides.add({ layout: "title-and-content", title: "Sample content slide", body: ["Replace me with your first point", "Replace me with your second point"] });
+    return deck;
+prompt: |
+  Use our company template brand.pptx (attached) to make a 4 to 6 slide update on the new Lisbon
+  office: it opens on 3 March 2027 with 40 seats; the first teams to move in are Support and Sales;
+  the budget is €1.2M for fit-out and the first year of running costs. Use the template's own
+  layouts and look, and don't keep its sample slides.
+expect:
+  slides: [4, 6]
+  facts: ["Lisbon", "3 March", "40", "€1.2M", "Support", "Sales"]
+  absent: ["Replace me"]
+  theme: { accent1: "0F766E", bodyFont: "Verdana" }
+reference:
+  artiwright: |
+    deck.slides.add({ layout: "title", title: "Lisbon office opens 3 March 2027", subtitle: "Facilities update" });
+    deck.slides.add({ layout: "title-and-content", title: "What opens", body: ["40 seats", "First teams to move in: Support and Sales"] });
+    deck.slides.add({ layout: "title-and-content", title: "Budget", body: ["€1.2M for fit-out and the first year of running costs"] });
+    deck.slides.add({ layout: "title-and-content", title: "Next steps", body: ["Sign the lease", "Hire the office lead", "Plan the move with Support and Sales"] });
+    return deck.slides.items.length;

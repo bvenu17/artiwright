@@ -1,0 +1,61 @@
+SKU,Product name,Family,Line,Unit cost,List price,Lead time (weeks),On hand
+BH-HC-101,"Organic Steel-Cut Oats, Maple & Brown Sugar, 12 x 400 g Family Pack",Hot cereal,L1,3.37,5.88,6,2584
+BH-HC-102,Rolled Oats Original 1 kg,Hot cereal,L1,3.24,6.28,3,6816
+BH-HC-103,Instant Oatmeal Apple Cinnamon 10 x 35 g,Hot cereal,L1,2.63,5.37,2,11800
+BH-HC-104,"Instant Oatmeal Variety Pack, Apple, Maple & Golden Syrup, 24 x 35 g Club Pack",Hot cereal,L1,2.41,4.31,2,8471
+BH-HC-105,Quick Oats 500 g,Hot cereal,L1,2.43,5.07,7,8420
+BH-HC-106,Gluten-Free Porridge Oats 750 g,Hot cereal,L1,2.98,5.98,6,10729
+BH-HC-107,"Overnight Oats Cups, Blueberry Vanilla, 6 x 80 g",Hot cereal,L1,2.39,4.6,8,31532
+BH-HC-108,Multigrain Hot Cereal with Flax & Chia 600 g,Hot cereal,L1,3.58,7.22,2,687
+BH-HC-109,Steel-Cut Oats Original 900 g,Hot cereal,L1,3.17,6.44,6,8282
+BH-HC-110,Protein Porridge Chocolate Hazelnut 8 x 45 g,Hot cereal,L1,2.9,6.04,8,16105
+BH-HC-111,Oat Bran Hot Cereal 450 g,Hot cereal,L1,3.56,7.28,5,18439
+BH-HC-112,"Kids' Porridge Pots, Strawberry & Banana, 12 x 55 g Multipack",Hot cereal,L1,2.31,3.89,2,10631
+BH-GR-101,Honey Almond Granola 500 g,Granola,L2,3.64,6.51,5,3169
+BH-GR-102,Dark Chocolate & Sea Salt Clusters 400 g,Granola,L2,3.99,7.27,7,22258
+BH-GR-103,"Low-Sugar Coconut Cashew Granola, Family Size, 2 x 750 g Value Pack",Granola,L2,3.51,6.39,7,24882
+BH-GR-104,Maple Pecan Granola 450 g,Granola,L2,3.17,6.62,5,33431
+BH-GR-105,Ancient Grains Granola 400 g,Granola,L2,2.28,4.5,3,20058
+BH-GR-106,Berry Crunch Granola 500 g,Granola,L2,3.59,6.26,3,24437
+BH-GR-107,Peanut Butter Granola Bites 350 g,Granola,L4,3.13,5.25,4,4079
+BH-GR-108,"Organic Vanilla Almond Granola, No Added Sugar, 6 x 325 g Case",Granola,L2,2.9,5.28,4,4454
+BH-GR-109,Cinnamon Raisin Granola 500 g,Granola,L2,2.38,4.37,4,2306
+BH-GR-110,Keto Nut Granola 300 g,Granola,L2,2.87,5.61,4,15010
+BH-GR-111,Tropical Fruit Granola 450 g,Granola,L2,3.19,6.03,5,20840
+BH-GR-112,Granola Minis Lunchbox Pack 8 x 30 g,Granola,L4,3.38,7.45,5,20461
+BH-SB-101,Chewy Oat Bar Choc Chip 6 x 35 g,Snack bars,L4,5.39,9.88,2,3027
+BH-SB-102,Peanut Butter Protein Bar 12 x 50 g,Snack bars,L4,3.11,6.08,6,3403
+BH-SB-103,"Fruit & Nut Bar, Cranberry Almond with Dark Chocolate Drizzle, 24 x 40 g Display Box",Snack bars,L4,3.24,6.16,8,3090
+BH-SB-104,Lemon Coconut Energy Bar 5 x 40 g,Snack bars,L4,3.46,6.68,6,5340
+BH-SB-105,Salted Caramel Nut Bar 4 x 35 g,Snack bars,L4,4.65,8.3,3,1861
+BH-SB-106,"Kids' Oat Bars, Apple & Cinnamon, Lunchbox Size, 18 x 25 g Multipack",Snack bars,L4,3.06,6.95,4,34389
+BH-SB-107,Double Chocolate Protein Bar 12 x 60 g,Snack bars,L4,3.59,6.11,4,6257
+BH-SB-108,Almond Butter Bar 6 x 40 g,Snack bars,L4,6.49,11,3,17530
+BH-SB-109,Blueberry Breakfast Bar 6 x 50 g,Snack bars,L4,6.18,11.87,8,8947
+BH-SB-110,Seeded Cacao Bar 5 x 35 g,Snack bars,L4,5.56,11.26,6,5147
+BH-SB-111,Mixed Berry Yogurt-Coated Bar 6 x 30 g,Snack bars,L4,5.22,9.49,8,7804
+BH-SB-112,Honey Oat Flapjack 4 x 65 g,Snack bars,L4,5.09,8.5,6,17486
+BH-NB-101,Smooth Peanut Butter 340 g,Nut butters,L3,1.77,4.02,7,5880
+BH-NB-102,Crunchy Peanut Butter 340 g,Nut butters,L3,5.04,10.24,3,4949
+BH-NB-103,"Crunchy Almond Butter, Roasted, No Salt Added, 2 x 1 kg Twin Pack",Nut butters,L3,5.24,9.76,4,5309
+BH-NB-104,Cashew Butter 250 g,Nut butters,L3,7.46,12.57,2,2116
+BH-NB-105,Peanut Butter Squeeze Packs 10 x 32 g,Nut butters,L3,7.49,13.96,8,13898
+BH-NB-106,Hazelnut Cocoa Spread 400 g,Nut butters,L3,4.51,8.87,8,41066
+BH-NB-107,"Organic Smooth Peanut Butter, Palm-Oil Free, 6 x 500 g Foodservice Case",Nut butters,L3,5.94,11.1,5,3685
+BH-NB-108,Almond Butter Smooth 250 g,Nut butters,L3,2.44,4.18,4,29591
+BH-NB-109,Mixed Nut Butter with Seeds 300 g,Nut butters,L3,4.57,7.64,2,10673
+BH-NB-110,Peanut Butter Powder 220 g,Nut butters,L3,5.81,13.08,2,4494
+BH-NB-111,Maple Peanut Butter 340 g,Nut butters,L3,6.78,13.78,7,5224
+BH-NB-112,Sunflower Seed Butter 300 g,Nut butters,L3,6.1,11.72,6,7734
+BH-CR-101,Sea Salt Oat Crackers 200 g,Crackers,L2,3.15,5.37,3,5465
+BH-CR-102,"Rosemary & Olive Oil Seeded Crackers, Gluten-Free, 6 x 150 g Sharing Pack",Crackers,L2,2.76,5.14,2,1173
+BH-CR-103,Wholegrain Rye Crispbread 250 g,Crackers,L2,1.87,3.19,6,18040
+BH-CR-104,Cracked Pepper Water Crackers 125 g,Crackers,L2,1.36,3.01,3,8000
+BH-CR-105,Cheddar Oat Bites 150 g,Crackers,L2,2.03,4.05,4,11650
+BH-CR-106,Multiseed Crackers 180 g,Crackers,L2,1.98,4.03,3,4265
+BH-CR-107,Spelt & Honey Crackers 200 g,Crackers,L2,3.02,5.2,5,13772
+BH-CR-108,"Party Cracker Selection, Classic, Herb & Seeded, 3 x 300 g Holiday Tin",Crackers,L2,2.31,5.07,7,13595
+BH-CR-109,Thin Rice Crackers 100 g,Crackers,L2,2.05,3.47,7,23950
+BH-CR-110,Charcoal Crackers 150 g,Crackers,L2,1.41,3.08,8,8014
+BH-CR-111,Fig & Walnut Crisps 120 g,Crackers,L2,1.8,3.05,6,11532
+BH-CR-112,Mini Oat Crackers Kids 6 x 25 g,Crackers,L2,1.72,3.02,2,1263

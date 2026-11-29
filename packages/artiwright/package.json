@@ -1,0 +1,54 @@
+{
+  "name": "artiwright",
+  "author": "Venugopal Balaji",
+  "homepage": "https://artiwright.com",
+  "bugs": {
+    "url": "https://github.com/bvenu17/artiwright/issues"
+  },
+  "version": "0.13.17",
+  "private": true,
+  "description": "Native, editable PowerPoint and Excel files for AI agents",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bvenu17/artiwright.git",
+    "directory": "packages/artiwright"
+  },
+  "keywords": ["pptx", "xlsx", "powerpoint", "excel", "agents", "mcp", "llm"],
+  "scripts": {
+    "build": "node ../../scripts/clean-dist.mjs && tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --testTimeout=60000 --passWithNoTests",
+    "pack:local": "node scripts/pack.mjs"
+  },
+  "dependencies": {
+    "@artiwright/code": "workspace:*",
+    "@artiwright/compose": "workspace:*",
+    "@artiwright/diagram": "workspace:*",
+    "@artiwright/engine": "workspace:*",
+    "@artiwright/math": "workspace:*",
+    "@artiwright/mcp": "workspace:*",
+    "@artiwright/model": "workspace:*",
+    "@artiwright/presentation": "workspace:*",
+    "@artiwright/session": "workspace:*",
+    "@artiwright/spreadsheet": "workspace:*",
+    "@artiwright/formula": "workspace:*"
+  },
+  "bin": {
+    "artiwright": "./dist/cli.js"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "esbuild": "0.28.2"
+  }
+}

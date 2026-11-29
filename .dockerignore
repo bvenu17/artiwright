@@ -1,0 +1,3 @@
+**
+!out/pack/*.tgz
+!python/dist/*.whl

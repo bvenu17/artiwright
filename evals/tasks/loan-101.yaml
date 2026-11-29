@@ -1,0 +1,43 @@
+id: loan-101
+kind: workbook
+title: Mortgage amortization schedule
+prompt: |
+  Build an Excel workbook for a $250,000 mortgage at 6.5% annual interest over 30 years with monthly payments.
+  Put the loan terms on a sheet named "Inputs" and a full monthly schedule (payment number, payment, interest,
+  principal, remaining balance for all 360 months) on a sheet named "Schedule".
+  Add a summary with the monthly payment, total of all payments and total interest paid.
+  Everything computed must be a live formula that updates if the inputs change; format money as currency.
+expect:
+  sheets: ["Inputs", "Schedule"]
+  values:
+    - { label: "monthly payment", equals: 1580.17, tolerance: 0.01 }
+    - { label: "total interest", equals: 318861.58, tolerance: 2 }
+    - { label: "first month's interest", equals: 1354.17, tolerance: 0.01 }
+  formatted: 0.6
+reference:
+  artiwright: |
+    const inputs = workbook.sheets.get("Sheet1");
+    inputs.name = "Inputs";
+    inputs.range("A1").values = [["Loan term", "Value"], ["Loan amount ($)", 250000], ["Annual rate", 0.065], ["Years", 30], ["Payments per year", 12]];
+    inputs.range("B2").numberFormat = "currency0";
+    inputs.range("B3").numberFormat = "0.00%";
+    inputs.range("B2:B5").format({ color: "blue-700", fill: "blue-50" });
+    inputs.range("A1:B1").format({ bold: true, borderBottom: "medium" });
+    inputs.range("A7").values = [["Summary", ""], ["Monthly payment", "=PMT(B3/B5,B4*B5,-B2)"], ["Total of payments", "=B8*B4*B5"], ["Total interest", "=B9-B2"]];
+    inputs.range("B8:B10").numberFormat = "currency";
+    inputs.range("A7:B7").format({ bold: true, borderBottom: "medium" });
+    inputs.setColumnWidth("A", 160).setColumnWidth("B", 120);
+    const s = workbook.sheets.add("Schedule");
+    s.range("A1").values = [["Payment", "Payment ($)", "Interest", "Principal", "Balance"]];
+    s.range("A2:A361").formulas = "=ROW()-1";
+    s.range("B2:B361").formulas = "=Inputs!$B$8";
+    s.range("C2").formula = "=Inputs!$B$2*Inputs!$B$3/Inputs!$B$5";
+    s.range("C3:C361").formulas = "=E2*Inputs!$B$3/Inputs!$B$5";
+    s.range("D2:D361").formulas = "=B2-C2";
+    s.range("E2").formula = "=Inputs!$B$2-D2";
+    s.range("E3:E361").formulas = "=E2-D3";
+    s.range("B2:E361").numberFormat = "currency";
+    s.range("A1:E1").format({ bold: true, borderBottom: "medium" });
+    s.setColumnWidth("A", 80).setColumnWidth("B:E", 110);
+    s.freeze(1);
+    return inputs.range("B8:B10");

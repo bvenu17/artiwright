@@ -1,0 +1,10 @@
+id: status-005
+title: Project status with timeline
+prompt: |
+  Make a 5 to 7 slide status update for the "Atlas" data-platform migration. Done: inventory of 212 pipelines, new warehouse provisioned.
+  In progress: 64% of pipelines migrated. Next: cut-over rehearsal on 14 November, cut-over on 5 December, decommission old warehouse in January.
+  Status is amber: two vendors are late delivering connectors.
+expect:
+  slides: [5, 7]
+  nativeCharts: 0
+  facts: ["Atlas", "212", "64%", "14 November", "5 December", "amber"]

@@ -1,0 +1,150 @@
+name: release
+
+# Publishes a tagged release to npm and PyPI with trusted publishing (no stored tokens): each
+# registry checks this workflow's identity, and both packages carry signed provenance saying they
+# were built from this repository at that tag. The two Docker images, built from those same
+# packages, go to GitHub's registry (ghcr.io) with the workflow's own token.
+#
+# Nothing publishes by accident:
+# - It only runs when started by hand (Actions → release → Run workflow) with an existing tag.
+# - The publish jobs wait in the "release" environment, which needs a reviewer's approval
+#   (Settings → Environments → release → Required reviewers).
+# - npm and PyPI accept it only from this repository, set up as their trusted publisher.
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag to publish, e.g. v1.0.0"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: refs/tags/${{ inputs.tag }}
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: 10.0.x
+      - uses: astral-sh/setup-uv@37802adc94f370d6bfd71619e3f0bf239e1f3b78 # v7.6.0
+      - run: dotnet workload install wasm-tools
+      - name: Check the tag matches the versions
+        env:
+          TAG: ${{ inputs.tag }}
+        run: |
+          node scripts/check-versions.mjs
+          test "v$(node -p "require('./packages/artiwright/package.json').version")" = "$TAG"
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: pnpm engine:wasm
+      - run: pnpm pack:local
+      - run: pnpm pack:smoke
+      - run: pnpm python:vendor
+      - run: cd python && uv build
+      - run: pnpm python:test
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: npm
+          path: out/pack/artiwright-*.tgz
+          if-no-files-found: error
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: python
+          path: python/dist/
+          if-no-files-found: error
+
+  npm:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: release
+    permissions:
+      id-token: write # trusted publishing and provenance
+    steps:
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: npm
+      # A version already on npm is left alone, so a rerun only publishes what's missing. (npm's
+      # very first version of a package is published by hand: trusted publishing needs the
+      # package to exist.)
+      - name: Publish to npm
+        run: |
+          file=$(ls artiwright-*.tgz)
+          version=${file#artiwright-}
+          version=${version%.tgz}
+          if npm view "artiwright@$version" version >/dev/null 2>&1; then
+            echo "artiwright@$version is already on npm."
+          else
+            npm publish "./$file" --access public --provenance
+          fi
+
+  pypi:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: release
+    permissions:
+      id-token: write # trusted publishing and attestations
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: python
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
+        with:
+          skip-existing: true # a rerun only publishes what is missing
+
+  # The images are built from the release's own tarball and wheel, smoke-tested locked down, then
+  # pushed with the version tag and latest. A rerun pushes the same tags again.
+  container:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: release
+    permissions:
+      contents: read
+      packages: write # push to ghcr.io
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: refs/tags/${{ inputs.tag }}
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: npm
+          path: out/pack/
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: python
+          path: python/dist/
+      - name: Build and smoke-test the images
+        run: |
+          docker build -f container/Dockerfile --target mcp -t artiwright-mcp:dev .
+          docker build -f container/Dockerfile --target python -t artiwright-python:dev .
+          sh container/smoke.sh
+      - name: Push to ghcr.io
+        env:
+          TAG: ${{ inputs.tag }}
+          OWNER: ${{ github.repository_owner }}
+          ACTOR: ${{ github.actor }}
+          TOKEN: ${{ github.token }}
+        run: |
+          registry="ghcr.io/$(echo "$OWNER" | tr '[:upper:]' '[:lower:]')"
+          echo "$TOKEN" | docker login ghcr.io -u "$ACTOR" --password-stdin
+          for image in mcp python; do
+            for tag in "${TAG#v}" latest; do
+              docker tag "artiwright-$image:dev" "$registry/artiwright-$image:$tag"
+              docker push "$registry/artiwright-$image:$tag"
+            done
+          done
+          docker logout ghcr.io

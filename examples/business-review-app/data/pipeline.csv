@@ -1,0 +1,261 @@
+opportunity_id,account_name,segment,region,type,stage,probability_pct,amount_usd,created_date,close_date,close_quarter,owner,product
+OPP-5122,Summit Logistics,Mid-market,North America,New business,Closed won,100,69100,2025-10-12,2025-11-15,Q4 2025,Dana Whitfield,Audit Trail
+OPP-5137,Harbor Group,Enterprise,North America,New business,Closed lost,0,760700,2025-11-06,2025-12-13,Q4 2025,Dana Whitfield,Workflow Platform
+OPP-5233,Atlas Group,Small business,North America,New business,Closed lost,0,36500,2025-11-17,2025-12-18,Q4 2025,Luis Moreno,Approvals
+OPP-5143,Brightwater Insurance,Enterprise,North America,Expansion,Closed lost,0,456000,2025-10-16,2025-12-19,Q4 2025,Dana Whitfield,Approvals
+OPP-5206,Vista Foods,Small business,EMEA,New business,Closed lost,0,7200,2025-10-27,2025-12-22,Q4 2025,Henrik Dahl,Approvals
+OPP-5172,Beacon Health,Mid-market,North America,New business,Closed won,100,210200,2025-10-13,2025-12-24,Q4 2025,Luis Moreno,Workflow Platform
+OPP-5152,Harbor Holdings,Small business,North America,New business,Closed lost,0,23300,2025-11-09,2025-12-25,Q4 2025,Dana Whitfield,Audit Trail
+OPP-5255,Keystone Outfitters,Small business,EMEA,Expansion,Closed lost,0,28800,2025-10-25,2025-12-30,Q4 2025,Sofia Romano,Workflow Platform
+OPP-5047,Sterling Bank,Mid-market,APAC,New business,Closed lost,0,106300,2025-10-05,2026-01-02,Q1 2026,Kenji Watanabe,Audit Trail
+OPP-5148,Vista Holdings,Mid-market,North America,New business,Closed lost,0,60600,2025-11-02,2026-01-02,Q1 2026,Dana Whitfield,Approvals
+OPP-5196,Sterling Bank,Enterprise,North America,New business,Closed lost,0,449800,2025-10-27,2026-01-04,Q1 2026,Grace Kim,Workflow Platform
+OPP-5200,Delta Logistics,Small business,North America,New business,Closed lost,0,11600,2025-10-13,2026-01-07,Q1 2026,Owen Patel,Approvals
+OPP-5166,Vista Partners,Small business,APAC,New business,Closed lost,0,20900,2025-11-21,2026-01-11,Q1 2026,Mei Lin,Approvals
+OPP-5209,Crescent Foods,Enterprise,EMEA,New business,Closed won,100,758500,2025-11-24,2026-01-11,Q1 2026,Claire Dubois,Analytics add-on
+OPP-5118,Summit Logistics,Small business,North America,New business,Closed lost,0,22400,2025-11-15,2026-01-12,Q1 2026,Owen Patel,Approvals
+OPP-5140,Yarrow Energy,Enterprise,North America,Expansion,Closed won,100,356100,2025-11-21,2026-01-12,Q1 2026,Grace Kim,Approvals
+OPP-5021,Bluewater Credit Union,Mid-market,North America,Expansion,Closed won,100,149200,2025-10-17,2026-01-15,Q1 2026,Dana Whitfield,Workflow Platform
+OPP-5222,Beacon Health,Mid-market,North America,New business,Closed lost,0,151600,2025-10-27,2026-01-15,Q1 2026,Grace Kim,Analytics add-on
+OPP-5010,Novari Insurance,Enterprise,EMEA,Expansion,Closed lost,0,279900,2025-12-02,2026-01-16,Q1 2026,Sofia Romano,Audit Trail
+OPP-5001,Ridgeway Logistics,Mid-market,North America,Expansion,Closed won,100,183800,2025-12-06,2026-01-17,Q1 2026,Grace Kim,Approvals
+OPP-5238,Delta Health,Mid-market,North America,New business,Closed won,100,90000,2025-11-13,2026-01-18,Q1 2026,Grace Kim,Approvals
+OPP-5258,Cobalt Medical Group,Small business,North America,Expansion,Closed lost,0,31300,2025-10-03,2026-01-24,Q1 2026,Grace Kim,Audit Trail
+OPP-5002,Sterling Logistics,Enterprise,APAC,New business,Closed lost,0,285500,2025-10-08,2026-01-28,Q1 2026,Mei Lin,Workflow Platform
+OPP-5011,Crescent Partners,Small business,North America,New business,Closed lost,0,29500,2025-12-22,2026-01-28,Q1 2026,Owen Patel,Analytics add-on
+OPP-5244,Crescent Holdings,Small business,North America,New business,Closed lost,0,32800,2025-11-29,2026-02-01,Q1 2026,Dana Whitfield,Audit Trail
+OPP-5136,Alder Industries,Enterprise,EMEA,Expansion,Closed won,100,532700,2025-11-19,2026-02-04,Q1 2026,Claire Dubois,Audit Trail
+OPP-5063,Sterling Logistics,Small business,EMEA,New business,Closed lost,0,30200,2025-11-17,2026-02-05,Q1 2026,Henrik Dahl,Audit Trail
+OPP-5072,Beacon Partners,Mid-market,North America,New business,Closed lost,0,131800,2025-11-29,2026-02-06,Q1 2026,Dana Whitfield,Audit Trail
+OPP-5141,Vista Bank,Small business,North America,New business,Closed won,100,5600,2026-01-07,2026-02-07,Q1 2026,Luis Moreno,Analytics add-on
+OPP-5190,Tidewater Utilities,Mid-market,North America,Expansion,Closed lost,0,191400,2025-12-23,2026-02-07,Q1 2026,Dana Whitfield,Approvals
+OPP-5134,Yarrow Power,Enterprise,North America,Expansion,Closed won,100,158000,2026-01-11,2026-02-10,Q1 2026,Luis Moreno,Approvals
+OPP-5146,Foxglove Clinics,Mid-market,North America,Expansion,Closed lost,0,94700,2025-10-07,2026-02-19,Q1 2026,Grace Kim,Audit Trail
+OPP-5093,Aurora Bank,Mid-market,North America,New business,Closed lost,0,116400,2025-12-29,2026-02-23,Q1 2026,Grace Kim,Audit Trail
+OPP-5156,Brightwater Outfitters,Mid-market,EMEA,Expansion,Closed lost,0,60000,2026-01-06,2026-02-23,Q1 2026,Claire Dubois,Audit Trail
+OPP-5170,Vista Logistics,Enterprise,EMEA,New business,Closed lost,0,627600,2025-10-22,2026-02-23,Q1 2026,Claire Dubois,Approvals
+OPP-5219,Vista Logistics,Enterprise,North America,New business,Closed lost,0,254700,2025-10-29,2026-02-24,Q1 2026,Grace Kim,Approvals
+OPP-5082,Yarrow Mutual,Mid-market,North America,Expansion,Closed lost,0,47600,2025-10-26,2026-02-26,Q1 2026,Grace Kim,Approvals
+OPP-5099,Redfern Mutual,Mid-market,North America,Expansion,Closed lost,0,107400,2025-10-14,2026-02-28,Q1 2026,Dana Whitfield,Analytics add-on
+OPP-5171,Beacon Health,Enterprise,North America,New business,Closed won,100,880900,2026-01-20,2026-02-28,Q1 2026,Luis Moreno,Audit Trail
+OPP-5031,Tidewater Capital,Small business,North America,Expansion,Closed lost,0,34700,2025-10-01,2026-03-01,Q1 2026,Grace Kim,Analytics add-on
+OPP-5103,Atlas Health,Small business,North America,New business,Closed lost,0,15500,2025-11-25,2026-03-01,Q1 2026,Owen Patel,Audit Trail
+OPP-5080,Hollis Credit Union,Mid-market,North America,Expansion,Closed won,100,71700,2025-12-11,2026-03-03,Q1 2026,Grace Kim,Workflow Platform
+OPP-5119,Cobalt Medical Group,Small business,North America,Expansion,Closed lost,0,15900,2025-10-29,2026-03-03,Q1 2026,Grace Kim,Workflow Platform
+OPP-5232,Ashgrove Bank,Mid-market,APAC,Expansion,Closed won,100,160600,2025-10-16,2026-03-03,Q1 2026,Mei Lin,Approvals
+OPP-5059,Hollis Clinics,Small business,EMEA,Expansion,Closed lost,0,20800,2025-12-14,2026-03-06,Q1 2026,Sofia Romano,Workflow Platform
+OPP-5030,Evermont Medical Group,Small business,North America,Expansion,Closed lost,0,15700,2025-10-26,2026-03-08,Q1 2026,Owen Patel,Audit Trail
+OPP-5071,Northgate Energy,Mid-market,North America,Expansion,Closed won,100,152500,2025-11-16,2026-03-10,Q1 2026,Owen Patel,Audit Trail
+OPP-5109,Vista Holdings,Mid-market,North America,New business,Closed lost,0,129000,2026-01-04,2026-03-11,Q1 2026,Grace Kim,Approvals
+OPP-5025,Kestrel Freight,Mid-market,EMEA,Expansion,Closed won,100,63700,2026-01-23,2026-03-12,Q1 2026,Henrik Dahl,Audit Trail
+OPP-5068,Vista Partners,Mid-market,North America,New business,Closed lost,0,167500,2025-11-26,2026-03-12,Q1 2026,Owen Patel,Workflow Platform
+OPP-5114,Silverline Outfitters,Mid-market,North America,Expansion,Closed won,100,128300,2025-11-10,2026-03-12,Q1 2026,Dana Whitfield,Audit Trail
+OPP-5013,Northgate Freight,Small business,EMEA,Expansion,Closed lost,0,16600,2025-11-03,2026-03-15,Q1 2026,Sofia Romano,Analytics add-on
+OPP-5215,Bluewater Industries,Enterprise,EMEA,Expansion,Closed lost,0,862600,2026-02-08,2026-03-20,Q1 2026,Henrik Dahl,Approvals
+OPP-5107,Vista Holdings,Mid-market,North America,New business,Closed lost,0,48300,2026-02-02,2026-03-21,Q1 2026,Owen Patel,Workflow Platform
+OPP-5198,Juniper Logistics,Small business,North America,Expansion,Closed lost,0,21000,2026-01-27,2026-03-21,Q1 2026,Owen Patel,Approvals
+OPP-5236,Beacon Bank,Enterprise,North America,New business,Closed won,100,478800,2025-11-05,2026-03-21,Q1 2026,Luis Moreno,Audit Trail
+OPP-5250,Crescent Foods,Small business,North America,New business,Closed won,100,6000,2025-12-04,2026-03-21,Q1 2026,Dana Whitfield,Workflow Platform
+OPP-5009,Sterling Health,Enterprise,North America,New business,Closed won,100,610500,2025-11-21,2026-03-23,Q1 2026,Owen Patel,Workflow Platform
+OPP-5221,Beacon Group,Mid-market,North America,New business,Closed lost,0,201600,2025-11-30,2026-03-23,Q1 2026,Dana Whitfield,Approvals
+OPP-5037,Summit Health,Small business,EMEA,New business,Closed lost,0,32900,2025-11-22,2026-03-25,Q1 2026,Claire Dubois,Audit Trail
+OPP-5228,Keystone Markets,Mid-market,North America,Expansion,Closed won,100,87300,2025-11-09,2026-03-25,Q1 2026,Grace Kim,Approvals
+OPP-5240,Crescent Foods,Small business,North America,New business,Closed won,100,29200,2025-12-26,2026-03-25,Q1 2026,Dana Whitfield,Analytics add-on
+OPP-5234,Sterling Bank,Small business,North America,New business,Closed lost,0,36500,2025-12-29,2026-03-28,Q1 2026,Luis Moreno,Workflow Platform
+OPP-5073,Cascade Foods,Small business,North America,New business,Closed won,100,38200,2025-10-22,2026-03-30,Q1 2026,Grace Kim,Analytics add-on
+OPP-5078,Beacon Group,Enterprise,North America,New business,Closed lost,0,386800,2026-01-19,2026-04-03,Q2 2026,Owen Patel,Approvals
+OPP-5158,Aurora Group,Small business,North America,New business,Closed won,100,37500,2026-03-01,2026-04-03,Q2 2026,Grace Kim,Audit Trail
+OPP-5056,Atlas Holdings,Mid-market,North America,New business,Closed lost,0,142500,2026-01-11,2026-04-04,Q2 2026,Owen Patel,Analytics add-on
+OPP-5177,Harbor Partners,Enterprise,North America,New business,Closed lost,0,317500,2025-11-11,2026-04-05,Q2 2026,Luis Moreno,Approvals
+OPP-5192,Crescent Partners,Small business,North America,New business,Closed lost,0,32300,2025-12-29,2026-04-05,Q2 2026,Luis Moreno,Workflow Platform
+OPP-5096,Bluewater Clinics,Small business,APAC,Expansion,Closed lost,0,28900,2025-10-31,2026-04-06,Q2 2026,Kenji Watanabe,Workflow Platform
+OPP-5019,Zephyrine Industries,Enterprise,North America,Expansion,Closed lost,0,238500,2026-03-02,2026-04-07,Q2 2026,Dana Whitfield,Approvals
+OPP-5066,Delta Foods,Enterprise,North America,New business,Closed lost,0,198500,2026-03-03,2026-04-10,Q2 2026,Dana Whitfield,Audit Trail
+OPP-5259,Sterling Health,Mid-market,North America,New business,Closed lost,0,187400,2026-02-18,2026-04-10,Q2 2026,Dana Whitfield,Approvals
+OPP-5055,Aurora Logistics,Small business,North America,New business,Closed lost,0,18700,2026-03-10,2026-04-11,Q2 2026,Grace Kim,Workflow Platform
+OPP-5110,Beacon Health,Mid-market,EMEA,New business,Closed won,100,139000,2025-11-04,2026-04-11,Q2 2026,Sofia Romano,Analytics add-on
+OPP-5128,Bluewater Industries,Enterprise,EMEA,Expansion,Closed lost,0,279100,2025-11-14,2026-04-11,Q2 2026,Claire Dubois,Workflow Platform
+OPP-5211,Harbor Health,Enterprise,EMEA,New business,Closed lost,0,345200,2026-01-24,2026-04-11,Q2 2026,Henrik Dahl,Analytics add-on
+OPP-5173,Atlas Logistics,Small business,EMEA,New business,Closed won,100,20900,2026-01-17,2026-04-12,Q2 2026,Henrik Dahl,Analytics add-on
+OPP-5159,Stonebridge Energy,Small business,North America,Expansion,Closed lost,0,13100,2025-12-10,2026-04-13,Q2 2026,Grace Kim,Approvals
+OPP-5201,Summit Logistics,Mid-market,EMEA,New business,Closed won,100,73000,2026-02-11,2026-04-15,Q2 2026,Henrik Dahl,Audit Trail
+OPP-5195,Aurora Logistics,Enterprise,EMEA,New business,Closed lost,0,688400,2026-02-12,2026-04-16,Q2 2026,Henrik Dahl,Analytics add-on
+OPP-5017,Ivory Gate Health,Small business,North America,Expansion,Closed lost,0,26000,2026-02-05,2026-04-17,Q2 2026,Owen Patel,Approvals
+OPP-5160,Bluewater Clinics,Small business,APAC,Expansion,Closed won,100,17700,2026-02-05,2026-04-18,Q2 2026,Kenji Watanabe,Approvals
+OPP-5016,Quarryside Capital,Small business,EMEA,Expansion,Closed lost,0,14200,2026-02-14,2026-04-19,Q2 2026,Henrik Dahl,Workflow Platform
+OPP-5077,Calder Retail,Enterprise,North America,Expansion,Closed won,100,724500,2026-01-20,2026-04-19,Q2 2026,Dana Whitfield,Approvals
+OPP-5199,Cascade Partners,Enterprise,North America,New business,Closed won,100,321700,2025-11-25,2026-04-21,Q2 2026,Owen Patel,Audit Trail
+OPP-5005,Redfern Freight,Small business,EMEA,Expansion,Closed lost,0,29600,2026-03-10,2026-04-23,Q2 2026,Henrik Dahl,Approvals
+OPP-5237,Foxglove Systems,Small business,EMEA,Expansion,Closed won,100,35300,2026-02-03,2026-04-24,Q2 2026,Henrik Dahl,Analytics add-on
+OPP-5088,Cascade Group,Enterprise,APAC,New business,Closed lost,0,591700,2025-11-26,2026-04-26,Q2 2026,Mei Lin,Approvals
+OPP-5179,Crescent Bank,Mid-market,North America,New business,Closed won,100,101600,2025-12-10,2026-04-26,Q2 2026,Grace Kim,Workflow Platform
+OPP-5235,Glenmoor Manufacturing,Small business,North America,Expansion,Closed lost,0,19300,2026-01-19,2026-04-28,Q2 2026,Dana Whitfield,Analytics add-on
+OPP-5033,Stonebridge Utilities,Small business,North America,Expansion,Closed lost,0,23600,2026-03-14,2026-05-01,Q2 2026,Luis Moreno,Audit Trail
+OPP-5249,Beacon Bank,Enterprise,North America,New business,Closed lost,0,151100,2025-12-16,2026-05-06,Q2 2026,Owen Patel,Analytics add-on
+OPP-5085,Tidewater Manufacturing,Enterprise,North America,Expansion,Closed won,100,578300,2026-02-07,2026-05-07,Q2 2026,Luis Moreno,Analytics add-on
+OPP-5253,Crescent Bank,Mid-market,North America,New business,Closed lost,0,148200,2026-03-29,2026-05-13,Q2 2026,Dana Whitfield,Analytics add-on
+OPP-5018,Delta Bank,Small business,EMEA,New business,Closed lost,0,35100,2026-04-03,2026-05-14,Q2 2026,Sofia Romano,Analytics add-on
+OPP-5193,Beacon Partners,Enterprise,North America,New business,Closed won,100,527400,2025-12-16,2026-05-15,Q2 2026,Grace Kim,Audit Trail
+OPP-5097,Harbor Health,Small business,North America,New business,Closed lost,0,31000,2026-03-09,2026-05-16,Q2 2026,Dana Whitfield,Audit Trail
+OPP-5126,Sterling Health,Small business,North America,New business,Closed won,100,4800,2026-01-16,2026-05-16,Q2 2026,Luis Moreno,Audit Trail
+OPP-5087,Dunmore Markets,Small business,EMEA,Expansion,Closed lost,0,36500,2026-01-25,2026-05-21,Q2 2026,Henrik Dahl,Audit Trail
+OPP-5150,Yarrow Health,Small business,North America,Expansion,Closed lost,0,10000,2025-12-30,2026-05-21,Q2 2026,Grace Kim,Analytics add-on
+OPP-5057,Delta Group,Small business,North America,New business,Closed lost,0,8500,2026-01-01,2026-05-22,Q2 2026,Luis Moreno,Workflow Platform
+OPP-5020,Vista Group,Mid-market,North America,New business,Closed lost,0,47100,2025-12-26,2026-05-23,Q2 2026,Grace Kim,Analytics add-on
+OPP-5138,Summit Health,Small business,North America,New business,Closed lost,0,11500,2026-04-22,2026-05-23,Q2 2026,Luis Moreno,Analytics add-on
+OPP-5188,Pinecrest Transit Authority,Small business,North America,Expansion,Closed lost,0,29000,2026-03-11,2026-05-24,Q2 2026,Luis Moreno,Analytics add-on
+OPP-5165,Atlas Logistics,Enterprise,North America,New business,Closed won,100,856100,2026-01-19,2026-05-25,Q2 2026,Dana Whitfield,Approvals
+OPP-5061,Driftwood Labs,Mid-market,North America,Expansion,Closed lost,0,181500,2026-02-28,2026-05-28,Q2 2026,Luis Moreno,Audit Trail
+OPP-5147,Foxglove Components,Enterprise,North America,Expansion,Closed lost,0,535000,2026-01-31,2026-05-28,Q2 2026,Dana Whitfield,Workflow Platform
+OPP-5064,Aurora Bank,Small business,North America,New business,Closed lost,0,11600,2026-03-30,2026-05-30,Q2 2026,Dana Whitfield,Audit Trail
+OPP-5095,Vista Health,Enterprise,EMEA,New business,Closed won,100,635700,2026-02-14,2026-05-30,Q2 2026,Claire Dubois,Analytics add-on
+OPP-5185,Alder Health,Enterprise,North America,Expansion,Closed lost,0,400500,2026-01-28,2026-06-01,Q2 2026,Owen Patel,Audit Trail
+OPP-5003,Cascade Logistics,Small business,North America,New business,Closed won,100,18900,2026-03-22,2026-06-04,Q2 2026,Dana Whitfield,Workflow Platform
+OPP-5079,Harbor Bank,Enterprise,EMEA,New business,Closed won,100,311000,2026-04-27,2026-06-04,Q2 2026,Claire Dubois,Approvals
+OPP-5194,Elmstead Energy,Small business,EMEA,Expansion,Closed won,100,7000,2026-02-10,2026-06-05,Q2 2026,Sofia Romano,Audit Trail
+OPP-5248,Crescent Partners,Mid-market,APAC,New business,Closed won,100,113000,2026-03-09,2026-06-05,Q2 2026,Kenji Watanabe,Workflow Platform
+OPP-5218,Northgate Energy,Mid-market,North America,Expansion,Closed lost,0,91900,2026-03-07,2026-06-09,Q2 2026,Owen Patel,Audit Trail
+OPP-5212,Crescent Logistics,Small business,North America,New business,Closed won,100,33300,2026-01-08,2026-06-12,Q2 2026,Grace Kim,Approvals
+OPP-5029,Cascade Foods,Small business,North America,New business,Closed lost,0,33700,2026-02-08,2026-06-14,Q2 2026,Dana Whitfield,Workflow Platform
+OPP-5065,Atlas Group,Small business,APAC,New business,Closed won,100,14900,2026-01-11,2026-06-14,Q2 2026,Kenji Watanabe,Approvals
+OPP-5098,Summit Partners,Small business,North America,New business,Closed won,100,18100,2026-01-05,2026-06-14,Q2 2026,Grace Kim,Approvals
+OPP-5164,Delta Group,Small business,North America,New business,Closed lost,0,12600,2026-02-14,2026-06-16,Q2 2026,Grace Kim,Workflow Platform
+OPP-5184,Bellweather Industries,Mid-market,North America,Expansion,Closed won,100,214500,2026-01-28,2026-06-17,Q2 2026,Owen Patel,Analytics add-on
+OPP-5216,Ashgrove Capital,Mid-market,North America,Expansion,Closed won,100,147400,2026-02-14,2026-06-17,Q2 2026,Owen Patel,Analytics add-on
+OPP-5026,Tidewater Manufacturing,Enterprise,North America,Expansion,Closed won,100,735800,2026-01-09,2026-06-18,Q2 2026,Grace Kim,Audit Trail
+OPP-5041,Sterling Holdings,Small business,North America,New business,Closed won,100,34000,2026-03-15,2026-06-18,Q2 2026,Dana Whitfield,Analytics add-on
+OPP-5102,Harbor Bank,Enterprise,North America,New business,Closed won,100,815200,2026-04-03,2026-06-19,Q2 2026,Owen Patel,Approvals
+OPP-5178,Quarryside Health,Mid-market,EMEA,Expansion,Closed won,100,203800,2026-04-27,2026-06-20,Q2 2026,Sofia Romano,Workflow Platform
+OPP-5028,Sterling Health,Small business,North America,New business,Closed lost,0,17900,2026-04-15,2026-06-22,Q2 2026,Owen Patel,Approvals
+OPP-5163,Atlas Group,Enterprise,EMEA,New business,Closed lost,0,840000,2026-04-26,2026-06-25,Q2 2026,Sofia Romano,Analytics add-on
+OPP-5091,Alder Capital,Small business,North America,Expansion,Closed lost,0,16000,2026-04-11,2026-06-27,Q2 2026,Luis Moreno,Audit Trail
+OPP-5231,Sterling Bank,Small business,EMEA,New business,Closed lost,0,9600,2026-01-19,2026-06-28,Q2 2026,Sofia Romano,Approvals
+OPP-5038,Silverline County,Small business,EMEA,Expansion,Closed won,100,20100,2026-02-18,2026-06-29,Q2 2026,Sofia Romano,Analytics add-on
+OPP-5181,Summit Foods,Enterprise,EMEA,New business,Closed lost,0,866100,2026-04-14,2026-06-29,Q2 2026,Claire Dubois,Approvals
+OPP-5226,Halcyon Health,Enterprise,North America,Expansion,Closed won,100,347000,2026-05-08,2026-06-30,Q2 2026,Grace Kim,Workflow Platform
+OPP-5042,Harbor Bank,Enterprise,North America,New business,Closed lost,0,679600,2026-02-26,2026-07-01,Q3 2026,Owen Patel,Audit Trail
+OPP-5203,Marlow Transit Authority,Mid-market,EMEA,Expansion,Closed won,100,90900,2026-02-03,2026-07-01,Q3 2026,Claire Dubois,Audit Trail
+OPP-5022,Delta Foods,Enterprise,North America,New business,Closed lost,0,157700,2026-05-09,2026-07-04,Q3 2026,Grace Kim,Workflow Platform
+OPP-5049,Delta Foods,Small business,North America,New business,Closed lost,0,11200,2026-05-21,2026-07-04,Q3 2026,Grace Kim,Analytics add-on
+OPP-5139,Delta Logistics,Mid-market,North America,New business,Closed lost,0,46400,2026-05-08,2026-07-05,Q3 2026,Grace Kim,Workflow Platform
+OPP-5014,Foxglove Systems,Small business,EMEA,Expansion,Closed won,100,4700,2026-04-11,2026-07-07,Q3 2026,Claire Dubois,Analytics add-on
+OPP-5162,Harbor Bank,Enterprise,North America,New business,Closed won,100,488600,2026-04-08,2026-07-07,Q3 2026,Owen Patel,Workflow Platform
+OPP-5176,Beacon Holdings,Mid-market,EMEA,New business,Closed lost,0,219700,2026-05-02,2026-07-09,Q3 2026,Sofia Romano,Audit Trail
+OPP-5223,Cascade Health,Mid-market,North America,New business,Closed lost,0,89200,2026-03-13,2026-07-09,Q3 2026,Grace Kim,Workflow Platform
+OPP-5125,Ivory Gate Health,Small business,North America,Expansion,Closed lost,0,33600,2026-03-22,2026-07-11,Q3 2026,Luis Moreno,Workflow Platform
+OPP-5174,Vista Group,Mid-market,North America,New business,Closed won,100,157000,2026-04-27,2026-07-11,Q3 2026,Dana Whitfield,Audit Trail
+OPP-5081,Foxglove Components,Enterprise,North America,Expansion,Closed lost,0,727800,2026-06-03,2026-07-12,Q3 2026,Dana Whitfield,Workflow Platform
+OPP-5043,Dunmore Retail,Enterprise,North America,Expansion,Closed lost,0,593800,2026-03-01,2026-07-13,Q3 2026,Grace Kim,Audit Trail
+OPP-5100,Harrow Manufacturing,Small business,North America,Expansion,Closed lost,0,34000,2026-04-03,2026-07-13,Q3 2026,Owen Patel,Workflow Platform
+OPP-5155,Delta Group,Mid-market,North America,New business,Closed won,100,69700,2026-04-17,2026-07-13,Q3 2026,Grace Kim,Audit Trail
+OPP-5127,Harbor Partners,Small business,North America,New business,Closed won,100,8000,2026-05-12,2026-07-15,Q3 2026,Owen Patel,Workflow Platform
+OPP-5133,Delta Group,Small business,North America,New business,Closed lost,0,30700,2026-04-19,2026-07-15,Q3 2026,Dana Whitfield,Approvals
+OPP-5124,Aurora Bank,Small business,North America,New business,Closed lost,0,34900,2026-05-21,2026-07-16,Q3 2026,Grace Kim,Analytics add-on
+OPP-5040,Vista Bank,Small business,North America,New business,Closed won,100,11200,2026-04-14,2026-07-17,Q3 2026,Grace Kim,Workflow Platform
+OPP-5048,Harbor Bank,Small business,North America,New business,Closed won,100,34500,2026-05-24,2026-07-23,Q3 2026,Dana Whitfield,Workflow Platform
+OPP-5197,Beacon Bank,Mid-market,EMEA,New business,Closed won,100,58900,2026-05-30,2026-07-23,Q3 2026,Claire Dubois,Analytics add-on
+OPP-5145,Beacon Partners,Enterprise,EMEA,New business,Closed lost,0,630100,2026-05-15,2026-07-25,Q3 2026,Henrik Dahl,Audit Trail
+OPP-5115,Crescent Health,Mid-market,EMEA,New business,Closed won,100,114700,2026-02-18,2026-07-26,Q3 2026,Claire Dubois,Workflow Platform
+OPP-5121,Delta Group,Mid-market,North America,New business,Closed lost,0,67600,2026-06-22,2026-07-26,Q3 2026,Luis Moreno,Audit Trail
+OPP-5004,Atlas Foods,Small business,North America,New business,Closed lost,0,35400,2026-04-23,2026-07-27,Q3 2026,Dana Whitfield,Audit Trail
+OPP-5157,Aurora Partners,Small business,North America,New business,Closed lost,0,6100,2026-06-04,2026-07-28,Q3 2026,Grace Kim,Workflow Platform
+OPP-5245,Summit Holdings,Small business,EMEA,New business,Closed lost,0,23200,2026-06-24,2026-07-29,Q3 2026,Henrik Dahl,Analytics add-on
+OPP-5247,Summit Holdings,Small business,North America,New business,Closed won,100,28800,2026-02-25,2026-07-31,Q3 2026,Dana Whitfield,Workflow Platform
+OPP-5008,Bellweather Systems,Enterprise,EMEA,Expansion,Closed lost,0,401900,2026-03-08,2026-08-01,Q3 2026,Claire Dubois,Audit Trail
+OPP-5012,Quarryside Medical Group,Mid-market,EMEA,Expansion,Closed lost,0,91500,2026-03-26,2026-08-02,Q3 2026,Sofia Romano,Workflow Platform
+OPP-5251,Crescent Group,Enterprise,North America,New business,Closed won,100,274000,2026-05-26,2026-08-05,Q3 2026,Grace Kim,Approvals
+OPP-5101,Crescent Partners,Small business,EMEA,New business,Closed won,100,30600,2026-06-22,2026-08-06,Q3 2026,Sofia Romano,Audit Trail
+OPP-5000,Aurora Health,Small business,North America,New business,Closed lost,0,14200,2026-05-18,2026-08-07,Q3 2026,Dana Whitfield,Approvals
+OPP-5241,Harbor Holdings,Enterprise,North America,New business,Closed lost,0,482900,2026-03-30,2026-08-07,Q3 2026,Dana Whitfield,Workflow Platform
+OPP-5032,Elmstead Health,Mid-market,EMEA,Expansion,Closed lost,0,104800,2026-04-12,2026-08-10,Q3 2026,Claire Dubois,Audit Trail
+OPP-5131,Aurora Bank,Enterprise,North America,New business,Closed lost,0,644900,2026-05-29,2026-08-10,Q3 2026,Luis Moreno,Analytics add-on
+OPP-5024,Bluewater Outfitters,Small business,North America,Expansion,Closed lost,0,34200,2026-06-14,2026-08-11,Q3 2026,Dana Whitfield,Audit Trail
+OPP-5092,Cascade Health,Mid-market,North America,New business,Closed won,100,196500,2026-03-07,2026-08-11,Q3 2026,Luis Moreno,Approvals
+OPP-5149,Foxglove Systems,Small business,EMEA,Expansion,Closed lost,0,11900,2026-06-23,2026-08-14,Q3 2026,Sofia Romano,Audit Trail
+OPP-5208,Vista Health,Small business,EMEA,New business,Closed won,100,29100,2026-06-24,2026-08-14,Q3 2026,Claire Dubois,Workflow Platform
+OPP-5243,Vista Logistics,Small business,North America,New business,Closed lost,0,28400,2026-04-23,2026-08-14,Q3 2026,Grace Kim,Approvals
+OPP-5015,Delta Holdings,Mid-market,North America,New business,Closed won,100,218900,2026-05-06,2026-08-15,Q3 2026,Luis Moreno,Approvals
+OPP-5053,Harbor Bank,Mid-market,North America,New business,Closed won,100,55000,2026-05-12,2026-08-15,Q3 2026,Luis Moreno,Audit Trail
+OPP-5083,Harrow Manufacturing,Small business,North America,Expansion,Closed won,100,29000,2026-06-12,2026-08-15,Q3 2026,Grace Kim,Workflow Platform
+OPP-5161,Delta Bank,Small business,North America,New business,Closed won,100,36100,2026-04-15,2026-08-16,Q3 2026,Grace Kim,Workflow Platform
+OPP-5144,Evermont Medical Group,Small business,North America,Expansion,Closed lost,0,13100,2026-05-15,2026-08-18,Q3 2026,Grace Kim,Audit Trail
+OPP-5006,Delta Partners,Enterprise,EMEA,New business,Closed won,100,402100,2026-06-29,2026-08-21,Q3 2026,Henrik Dahl,Approvals
+OPP-5254,Silverline Medical Group,Small business,North America,Expansion,Closed lost,0,35700,2026-07-22,2026-08-24,Q3 2026,Grace Kim,Analytics add-on
+OPP-5129,Sterling Health,Mid-market,North America,New business,Closed won,100,68800,2026-06-06,2026-08-27,Q3 2026,Grace Kim,Analytics add-on
+OPP-5039,Crescent Bank,Small business,North America,New business,Closed won,100,8700,2026-06-22,2026-08-29,Q3 2026,Owen Patel,Approvals
+OPP-5070,Northgate Transit Authority,Small business,North America,Expansion,Closed won,100,30200,2026-05-01,2026-08-29,Q3 2026,Luis Moreno,Audit Trail
+OPP-5117,Delta Holdings,Mid-market,EMEA,New business,Closed won,100,62900,2026-07-23,2026-08-29,Q3 2026,Claire Dubois,Audit Trail
+OPP-5027,Aurora Logistics,Enterprise,EMEA,New business,Closed lost,0,658400,2026-05-21,2026-08-31,Q3 2026,Claire Dubois,Audit Trail
+OPP-5116,Atlas Group,Enterprise,North America,New business,Closed won,100,850300,2026-06-05,2026-08-31,Q3 2026,Grace Kim,Approvals
+OPP-5210,Harbor Bank,Mid-market,North America,New business,Closed won,100,199300,2026-05-07,2026-08-31,Q3 2026,Owen Patel,Workflow Platform
+OPP-5252,Harbor Holdings,Mid-market,North America,New business,Closed won,100,74200,2026-04-19,2026-08-31,Q3 2026,Dana Whitfield,Approvals
+OPP-5230,Granite Credit Union,Enterprise,North America,Expansion,Closed lost,0,402100,2026-07-10,2026-09-06,Q3 2026,Dana Whitfield,Approvals
+OPP-5076,Marlow Health,Mid-market,EMEA,Expansion,Closed lost,0,50800,2026-05-06,2026-09-13,Q3 2026,Claire Dubois,Workflow Platform
+OPP-5207,Stonebridge County,Enterprise,EMEA,Expansion,Closed won,100,653600,2026-07-13,2026-09-14,Q3 2026,Sofia Romano,Audit Trail
+OPP-5069,Crescent Foods,Small business,North America,New business,Closed won,100,5400,2026-04-20,2026-09-15,Q3 2026,Dana Whitfield,Analytics add-on
+OPP-5089,Beacon Holdings,Mid-market,North America,New business,Closed lost,0,85500,2026-04-20,2026-09-16,Q3 2026,Dana Whitfield,Audit Trail
+OPP-5227,Pinecrest Freight,Mid-market,North America,Expansion,Closed won,100,197800,2026-08-06,2026-09-19,Q3 2026,Owen Patel,Approvals
+OPP-5045,Beacon Group,Small business,North America,New business,Closed lost,0,18900,2026-05-17,2026-09-21,Q3 2026,Dana Whitfield,Workflow Platform
+OPP-5046,Atlas Logistics,Small business,North America,New business,Closed lost,0,10300,2026-05-12,2026-09-25,Q3 2026,Dana Whitfield,Analytics add-on
+OPP-5058,Aurora Logistics,Small business,North America,New business,Closed lost,0,28300,2026-07-15,2026-09-25,Q3 2026,Grace Kim,Approvals
+OPP-5113,Cascade Foods,Small business,North America,New business,Closed lost,0,36500,2026-06-18,2026-09-25,Q3 2026,Grace Kim,Workflow Platform
+OPP-5090,Dunmore Power,Mid-market,EMEA,Expansion,Closed lost,0,183400,2026-05-15,2026-09-26,Q3 2026,Sofia Romano,Approvals
+OPP-5183,Aurora Health,Small business,North America,New business,Closed lost,0,29500,2026-06-01,2026-09-26,Q3 2026,Luis Moreno,Analytics add-on
+OPP-5034,Marlow Health,Mid-market,EMEA,Expansion,Closed lost,0,120600,2026-05-31,2026-09-27,Q3 2026,Sofia Romano,Approvals
+OPP-5050,Harbor Bank,Enterprise,North America,New business,Closed lost,0,757100,2026-07-26,2026-09-29,Q3 2026,Luis Moreno,Audit Trail
+OPP-5189,Summit Bank,Mid-market,North America,New business,Closed lost,0,163900,2026-07-09,2026-09-29,Q3 2026,Luis Moreno,Audit Trail
+OPP-5054,Glenmoor Manufacturing,Small business,North America,Expansion,Closed lost,0,32900,2026-07-26,2026-09-30,Q3 2026,Luis Moreno,Analytics add-on
+OPP-5060,Summit Logistics,Enterprise,North America,New business,Closed won,100,164200,2026-05-15,2026-09-30,Q3 2026,Luis Moreno,Workflow Platform
+OPP-5036,Atlas Partners,Small business,North America,New business,Discovery,10,17000,2026-08-24,2026-10-04,Q4 2026,Owen Patel,Workflow Platform
+OPP-5130,Crescent Partners,Enterprise,EMEA,New business,Proposal,30,838000,2026-05-14,2026-10-07,Q4 2026,Claire Dubois,Analytics add-on
+OPP-5051,Aurora Partners,Mid-market,North America,New business,Proposal,30,46500,2026-07-03,2026-10-11,Q4 2026,Owen Patel,Audit Trail
+OPP-5132,Elmstead Retail,Small business,North America,Expansion,Discovery,10,21900,2026-08-07,2026-10-12,Q4 2026,Owen Patel,Workflow Platform
+OPP-5120,Crescent Health,Small business,EMEA,New business,Discovery,10,26200,2026-05-21,2026-10-14,Q4 2026,Sofia Romano,Analytics add-on
+OPP-5204,Keystone County,Small business,North America,Expansion,Negotiation,60,7800,2026-06-28,2026-10-15,Q4 2026,Dana Whitfield,Analytics add-on
+OPP-5106,Westbrook Medical Group,Small business,North America,Expansion,Discovery,10,31800,2026-08-19,2026-10-19,Q4 2026,Dana Whitfield,Audit Trail
+OPP-5108,Crescent Logistics,Mid-market,APAC,New business,Negotiation,60,105000,2026-08-21,2026-10-20,Q4 2026,Mei Lin,Analytics add-on
+OPP-5257,Atlas Foods,Small business,North America,New business,Discovery,10,17600,2026-08-11,2026-10-21,Q4 2026,Grace Kim,Approvals
+OPP-5191,Harbor Logistics,Enterprise,North America,New business,Discovery,10,742700,2026-07-15,2026-10-22,Q4 2026,Luis Moreno,Workflow Platform
+OPP-5094,Sterling Logistics,Small business,North America,New business,Discovery,10,31100,2026-06-21,2026-10-25,Q4 2026,Grace Kim,Analytics add-on
+OPP-5104,Cascade Health,Enterprise,EMEA,New business,Proposal,30,727300,2026-06-14,2026-10-26,Q4 2026,Henrik Dahl,Workflow Platform
+OPP-5256,Tidewater Insurance,Small business,North America,Expansion,Negotiation,60,17000,2026-09-25,2026-10-26,Q4 2026,Luis Moreno,Analytics add-on
+OPP-5224,Sterling Group,Small business,North America,New business,Proposal,30,35700,2026-06-05,2026-10-27,Q4 2026,Luis Moreno,Approvals
+OPP-5086,Alder Assurance,Small business,North America,Expansion,Proposal,30,32200,2026-09-16,2026-10-28,Q4 2026,Grace Kim,Analytics add-on
+OPP-5035,Ashgrove Freight,Enterprise,EMEA,Expansion,Proposal,30,531400,2026-06-28,2026-10-29,Q4 2026,Henrik Dahl,Approvals
+OPP-5182,Sterling Holdings,Small business,North America,New business,Negotiation,60,6100,2026-09-12,2026-10-30,Q4 2026,Owen Patel,Approvals
+OPP-5044,Cascade Partners,Mid-market,North America,New business,Commit,85,191800,2026-08-13,2026-10-31,Q4 2026,Grace Kim,Workflow Platform
+OPP-5142,Tidewater Capital,Small business,North America,Expansion,Commit,85,30400,2026-08-09,2026-10-31,Q4 2026,Dana Whitfield,Workflow Platform
+OPP-5168,Redfern Water District,Enterprise,EMEA,Expansion,Discovery,10,517400,2026-06-01,2026-11-01,Q4 2026,Claire Dubois,Workflow Platform
+OPP-5175,Aurora Partners,Mid-market,North America,New business,Proposal,30,120300,2026-08-08,2026-11-12,Q4 2026,Owen Patel,Approvals
+OPP-5246,Harbor Foods,Enterprise,North America,New business,Discovery,10,744000,2026-08-08,2026-11-12,Q4 2026,Dana Whitfield,Audit Trail
+OPP-5007,Northgate Freight,Small business,EMEA,Expansion,Discovery,10,26300,2026-07-22,2026-11-13,Q4 2026,Claire Dubois,Analytics add-on
+OPP-5023,Atlas Partners,Enterprise,EMEA,New business,Discovery,10,294700,2026-06-27,2026-11-13,Q4 2026,Claire Dubois,Approvals
+OPP-5229,Sterling Group,Small business,APAC,New business,Proposal,30,17600,2026-09-08,2026-11-13,Q4 2026,Kenji Watanabe,Approvals
+OPP-5111,Summit Bank,Small business,EMEA,New business,Discovery,10,28200,2026-09-13,2026-11-15,Q4 2026,Sofia Romano,Workflow Platform
+OPP-5153,Beacon Logistics,Enterprise,EMEA,New business,Negotiation,60,333300,2026-06-10,2026-11-17,Q4 2026,Henrik Dahl,Approvals
+OPP-5186,Elmstead Systems,Enterprise,North America,Expansion,Commit,85,208200,2026-08-24,2026-11-17,Q4 2026,Luis Moreno,Analytics add-on
+OPP-5052,Driftwood Assurance,Small business,North America,Expansion,Proposal,30,19100,2026-07-12,2026-11-20,Q4 2026,Dana Whitfield,Audit Trail
+OPP-5225,Vista Logistics,Mid-market,North America,New business,Negotiation,60,138000,2026-09-22,2026-11-22,Q4 2026,Owen Patel,Analytics add-on
+OPP-5084,Juniper Logistics,Small business,North America,Expansion,Proposal,30,33700,2026-09-14,2026-11-25,Q4 2026,Grace Kim,Workflow Platform
+OPP-5169,Aurora Foods,Small business,EMEA,New business,Negotiation,60,27900,2026-08-28,2026-11-25,Q4 2026,Sofia Romano,Audit Trail
+OPP-5202,Summit Group,Mid-market,APAC,New business,Discovery,10,39300,2026-08-08,2026-11-26,Q4 2026,Kenji Watanabe,Approvals
+OPP-5242,Harbor Health,Small business,EMEA,New business,Discovery,10,27500,2026-08-14,2026-11-28,Q4 2026,Claire Dubois,Workflow Platform
+OPP-5213,Atlas Bank,Enterprise,EMEA,New business,Commit,85,600000,2026-09-22,2026-11-29,Q4 2026,Henrik Dahl,Approvals
+OPP-5220,Aurora Bank,Small business,North America,New business,Commit,85,20900,2026-07-08,2026-12-01,Q4 2026,Owen Patel,Approvals
+OPP-5205,Summit Bank,Small business,APAC,New business,Proposal,30,34700,2026-09-08,2026-12-03,Q4 2026,Mei Lin,Audit Trail
+OPP-5062,Delta Partners,Mid-market,EMEA,New business,Proposal,30,36300,2026-09-06,2026-12-04,Q4 2026,Henrik Dahl,Approvals
+OPP-5135,Sterling Logistics,Small business,North America,New business,Discovery,10,9500,2026-07-23,2026-12-05,Q4 2026,Dana Whitfield,Analytics add-on
+OPP-5154,Harbor Health,Enterprise,North America,New business,Proposal,30,688100,2026-09-22,2026-12-05,Q4 2026,Dana Whitfield,Analytics add-on
+OPP-5074,Crescent Partners,Small business,EMEA,New business,Discovery,10,7400,2026-07-01,2026-12-06,Q4 2026,Sofia Romano,Workflow Platform
+OPP-5123,Crescent Foods,Small business,EMEA,New business,Commit,85,15000,2026-08-20,2026-12-08,Q4 2026,Sofia Romano,Approvals
+OPP-5167,Tidewater Health,Enterprise,EMEA,Expansion,Discovery,10,338900,2026-08-20,2026-12-09,Q4 2026,Henrik Dahl,Workflow Platform
+OPP-5151,Aurora Group,Mid-market,North America,New business,Proposal,30,147500,2026-09-19,2026-12-11,Q4 2026,Luis Moreno,Workflow Platform
+OPP-5067,Cobalt Logistics,Mid-market,APAC,Expansion,Discovery,10,93300,2026-09-02,2026-12-17,Q4 2026,Mei Lin,Analytics add-on
+OPP-5075,Bluewater Logistics,Small business,APAC,Expansion,Negotiation,60,12300,2026-09-25,2026-12-17,Q4 2026,Kenji Watanabe,Approvals
+OPP-5187,Beacon Health,Small business,North America,New business,Commit,85,24800,2026-07-26,2026-12-19,Q4 2026,Grace Kim,Audit Trail
+OPP-5239,Atlas Bank,Small business,EMEA,New business,Proposal,30,14000,2026-07-31,2027-01-01,Q1 2027,Claire Dubois,Approvals
+OPP-5112,Fairhaven Software,Mid-market,North America,Expansion,Commit,85,54900,2026-08-29,2027-01-03,Q1 2027,Owen Patel,Audit Trail
+OPP-5180,Sterling Foods,Small business,APAC,New business,Commit,85,38600,2026-09-14,2027-01-16,Q1 2027,Kenji Watanabe,Analytics add-on
+OPP-5105,Sterling Health,Mid-market,North America,New business,Negotiation,60,82300,2026-09-04,2027-01-17,Q1 2027,Grace Kim,Analytics add-on
+OPP-5214,Ashgrove Medical Group,Mid-market,North America,Expansion,Discovery,10,30000,2026-09-03,2027-01-18,Q1 2027,Luis Moreno,Audit Trail
+OPP-5217,Delta Group,Mid-market,North America,New business,Negotiation,60,176200,2026-09-12,2027-01-25,Q1 2027,Luis Moreno,Workflow Platform

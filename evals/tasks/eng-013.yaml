@@ -1,0 +1,59 @@
+id: eng-013
+title: Retry with backoff tech talk
+prompt: |
+  Make a 5 to 8 slide engineering tech talk on how our payments client retries failed calls.
+  Show this Python function on a slide as code (monospaced, one line per line, ideally syntax highlighted):
+
+      def call_with_retry(request, attempts=5, base=0.25, cap=30.0):
+          for n in range(attempts):
+              response = request()
+              if response.status != 429 and response.status < 500:
+                  return response
+              time.sleep(random.uniform(0, min(cap, base * 2 ** n)))
+          raise RetryError(response)
+
+  Show the delay rule as a native, editable equation (not a picture or plain text): the delay before retry n is a
+  random value between 0 and the minimum of the cap and base times 2 to the power n. The base is 250 ms and the cap is 30 s.
+  Results since rollout: failed payment calls fell from 1.8% to 0.2%, and the API kept 99.95% availability.
+expect:
+  slides: [5, 8]
+  codeBlocks: 1
+  equations: 1
+  facts: ["call_with_retry", "250 ms", "30 s", "1.8%", "0.2%", "99.95%"]
+reference:
+  artiwright: |
+    const add = (tree) => compose(deck.slides.add(), tree);
+    add(h(TitleSlide, { eyebrow: "Tech talk", title: "Retry with exponential backoff", subtitle: "How the payments client survives a bad minute" }));
+    const c = deck.slides.add({ layout: "title-only", title: "call_with_retry backs off on 429s and 5xx" });
+    code(c, `def call_with_retry(request, attempts=5, base=0.25, cap=30.0):
+        for n in range(attempts):
+            response = request()
+            if response.status != 429 and response.status < 500:
+                return response
+            time.sleep(random.uniform(0, min(cap, base * 2 ** n)))
+        raise RetryError(response)`, { frame: { x: 64, y: 170, w: 1152, h: 400 }, language: "python" });
+    const m = deck.slides.add({ layout: "title-only", title: "The delay doubles, up to a cap" });
+    math(m, String.raw`d_n \sim U\left(0,\ \min\left(c,\ b \cdot 2^{n}\right)\right)`, { frame: { x: 140, y: 220, w: 1000, h: 160 } });
+    add(h(TitleBullets, { title: "Settings", bullets: ["Base b = 250 ms", "Cap c = 30 s", "Five attempts, full jitter"] }));
+    add(h(KpiCards, { title: "Results since rollout", kpis: [
+      { label: "Failed payment calls", value: "0.2%", delta: "from 1.8%", trend: "up" },
+      { label: "API availability", value: "99.95%" } ] }));
+    add(h(Closing, { title: "Back off, with jitter", subtitle: "Questions" }));
+    return deck.slides.items.length;
+  baseline: |
+    const title = (s, t) => s.addText(t, { x: 0.5, y: 0.3, w: 9, h: 0.8, fontSize: 28, bold: true });
+    let s = pptx.addSlide(); s.addText("Retry with exponential backoff", { x: 0.5, y: 2, w: 9, h: 1, fontSize: 36, bold: true });
+    s = pptx.addSlide(); title(s, "call_with_retry");
+    s.addText([
+      "def call_with_retry(request, attempts=5, base=0.25, cap=30.0):",
+      "    for n in range(attempts):",
+      "        response = request()",
+      "        if response.status != 429 and response.status < 500:",
+      "            return response",
+      "        time.sleep(random.uniform(0, min(cap, base * 2 ** n)))",
+      "    raise RetryError(response)"].map((t) => ({ text: t, options: { breakLine: true } })),
+      { x: 0.5, y: 1.2, w: 9, h: 3.5, fontFace: "Courier New", fontSize: 13 });
+    s = pptx.addSlide(); title(s, "The delay doubles, up to a cap");
+    s.addText("delay(n) = random(0, min(cap, base * 2^n))", { x: 0.5, y: 2, w: 9, h: 1, fontSize: 24 });
+    s = pptx.addSlide(); title(s, "Settings"); s.addText("Base 250 ms, cap 30 s", { x: 0.5, y: 1.5, w: 9, h: 1, fontSize: 20 });
+    s = pptx.addSlide(); title(s, "Results"); s.addText("Failed payment calls fell from 1.8% to 0.2%; 99.95% availability", { x: 0.5, y: 1.5, w: 9, h: 1, fontSize: 20 });

@@ -1,0 +1,9 @@
+id: hiring-009
+title: Hiring plan
+prompt: |
+  Make a 4 to 6 slide hiring plan for 2027. Engineering +12, Sales +8, Customer success +5, Marketing +3 (28 total).
+  Cost: $4.9M fully loaded. Hire order: Q1 sales and CS, Q2 engineering, Q3 marketing. Include a native chart of hires by team.
+expect:
+  slides: [4, 6]
+  nativeCharts: 1
+  facts: ["28", "$4.9M", "Engineering"]

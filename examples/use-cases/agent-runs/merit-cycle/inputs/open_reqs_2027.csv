@@ -1,0 +1,35 @@
+Req ID,Department,Level,Planned start,Budgeted salary,Status
+REQ-2701,Operations,M4,2027-04-01,170000,Open
+REQ-2702,Engineering,P3,2027-08-01,113000,Interviewing
+REQ-2703,Engineering,P4,2027-04-01,146000,Offer out
+REQ-2704,Operations,P2,2027-03-01,95000,Open
+REQ-2705,Engineering,M3,2027-03-01,148000,Interviewing
+REQ-2706,Engineering,P2,2027-06-01,90000,Interviewing
+REQ-2707,Engineering,P3,2027-05-01,121000,Open
+REQ-2708,Customer Success,P3,2027-03-01,121000,Interviewing
+REQ-2709,Marketing,P2,2027-09-01,92000,Open
+REQ-2710,Marketing,P2,2027-04-01,93000,Open
+REQ-2711,Engineering,P2,2027-09-01,95000,Open
+REQ-2712,Engineering,P3,2027-01-01,119000,Interviewing
+REQ-2713,Engineering,P4,2027-01-01,141000,Interviewing
+REQ-2714,Customer Success,P3,2027-05-01,122000,Open
+REQ-2715,People,P2,2027-06-01,96000,Interviewing
+REQ-2716,Customer Success,M4,2027-07-01,172000,Offer out
+REQ-2717,Engineering,M3,2027-05-01,143000,Offer out
+REQ-2718,Engineering,P2,2027-06-01,93000,Interviewing
+REQ-2719,Sales,P3,2027-04-01,121000,Interviewing
+REQ-2720,Customer Success,P2,2027-07-01,95000,Open
+REQ-2721,Engineering,P4,2027-02-01,143000,Offer out
+REQ-2722,Engineering,P4,2027-09-01,147000,Offer out
+REQ-2723,Sales,P3,2027-05-01,115000,Offer out
+REQ-2724,Engineering,P2,2027-06-01,96000,Interviewing
+REQ-2725,Sales,M3,2027-07-01,142000,Open
+REQ-2726,Engineering,M3,2027-01-01,146000,Interviewing
+REQ-2727,People,P2,2027-08-01,95000,Interviewing
+REQ-2728,Operations,P3,2027-03-01,117000,Open
+REQ-2729,Engineering,M4,2027-02-01,169000,Offer out
+REQ-2730,Finance,P2,2027-02-01,90000,Open
+REQ-2731,Marketing,P3,2027-03-01,122000,Offer out
+REQ-2732,Product,P2,2027-05-01,96000,Interviewing
+REQ-2733,Sales,P2,2027-07-01,92000,Open
+REQ-2734,Customer Success,P4,2027-02-01,148000,Offer out

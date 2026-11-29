@@ -1,0 +1,10 @@
+id: board-003
+title: Board update with KPIs and a budget table
+prompt: |
+  Prepare a board update (7 to 10 slides) for September 2026. Headcount 142 (plan 150). Cash $41.2M, 26 months of runway.
+  Budget vs actual by department ($K), columns Department, Budget, Actual: Engineering 4,200 / 4,050; Sales 2,800 / 3,010; Marketing 1,500 / 1,420; G&A 900 / 880.
+  Put the budget in a native table with a total row that adds up. Risks: two senior engineering hires delayed; a large renewal (Northwind) is at risk.
+expect:
+  slides: [7, 10]
+  nativeTables: 1
+  facts: ["142", "$41.2M", "26 months", "Northwind"]

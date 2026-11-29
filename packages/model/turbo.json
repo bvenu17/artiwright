@@ -1,0 +1,9 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "extends": ["//"],
+  "tasks": {
+    "build": { "inputs": ["$TURBO_DEFAULT$", "src/gen/**"] },
+    "typecheck": { "inputs": ["$TURBO_DEFAULT$", "src/gen/**"] },
+    "test": { "inputs": ["$TURBO_DEFAULT$", "src/gen/**"] }
+  }
+}

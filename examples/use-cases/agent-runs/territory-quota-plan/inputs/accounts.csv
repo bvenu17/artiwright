@@ -1,0 +1,1440 @@
+Account ID,Account name,Region,Segment,Industry,Employees,Potential,Owner rep ID
+A-20001,Lumen Capital,NA East,Enterprise,Retail,23972,303000,R-1001
+A-20002,Redfern Freight,NA East,Enterprise,Technology,53744,520000,R-1001
+A-20003,Zephyr Systems,NA East,Enterprise,Energy,14916,298000,R-1001
+A-20004,Foxglove Foods,NA East,Enterprise,Logistics,41257,479000,R-1001
+A-20005,Ember Media,NA East,Enterprise,Technology,22551,527000,R-1001
+A-20006,Lumen Systems,NA East,Enterprise,Manufacturing,44286,347000,R-1001
+A-20007,Oakridge Manufacturing,NA East,Enterprise,Healthcare,35439,390000,R-1001
+A-20008,Vantage Logistics,NA East,Enterprise,Energy,21966,427000,R-1001
+A-20009,Granite Foods,NA East,Enterprise,Financial services,9748,353000,R-1001
+A-20010,Marlow Freight,NA East,Enterprise,Logistics,7176,408000,R-1002
+A-20011,Juniper Partners,NA East,Enterprise,Public sector,44731,518000,R-1002
+A-20012,Dunlin Analytics,NA East,Enterprise,Logistics,5329,480000,R-1002
+A-20013,Cobalt Telecom,NA East,Enterprise,Retail,23451,278000,R-1002
+A-20014,Ember Retail,NA East,Enterprise,Retail,51045,458000,R-1002
+A-20015,Harbor Systems,NA East,Enterprise,Financial services,24220,495000,R-1002
+A-20016,Basalt Insurance,NA East,Enterprise,Healthcare,14146,301000,R-1002
+A-20017,Vantage Partners,NA East,Enterprise,Public sector,58223,433000,R-1002
+A-20018,Cedar Partners,NA East,Enterprise,Public sector,15287,508000,R-1002
+A-20019,Quarry Labs,NA East,Enterprise,Financial services,12713,269000,R-1003
+A-20020,Cedar Analytics,NA East,Enterprise,Logistics,51229,385000,R-1003
+A-20021,Dunlin Analytics,NA East,Enterprise,Public sector,5598,657000,R-1003
+A-20022,Oakridge Systems,NA East,Enterprise,Logistics,17496,374000,R-1003
+A-20023,Arden Analytics,NA East,Enterprise,Healthcare,35486,364000,R-1003
+A-20024,Marlow Manufacturing,NA East,Enterprise,Financial services,9542,521000,R-1003
+A-20025,Upland Logistics,NA East,Enterprise,Manufacturing,6612,286000,R-1003
+A-20026,Vantage Partners,NA East,Enterprise,Healthcare,26371,318000,R-1003
+A-20027,Quarry Insurance,NA East,Enterprise,Technology,24201,319000,R-1003
+A-20028,Juniper Telecom,NA East,Enterprise,Logistics,12609,522000,R-1004
+A-20029,Alder Capital,NA East,Enterprise,Logistics,12139,405000,R-1004
+A-20030,Bramble Manufacturing,NA East,Enterprise,Financial services,29851,539000,R-1004
+A-20031,Granite Logistics,NA East,Enterprise,Energy,42652,360000,R-1004
+A-20032,Basalt Health,NA East,Enterprise,Technology,58465,414000,R-1004
+A-20033,Harrowgate Freight,NA East,Enterprise,Manufacturing,9079,210000,R-1004
+A-20034,Driftwood Freight,NA East,Enterprise,Energy,47040,483000,R-1004
+A-20035,Alder Energy,NA East,Enterprise,Technology,32304,389000,R-1004
+A-20036,Harbor Foods,NA East,Enterprise,Public sector,18520,386000,R-1004
+A-20037,Upland Retail,NA East,Enterprise,Healthcare,58216,772000,R-1004
+A-20038,Arden Freight,NA East,Enterprise,Retail,59934,513000,R-1005
+A-20039,Silverline Retail,NA East,Enterprise,Energy,29698,453000,R-1005
+A-20040,Oakridge Media,NA East,Enterprise,Manufacturing,42895,470000,R-1005
+A-20041,Juniper Analytics,NA East,Enterprise,Financial services,41996,335000,R-1005
+A-20042,Quarry Logistics,NA East,Enterprise,Financial services,17121,380000,R-1005
+A-20043,Basalt Freight,NA East,Enterprise,Logistics,32248,291000,R-1005
+A-20044,Oakridge Freight,NA East,Enterprise,Healthcare,32132,308000,R-1005
+A-20045,Arden Capital,NA East,Enterprise,Energy,29074,569000,R-1005
+A-20046,Quarry Telecom,NA East,Enterprise,Public sector,23048,340000,R-1005
+A-20047,Harbor Foods,NA East,Enterprise,Technology,11817,342000,R-1005
+A-20048,Upland Insurance,NA East,Enterprise,Retail,50335,437000,R-1005
+A-20049,Alder Systems,NA East,Enterprise,Manufacturing,42321,457000,R-1006
+A-20050,Ironleaf Manufacturing,NA East,Enterprise,Public sector,51430,285000,R-1006
+A-20051,Kestrel Labs,NA East,Enterprise,Retail,47960,231000,R-1006
+A-20052,Granite Partners,NA East,Enterprise,Energy,21238,486000,R-1006
+A-20053,Harbor Labs,NA East,Enterprise,Energy,23550,240000,R-1006
+A-20054,Northgate Partners,NA East,Enterprise,Technology,28982,364000,R-1006
+A-20055,Harbor Insurance,NA East,Enterprise,Energy,42076,465000,R-1006
+A-20056,Bramble Telecom,NA East,Enterprise,Retail,16021,227000,R-1006
+A-20057,Vantage Freight,NA East,Mid-market,Public sector,3545,127000,R-1007
+A-20058,Granite Analytics,NA East,Mid-market,Public sector,4129,124000,R-1007
+A-20059,Ironleaf Logistics,NA East,Mid-market,Logistics,3118,271000,R-1007
+A-20060,Bramble Media,NA East,Mid-market,Manufacturing,1780,111000,R-1007
+A-20061,Granite Capital,NA East,Mid-market,Healthcare,4272,110000,R-1007
+A-20062,Tidewater Partners,NA East,Mid-market,Healthcare,4291,187000,R-1007
+A-20063,Pinecrest Systems,NA East,Mid-market,Energy,3093,180000,R-1007
+A-20064,Arden Health,NA East,Mid-market,Technology,2017,166000,R-1007
+A-20065,Pinecrest Analytics,NA East,Mid-market,Manufacturing,1333,196000,R-1007
+A-20066,Marlow Partners,NA East,Mid-market,Logistics,1767,295000,R-1007
+A-20067,Vantage Labs,NA East,Mid-market,Financial services,3765,176000,R-1007
+A-20068,Kestrel Freight,NA East,Mid-market,Financial services,3891,179000,R-1007
+A-20069,Willow Manufacturing,NA East,Mid-market,Public sector,986,130000,R-1007
+A-20070,Pinecrest Foods,NA East,Mid-market,Healthcare,1498,140000,R-1007
+A-20071,Elm Foods,NA East,Mid-market,Manufacturing,2784,185000,R-1007
+A-20072,Basalt Foods,NA East,Mid-market,Energy,1648,213000,R-1007
+A-20073,Quarry Labs,NA East,Mid-market,Retail,4921,82000,R-1007
+A-20074,Granite Media,NA East,Mid-market,Healthcare,1184,117000,R-1007
+A-20075,Ember Logistics,NA East,Mid-market,Logistics,2281,170000,R-1008
+A-20076,Ember Systems,NA East,Mid-market,Energy,3471,181000,R-1008
+A-20077,Ironleaf Partners,NA East,Mid-market,Retail,1815,160000,R-1008
+A-20078,Driftwood Telecom,NA East,Mid-market,Technology,4974,105000,R-1008
+A-20079,Lumen Partners,NA East,Mid-market,Healthcare,4728,186000,R-1008
+A-20080,Kestrel Partners,NA East,Mid-market,Manufacturing,3568,195000,R-1008
+A-20081,Tidewater Labs,NA East,Mid-market,Retail,2511,252000,R-1008
+A-20082,Upland Energy,NA East,Mid-market,Manufacturing,522,85000,R-1008
+A-20083,Marlow Labs,NA East,Mid-market,Logistics,1589,100000,R-1008
+A-20084,Vantage Systems,NA East,Mid-market,Logistics,833,183000,R-1008
+A-20085,Bramble Foods,NA East,Mid-market,Financial services,2737,135000,R-1008
+A-20086,Lumen Partners,NA East,Mid-market,Healthcare,586,187000,R-1008
+A-20087,Marlow Logistics,NA East,Mid-market,Public sector,1333,195000,R-1008
+A-20088,Harbor Telecom,NA East,Mid-market,Retail,4986,107000,R-1008
+A-20089,Yarrow Logistics,NA East,Mid-market,Logistics,3940,220000,R-1008
+A-20090,Elm Capital,NA East,Mid-market,Retail,4849,190000,R-1008
+A-20091,Zephyr Foods,NA East,Mid-market,Retail,2746,176000,R-1009
+A-20092,Juniper Telecom,NA East,Mid-market,Public sector,3520,112000,R-1009
+A-20093,Vantage Labs,NA East,Mid-market,Manufacturing,4319,211000,R-1009
+A-20094,Redfern Retail,NA East,Mid-market,Logistics,785,200000,R-1009
+A-20095,Willow Freight,NA East,Mid-market,Public sector,1369,339000,R-1009
+A-20096,Willow Insurance,NA East,Mid-market,Logistics,2725,82000,R-1009
+A-20097,Pinecrest Insurance,NA East,Mid-market,Healthcare,1570,122000,R-1009
+A-20098,Bramble Analytics,NA East,Mid-market,Energy,1026,182000,R-1009
+A-20099,Elm Energy,NA East,Mid-market,Public sector,2486,228000,R-1009
+A-20100,Redfern Insurance,NA East,Mid-market,Technology,3824,142000,R-1009
+A-20101,Cedar Capital,NA East,Mid-market,Financial services,4752,200000,R-1009
+A-20102,Willow Energy,NA East,Mid-market,Energy,1746,92000,R-1009
+A-20103,Vantage Insurance,NA East,Mid-market,Retail,4461,165000,R-1009
+A-20104,Silverline Media,NA East,Mid-market,Public sector,2415,216000,R-1009
+A-20105,Willow Analytics,NA East,Mid-market,Healthcare,3741,255000,R-1009
+A-20106,Zephyr Retail,NA East,Mid-market,Healthcare,2954,127000,R-1009
+A-20107,Alder Insurance,NA East,Mid-market,Financial services,4532,186000,R-1009
+A-20108,Oakridge Manufacturing,NA East,Mid-market,Technology,3993,248000,R-1010
+A-20109,Granite Partners,NA East,Mid-market,Technology,678,197000,R-1010
+A-20110,Bramble Foods,NA East,Mid-market,Healthcare,3068,69000,R-1010
+A-20111,Basalt Freight,NA East,Mid-market,Financial services,2220,76000,R-1010
+A-20112,Ember Systems,NA East,Mid-market,Manufacturing,1023,188000,R-1010
+A-20113,Basalt Manufacturing,NA East,Mid-market,Logistics,4696,217000,R-1010
+A-20114,Oakridge Logistics,NA East,Mid-market,Logistics,1410,111000,R-1010
+A-20115,Driftwood Logistics,NA East,Mid-market,Energy,3198,134000,R-1010
+A-20116,Vantage Freight,NA East,Mid-market,Technology,966,152000,R-1010
+A-20117,Vantage Media,NA East,Mid-market,Healthcare,4037,148000,R-1010
+A-20118,Granite Insurance,NA East,Mid-market,Technology,2181,143000,R-1010
+A-20119,Dunlin Telecom,NA East,Mid-market,Technology,3155,145000,R-1010
+A-20120,Willow Partners,NA East,Mid-market,Logistics,4363,183000,R-1010
+A-20121,Northgate Retail,NA East,Mid-market,Retail,2361,100000,R-1010
+A-20122,Pinecrest Analytics,NA East,Mid-market,Healthcare,3829,187000,R-1010
+A-20123,Juniper Insurance,NA East,Mid-market,Financial services,2582,139000,R-1010
+A-20124,Cedar Health,NA East,Mid-market,Financial services,2315,122000,R-1011
+A-20125,Juniper Health,NA East,Mid-market,Energy,3034,151000,R-1011
+A-20126,Silverline Energy,NA East,Mid-market,Technology,3239,194000,R-1011
+A-20127,Bramble Media,NA East,Mid-market,Manufacturing,3499,96000,R-1011
+A-20128,Yarrow Logistics,NA East,Mid-market,Energy,3773,216000,R-1011
+A-20129,Elm Labs,NA East,Mid-market,Manufacturing,4842,91000,R-1011
+A-20130,Willow Logistics,NA East,Mid-market,Financial services,4828,107000,R-1011
+A-20131,Silverline Freight,NA East,Mid-market,Financial services,3069,138000,R-1011
+A-20132,Dunlin Logistics,NA East,Mid-market,Manufacturing,780,237000,R-1011
+A-20133,Bramble Energy,NA East,Mid-market,Public sector,2482,160000,R-1011
+A-20134,Juniper Partners,NA East,Mid-market,Public sector,733,170000,R-1011
+A-20135,Kestrel Energy,NA East,Mid-market,Public sector,3612,159000,R-1011
+A-20136,Dunlin Labs,NA East,Mid-market,Public sector,3131,140000,R-1011
+A-20137,Oakridge Capital,NA East,Mid-market,Financial services,2656,121000,R-1011
+A-20138,Granite Partners,NA East,Mid-market,Retail,978,131000,R-1011
+A-20139,Driftwood Media,NA East,Mid-market,Healthcare,2077,229000,R-1011
+A-20140,Dunlin Labs,NA East,Mid-market,Logistics,4427,175000,R-1012
+A-20141,Granite Systems,NA East,Mid-market,Healthcare,4937,200000,R-1012
+A-20142,Driftwood Partners,NA East,Mid-market,Healthcare,1742,167000,R-1012
+A-20143,Ironleaf Insurance,NA East,Mid-market,Financial services,2558,150000,R-1012
+A-20144,Dunlin Capital,NA East,Mid-market,Healthcare,1917,172000,R-1012
+A-20145,Northgate Media,NA East,Mid-market,Energy,4479,295000,R-1012
+A-20146,Ember Energy,NA East,Mid-market,Retail,4052,225000,R-1012
+A-20147,Alder Analytics,NA East,Mid-market,Healthcare,2917,132000,R-1012
+A-20148,Cedar Systems,NA East,Mid-market,Logistics,502,120000,R-1012
+A-20149,Juniper Labs,NA East,Mid-market,Technology,2212,146000,R-1012
+A-20150,Juniper Media,NA East,Mid-market,Healthcare,3978,125000,R-1012
+A-20151,Kestrel Manufacturing,NA East,Mid-market,Financial services,1674,154000,R-1012
+A-20152,Foxglove Manufacturing,NA East,Mid-market,Financial services,727,153000,R-1012
+A-20153,Juniper Manufacturing,NA East,Mid-market,Logistics,1387,228000,R-1012
+A-20154,Zephyr Telecom,NA East,Mid-market,Healthcare,922,212000,R-1012
+A-20155,Granite Systems,NA East,Mid-market,Healthcare,1785,183000,R-1012
+A-20156,Bramble Media,NA East,Mid-market,Technology,1506,158000,R-1013
+A-20157,Upland Manufacturing,NA East,Mid-market,Retail,683,168000,R-1013
+A-20158,Granite Analytics,NA East,Mid-market,Logistics,3187,187000,R-1013
+A-20159,Ironleaf Foods,NA East,Mid-market,Financial services,1916,172000,R-1013
+A-20160,Bramble Telecom,NA East,Mid-market,Manufacturing,4499,246000,R-1013
+A-20161,Juniper Retail,NA East,Mid-market,Manufacturing,1328,210000,R-1013
+A-20162,Bramble Health,NA East,Mid-market,Manufacturing,1347,137000,R-1013
+A-20163,Quarry Telecom,NA East,Mid-market,Energy,2363,118000,R-1013
+A-20164,Ember Logistics,NA East,Mid-market,Energy,1059,146000,R-1013
+A-20165,Yarrow Insurance,NA East,Mid-market,Logistics,2655,431000,R-1013
+A-20166,Northgate Logistics,NA East,Mid-market,Energy,794,270000,R-1013
+A-20167,Northgate Analytics,NA East,Mid-market,Technology,3704,127000,R-1013
+A-20168,Foxglove Partners,NA East,Mid-market,Public sector,2041,80000,R-1013
+A-20169,Juniper Media,NA East,Mid-market,Financial services,1431,211000,R-1013
+A-20170,Yarrow Retail,NA East,Mid-market,Financial services,4019,255000,R-1013
+A-20171,Silverline Analytics,NA East,Mid-market,Technology,2383,177000,R-1013
+A-20172,Oakridge Media,NA East,Mid-market,Retail,3746,166000,R-1013
+A-20173,Silverline Media,NA East,Mid-market,Energy,2995,146000,R-1013
+A-20174,Arden Media,NA East,Mid-market,Financial services,3030,170000,R-1014
+A-20175,Upland Analytics,NA East,Mid-market,Logistics,1122,135000,R-1014
+A-20176,Alder Systems,NA East,Mid-market,Manufacturing,842,188000,R-1014
+A-20177,Willow Freight,NA East,Mid-market,Financial services,4459,74000,R-1014
+A-20178,Redfern Telecom,NA East,Mid-market,Energy,1609,255000,R-1014
+A-20179,Marlow Media,NA East,Mid-market,Manufacturing,1386,120000,R-1014
+A-20180,Willow Media,NA East,Mid-market,Financial services,2018,138000,R-1014
+A-20181,Foxglove Analytics,NA East,Mid-market,Public sector,3997,163000,R-1014
+A-20182,Vantage Labs,NA East,Mid-market,Healthcare,2535,214000,R-1014
+A-20183,Driftwood Systems,NA East,Mid-market,Logistics,4273,127000,R-1014
+A-20184,Alder Logistics,NA East,Mid-market,Healthcare,1753,161000,R-1014
+A-20185,Harbor Media,NA East,Mid-market,Technology,804,128000,R-1014
+A-20186,Quarry Health,NA East,Mid-market,Technology,1362,259000,R-1014
+A-20187,Zephyr Systems,NA East,Mid-market,Healthcare,1983,205000,R-1014
+A-20188,Lumen Freight,NA East,Mid-market,Manufacturing,1997,121000,R-1014
+A-20189,Dunlin Insurance,NA East,Mid-market,Logistics,3918,161000,R-1014
+A-20190,Redfern Partners,NA East,Mid-market,Financial services,2471,188000,R-1014
+A-20191,Yarrow Insurance,NA East,Mid-market,Technology,973,129000,R-1014
+A-20192,Pinecrest Analytics,NA East,Mid-market,Energy,4970,152000,R-1014
+A-20193,Silverline Logistics,NA East,Mid-market,Logistics,3485,194000,R-1015
+A-20194,Zephyr Manufacturing,NA East,Mid-market,Technology,3857,123000,R-1015
+A-20195,Willow Analytics,NA East,Mid-market,Technology,1776,184000,R-1015
+A-20196,Ember Capital,NA East,Mid-market,Manufacturing,2853,228000,R-1015
+A-20197,Harbor Retail,NA East,Mid-market,Manufacturing,1327,196000,R-1015
+A-20198,Basalt Telecom,NA East,Mid-market,Public sector,593,138000,R-1015
+A-20199,Juniper Insurance,NA East,Mid-market,Manufacturing,1482,169000,R-1015
+A-20200,Kestrel Freight,NA East,Mid-market,Technology,1568,173000,R-1015
+A-20201,Juniper Partners,NA East,Mid-market,Financial services,555,168000,R-1015
+A-20202,Ironleaf Logistics,NA East,Mid-market,Financial services,1698,164000,R-1015
+A-20203,Basalt Systems,NA East,Mid-market,Public sector,938,207000,R-1015
+A-20204,Cedar Media,NA East,Mid-market,Financial services,2310,183000,R-1015
+A-20205,Kestrel Media,NA East,Mid-market,Public sector,2701,114000,R-1015
+A-20206,Elm Partners,NA East,Mid-market,Public sector,1812,98000,R-1015
+A-20207,Cobalt Analytics,NA East,Mid-market,Manufacturing,958,103000,R-1015
+A-20208,Upland Health,NA East,Mid-market,Healthcare,674,171000,R-1015
+A-20209,Marlow Media,NA East,Mid-market,Manufacturing,2203,159000,R-1015
+A-20210,Oakridge Freight,NA East,Mid-market,Manufacturing,1960,98000,R-1015
+A-20211,Tidewater Insurance,NA East,Mid-market,Technology,4754,119000,R-1015
+A-20212,Yarrow Telecom,NA East,Commercial,Logistics,230,74000,R-1016
+A-20213,Cobalt Media,NA East,Commercial,Technology,227,87000,R-1016
+A-20214,Upland Telecom,NA East,Commercial,Public sector,100,72000,R-1016
+A-20215,Marlow Media,NA East,Commercial,Manufacturing,288,64000,R-1016
+A-20216,Dunlin Telecom,NA East,Commercial,Retail,419,135000,R-1016
+A-20217,Zephyr Partners,NA East,Commercial,Logistics,356,87000,R-1016
+A-20218,Arden Capital,NA East,Commercial,Logistics,392,86000,R-1016
+A-20219,Quarry Health,NA East,Commercial,Healthcare,194,120000,R-1016
+A-20220,Cedar Insurance,NA East,Commercial,Financial services,85,53000,R-1016
+A-20221,Zephyr Health,NA East,Commercial,Manufacturing,402,88000,R-1016
+A-20222,Marlow Telecom,NA East,Commercial,Public sector,437,72000,R-1016
+A-20223,Dunlin Systems,NA East,Commercial,Public sector,125,38000,R-1016
+A-20224,Pinecrest Capital,NA East,Commercial,Retail,254,41000,R-1016
+A-20225,Lumen Media,NA East,Commercial,Retail,499,106000,R-1016
+A-20226,Foxglove Retail,NA East,Commercial,Public sector,488,150000,R-1016
+A-20227,Bramble Health,NA East,Commercial,Logistics,110,88000,R-1016
+A-20228,Marlow Partners,NA East,Commercial,Healthcare,385,75000,R-1016
+A-20229,Ironleaf Energy,NA East,Commercial,Public sector,396,100000,R-1016
+A-20230,Foxglove Analytics,NA East,Commercial,Technology,217,39000,R-1016
+A-20231,Northgate Telecom,NA East,Commercial,Financial services,227,60000,R-1016
+A-20232,Lumen Analytics,NA East,Commercial,Technology,435,69000,R-1016
+A-20233,Silverline Capital,NA East,Commercial,Manufacturing,222,87000,R-1016
+A-20234,Lumen Systems,NA East,Commercial,Energy,364,92000,R-1016
+A-20235,Alder Capital,NA East,Commercial,Retail,357,138000,R-1016
+A-20236,Northgate Manufacturing,NA East,Commercial,Retail,287,86000,R-1016
+A-20237,Zephyr Foods,NA East,Commercial,Public sector,439,70000,R-1017
+A-20238,Ember Media,NA East,Commercial,Logistics,80,42000,R-1017
+A-20239,Juniper Freight,NA East,Commercial,Energy,418,93000,R-1017
+A-20240,Alder Foods,NA East,Commercial,Retail,469,57000,R-1017
+A-20241,Granite Capital,NA East,Commercial,Manufacturing,164,53000,R-1017
+A-20242,Lumen Media,NA East,Commercial,Healthcare,245,62000,R-1017
+A-20243,Dunlin Insurance,NA East,Commercial,Public sector,355,89000,R-1017
+A-20244,Redfern Telecom,NA East,Commercial,Healthcare,308,70000,R-1017
+A-20245,Redfern Labs,NA East,Commercial,Healthcare,440,74000,R-1017
+A-20246,Silverline Insurance,NA East,Commercial,Logistics,194,97000,R-1017
+A-20247,Pinecrest Freight,NA East,Commercial,Retail,247,67000,R-1017
+A-20248,Basalt Partners,NA East,Commercial,Healthcare,67,77000,R-1017
+A-20249,Arden Analytics,NA East,Commercial,Public sector,184,77000,R-1017
+A-20250,Juniper Manufacturing,NA East,Commercial,Manufacturing,467,117000,R-1017
+A-20251,Marlow Capital,NA East,Commercial,Financial services,265,78000,R-1017
+A-20252,Elm Capital,NA East,Commercial,Manufacturing,356,108000,R-1017
+A-20253,Pinecrest Capital,NA East,Commercial,Energy,174,76000,R-1017
+A-20254,Arden Labs,NA East,Commercial,Retail,436,83000,R-1017
+A-20255,Vantage Health,NA East,Commercial,Manufacturing,490,70000,R-1017
+A-20256,Willow Media,NA East,Commercial,Energy,194,72000,R-1017
+A-20257,Marlow Labs,NA East,Commercial,Technology,265,204000,R-1017
+A-20258,Vantage Retail,NA East,Commercial,Retail,464,127000,R-1017
+A-20259,Harbor Media,NA East,Commercial,Logistics,101,64000,R-1018
+A-20260,Willow Media,NA East,Commercial,Financial services,53,55000,R-1018
+A-20261,Silverline Manufacturing,NA East,Commercial,Public sector,335,74000,R-1018
+A-20262,Silverline Health,NA East,Commercial,Energy,256,55000,R-1018
+A-20263,Tidewater Retail,NA East,Commercial,Energy,101,101000,R-1018
+A-20264,Harrowgate Freight,NA East,Commercial,Healthcare,86,64000,R-1018
+A-20265,Harbor Partners,NA East,Commercial,Public sector,282,61000,R-1018
+A-20266,Bramble Capital,NA East,Commercial,Public sector,198,89000,R-1018
+A-20267,Zephyr Media,NA East,Commercial,Retail,298,110000,R-1018
+A-20268,Harbor Manufacturing,NA East,Commercial,Healthcare,270,74000,R-1018
+A-20269,Northgate Retail,NA East,Commercial,Financial services,419,83000,R-1018
+A-20270,Willow Manufacturing,NA East,Commercial,Technology,469,88000,R-1018
+A-20271,Zephyr Freight,NA East,Commercial,Healthcare,330,72000,R-1018
+A-20272,Tidewater Labs,NA East,Commercial,Logistics,224,54000,R-1018
+A-20273,Vantage Health,NA East,Commercial,Public sector,428,65000,R-1018
+A-20274,Willow Capital,NA East,Commercial,Healthcare,362,55000,R-1018
+A-20275,Ember Labs,NA East,Commercial,Technology,463,63000,R-1018
+A-20276,Elm Health,NA East,Commercial,Healthcare,474,87000,R-1018
+A-20277,Alder Telecom,NA East,Commercial,Technology,71,87000,R-1018
+A-20278,Dunlin Health,NA East,Commercial,Financial services,280,86000,R-1018
+A-20279,Harbor Telecom,NA East,Commercial,Logistics,95,61000,R-1018
+A-20280,Oakridge Foods,NA East,Commercial,Financial services,271,110000,R-1018
+A-20281,Alder Capital,NA East,Commercial,Financial services,230,83000,R-1018
+A-20282,Oakridge Media,NA East,Commercial,Energy,57,67000,R-1019
+A-20283,Harbor Media,NA East,Commercial,Technology,361,90000,R-1019
+A-20284,Ironleaf Retail,NA East,Commercial,Public sector,65,76000,R-1019
+A-20285,Cobalt Retail,NA East,Commercial,Financial services,300,76000,R-1019
+A-20286,Vantage Foods,NA East,Commercial,Technology,466,82000,R-1019
+A-20287,Elm Retail,NA East,Commercial,Public sector,188,65000,R-1019
+A-20288,Granite Insurance,NA East,Commercial,Manufacturing,355,54000,R-1019
+A-20289,Pinecrest Insurance,NA East,Commercial,Financial services,189,67000,R-1019
+A-20290,Bramble Foods,NA East,Commercial,Retail,62,57000,R-1019
+A-20291,Basalt Retail,NA East,Commercial,Technology,329,73000,R-1019
+A-20292,Cobalt Partners,NA East,Commercial,Retail,115,71000,R-1019
+A-20293,Harbor Retail,NA East,Commercial,Manufacturing,458,79000,R-1019
+A-20294,Cedar Health,NA East,Commercial,Healthcare,63,54000,R-1019
+A-20295,Foxglove Logistics,NA East,Commercial,Healthcare,307,65000,R-1019
+A-20296,Vantage Foods,NA East,Commercial,Healthcare,384,51000,R-1019
+A-20297,Bramble Foods,NA East,Commercial,Logistics,270,115000,R-1019
+A-20298,Alder Media,NA East,Commercial,Energy,71,74000,R-1019
+A-20299,Foxglove Retail,NA East,Commercial,Retail,258,98000,R-1019
+A-20300,Zephyr Insurance,NA East,Commercial,Public sector,414,55000,R-1019
+A-20301,Pinecrest Energy,NA East,Commercial,Energy,265,112000,R-1020
+A-20302,Zephyr Telecom,NA East,Commercial,Energy,91,63000,R-1020
+A-20303,Dunlin Telecom,NA East,Commercial,Public sector,307,96000,R-1020
+A-20304,Northgate Foods,NA East,Commercial,Financial services,255,91000,R-1020
+A-20305,Pinecrest Telecom,NA East,Commercial,Retail,150,62000,R-1020
+A-20306,Alder Manufacturing,NA East,Commercial,Technology,195,27000,R-1020
+A-20307,Alder Systems,NA East,Commercial,Technology,100,66000,R-1020
+A-20308,Bramble Analytics,NA East,Commercial,Healthcare,474,77000,R-1020
+A-20309,Cobalt Energy,NA East,Commercial,Logistics,67,89000,R-1020
+A-20310,Oakridge Labs,NA East,Commercial,Healthcare,474,107000,R-1020
+A-20311,Zephyr Health,NA East,Commercial,Public sector,153,90000,R-1020
+A-20312,Marlow Systems,NA East,Commercial,Healthcare,114,71000,R-1020
+A-20313,Redfern Telecom,NA East,Commercial,Technology,133,101000,R-1020
+A-20314,Kestrel Media,NA East,Commercial,Retail,357,81000,R-1020
+A-20315,Lumen Energy,NA East,Commercial,Retail,352,106000,R-1020
+A-20316,Arden Partners,NA East,Commercial,Public sector,264,52000,R-1020
+A-20317,Dunlin Media,NA East,Commercial,Healthcare,315,104000,R-1020
+A-20318,Redfern Insurance,NA East,Commercial,Public sector,332,54000,R-1020
+A-20319,Cobalt Manufacturing,NA East,Commercial,Financial services,276,103000,R-1020
+A-20320,Elm Health,NA East,Commercial,Energy,434,63000,R-1020
+A-20321,Driftwood Energy,NA East,Commercial,Healthcare,464,101000,R-1020
+A-20322,Arden Retail,NA East,Commercial,Healthcare,123,78000,R-1020
+A-20323,Granite Manufacturing,NA East,Commercial,Manufacturing,71,67000,R-1020
+A-20324,Cedar Analytics,NA East,Commercial,Public sector,56,86000,R-1020
+A-20325,Foxglove Telecom,NA East,Commercial,Manufacturing,166,65000,R-1020
+A-20326,Redfern Labs,NA East,Commercial,Retail,327,55000,R-1021
+A-20327,Harbor Health,NA East,Commercial,Retail,132,55000,R-1021
+A-20328,Upland Health,NA East,Commercial,Retail,100,60000,R-1021
+A-20329,Northgate Telecom,NA East,Commercial,Retail,167,58000,R-1021
+A-20330,Tidewater Systems,NA East,Commercial,Manufacturing,282,62000,R-1021
+A-20331,Upland Freight,NA East,Commercial,Healthcare,94,75000,R-1021
+A-20332,Marlow Foods,NA East,Commercial,Retail,355,56000,R-1021
+A-20333,Arden Manufacturing,NA East,Commercial,Logistics,445,55000,R-1021
+A-20334,Cedar Foods,NA East,Commercial,Retail,320,83000,R-1021
+A-20335,Oakridge Telecom,NA East,Commercial,Technology,206,64000,R-1021
+A-20336,Arden Media,NA East,Commercial,Financial services,282,111000,R-1021
+A-20337,Zephyr Media,NA East,Commercial,Healthcare,409,102000,R-1021
+A-20338,Bramble Analytics,NA East,Commercial,Financial services,468,71000,R-1021
+A-20339,Marlow Analytics,NA East,Commercial,Retail,161,52000,R-1021
+A-20340,Oakridge Freight,NA East,Commercial,Public sector,134,94000,R-1021
+A-20341,Yarrow Insurance,NA East,Commercial,Technology,208,51000,R-1021
+A-20342,Upland Manufacturing,NA East,Commercial,Logistics,57,58000,R-1021
+A-20343,Basalt Health,NA East,Commercial,Public sector,433,114000,R-1021
+A-20344,Marlow Telecom,NA East,Commercial,Healthcare,212,58000,R-1021
+A-20345,Alder Insurance,NA East,Commercial,Manufacturing,178,77000,R-1021
+A-20346,Tidewater Systems,NA East,Commercial,Public sector,151,104000,R-1021
+A-20347,Yarrow Analytics,NA East,Commercial,Financial services,202,75000,R-1021
+A-20348,Ember Analytics,NA East,Commercial,Financial services,417,84000,R-1021
+A-20349,Basalt Insurance,NA East,Commercial,Public sector,326,49000,R-1022
+A-20350,Upland Retail,NA East,Commercial,Logistics,444,72000,R-1022
+A-20351,Ember Foods,NA East,Commercial,Retail,75,60000,R-1022
+A-20352,Northgate Retail,NA East,Commercial,Energy,129,57000,R-1022
+A-20353,Harbor Media,NA East,Commercial,Technology,388,50000,R-1022
+A-20354,Basalt Capital,NA East,Commercial,Financial services,269,74000,R-1022
+A-20355,Dunlin Systems,NA East,Commercial,Technology,371,76000,R-1022
+A-20356,Foxglove Manufacturing,NA East,Commercial,Financial services,243,71000,R-1022
+A-20357,Alder Analytics,NA East,Commercial,Healthcare,447,84000,R-1022
+A-20358,Redfern Health,NA East,Commercial,Financial services,123,74000,R-1022
+A-20359,Yarrow Retail,NA East,Commercial,Logistics,270,31000,R-1022
+A-20360,Silverline Foods,NA East,Commercial,Logistics,309,69000,R-1022
+A-20361,Quarry Labs,NA East,Commercial,Manufacturing,379,38000,R-1022
+A-20362,Arden Logistics,NA East,Commercial,Manufacturing,381,63000,R-1022
+A-20363,Tidewater Partners,NA East,Commercial,Manufacturing,336,64000,R-1022
+A-20364,Tidewater Foods,NA East,Commercial,Retail,428,51000,R-1022
+A-20365,Bramble Telecom,NA East,Commercial,Energy,238,52000,R-1022
+A-20366,Alder Energy,NA East,Commercial,Financial services,361,48000,R-1023
+A-20367,Oakridge Manufacturing,NA East,Commercial,Energy,145,70000,R-1023
+A-20368,Willow Insurance,NA East,Commercial,Public sector,110,65000,R-1023
+A-20369,Marlow Analytics,NA East,Commercial,Energy,217,83000,R-1023
+A-20370,Marlow Manufacturing,NA East,Commercial,Retail,327,145000,R-1023
+A-20371,Basalt Logistics,NA East,Commercial,Healthcare,418,92000,R-1023
+A-20372,Marlow Logistics,NA East,Commercial,Public sector,363,54000,R-1023
+A-20373,Upland Energy,NA East,Commercial,Technology,68,46000,R-1023
+A-20374,Dunlin Insurance,NA East,Commercial,Logistics,238,64000,R-1023
+A-20375,Elm Partners,NA East,Commercial,Technology,299,92000,R-1023
+A-20376,Zephyr Systems,NA East,Commercial,Energy,303,158000,R-1023
+A-20377,Pinecrest Labs,NA East,Commercial,Retail,115,118000,R-1023
+A-20378,Upland Media,NA East,Commercial,Logistics,87,65000,R-1023
+A-20379,Upland Capital,NA East,Commercial,Energy,267,68000,R-1023
+A-20380,Pinecrest Logistics,NA East,Commercial,Financial services,405,107000,R-1023
+A-20381,Yarrow Telecom,NA East,Commercial,Technology,318,74000,R-1023
+A-20382,Cedar Systems,NA East,Commercial,Public sector,474,87000,R-1023
+A-20383,Ember Media,NA East,Commercial,Technology,497,65000,R-1023
+A-20384,Cobalt Telecom,NA East,Commercial,Logistics,378,59000,R-1023
+A-20385,Silverline Media,NA East,Commercial,Energy,228,74000,R-1023
+A-20386,Foxglove Media,NA East,Commercial,Healthcare,60,44000,R-1023
+A-20387,Arden Retail,NA East,Commercial,Logistics,392,87000,R-1024
+A-20388,Marlow Health,NA East,Commercial,Healthcare,372,61000,R-1024
+A-20389,Juniper Manufacturing,NA East,Commercial,Logistics,429,89000,R-1024
+A-20390,Ember Systems,NA East,Commercial,Manufacturing,181,73000,R-1024
+A-20391,Foxglove Capital,NA East,Commercial,Manufacturing,161,62000,R-1024
+A-20392,Foxglove Logistics,NA East,Commercial,Retail,149,145000,R-1024
+A-20393,Arden Foods,NA East,Commercial,Public sector,205,106000,R-1024
+A-20394,Harbor Manufacturing,NA East,Commercial,Retail,186,74000,R-1024
+A-20395,Silverline Analytics,NA East,Commercial,Manufacturing,147,87000,R-1024
+A-20396,Zephyr Foods,NA East,Commercial,Technology,232,79000,R-1024
+A-20397,Alder Freight,NA East,Commercial,Healthcare,382,100000,R-1024
+A-20398,Alder Analytics,NA East,Commercial,Public sector,238,70000,R-1024
+A-20399,Elm Logistics,NA East,Commercial,Public sector,448,57000,R-1024
+A-20400,Driftwood Manufacturing,NA East,Commercial,Logistics,142,174000,R-1024
+A-20401,Quarry Labs,NA East,Commercial,Logistics,459,181000,R-1024
+A-20402,Dunlin Insurance,NA East,Commercial,Manufacturing,303,111000,R-1024
+A-20403,Elm Insurance,NA East,Commercial,Retail,179,75000,R-1024
+A-20404,Zephyr Partners,NA East,Commercial,Public sector,57,84000,R-1024
+A-20405,Zephyrine Energy,NA East,Commercial,Logistics,283,66000,R-1024
+A-20406,Yarrow Manufacturing,NA East,Commercial,Retail,243,56000,R-1024
+A-20407,Alder Systems,NA East,Commercial,Financial services,197,63000,R-1024
+A-20408,Basalt Partners,NA East,Commercial,Retail,189,90000,R-1024
+A-20409,Zephyrine Energy,NA East,Commercial,Technology,205,157000,R-1024
+A-20410,Cobalt Telecom,NA East,Commercial,Technology,300,87000,R-1024
+A-20411,Dunlin Telecom,NA East,Commercial,Financial services,429,131000,R-1025
+A-20412,Silverline Capital,NA East,Commercial,Technology,61,78000,R-1025
+A-20413,Cobalt Health,NA East,Commercial,Manufacturing,149,86000,R-1025
+A-20414,Northgate Media,NA East,Commercial,Technology,398,57000,R-1025
+A-20415,Juniper Telecom,NA East,Commercial,Logistics,162,95000,R-1025
+A-20416,Arden Telecom,NA East,Commercial,Manufacturing,440,71000,R-1025
+A-20417,Ember Partners,NA East,Commercial,Technology,484,65000,R-1025
+A-20418,Silverline Manufacturing,NA East,Commercial,Financial services,59,60000,R-1025
+A-20419,Northgate Partners,NA East,Commercial,Healthcare,143,42000,R-1025
+A-20420,Zephyr Logistics,NA East,Commercial,Financial services,439,93000,R-1025
+A-20421,Granite Capital,NA East,Commercial,Technology,405,61000,R-1025
+A-20422,Lumen Freight,NA East,Commercial,Energy,275,92000,R-1025
+A-20423,Foxglove Logistics,NA East,Commercial,Public sector,372,72000,R-1025
+A-20424,Upland Systems,NA East,Commercial,Logistics,219,147000,R-1025
+A-20425,Arden Insurance,NA East,Commercial,Public sector,189,97000,R-1025
+A-20426,Marlow Systems,NA East,Commercial,Energy,330,64000,R-1025
+A-20427,Oakridge Systems,NA East,Commercial,Logistics,129,56000,R-1025
+A-20428,Dunlin Systems,NA East,Commercial,Energy,104,60000,R-1025
+A-20429,Dunlin Capital,NA East,Commercial,Healthcare,386,59000,R-1025
+A-20430,Tidewater Manufacturing,NA East,Commercial,Manufacturing,412,64000,R-1025
+A-20431,Cobalt Foods,NA East,Commercial,Retail,98,76000,R-1025
+A-20432,Yarrow Insurance,NA East,Commercial,Healthcare,319,109000,R-1025
+A-20433,Vantage Freight,NA East,Commercial,Financial services,116,86000,R-1025
+A-20434,Lumen Health,NA East,Commercial,Technology,93,87000,R-1025
+A-20435,Upland Analytics,NA East,Commercial,Energy,352,109000,R-1025
+A-20436,Vantage Systems,NA West,Enterprise,Public sector,27706,437000,R-1026
+A-20437,Pinecrest Foods,NA West,Enterprise,Retail,53393,523000,R-1026
+A-20438,Foxglove Media,NA West,Enterprise,Logistics,11672,421000,R-1026
+A-20439,Zephyr Retail,NA West,Enterprise,Healthcare,37172,388000,R-1026
+A-20440,Redfern Systems,NA West,Enterprise,Technology,55810,531000,R-1026
+A-20441,Tidewater Media,NA West,Enterprise,Public sector,29916,575000,R-1026
+A-20442,Cobalt Analytics,NA West,Enterprise,Financial services,31348,705000,R-1026
+A-20443,Arden Capital,NA West,Enterprise,Public sector,7346,307000,R-1026
+A-20444,Tidewell Logistics,NA West,Enterprise,Logistics,55473,384000,R-1026
+A-20445,Ironleaf Manufacturing,NA West,Enterprise,Healthcare,39984,580000,R-1026
+A-20446,Yarrow Health,NA West,Enterprise,Logistics,14968,681000,R-1027
+A-20447,Zephyr Labs,NA West,Enterprise,Logistics,18531,338000,R-1027
+A-20448,Redfern Energy,NA West,Enterprise,Healthcare,59456,468000,R-1027
+A-20449,Redfern Insurance,NA West,Enterprise,Logistics,40619,309000,R-1027
+A-20450,Granite Logistics,NA West,Enterprise,Healthcare,57131,450000,R-1027
+A-20451,Upland Media,NA West,Enterprise,Energy,58271,618000,R-1027
+A-20452,Zephyr Manufacturing,NA West,Enterprise,Logistics,20178,354000,R-1027
+A-20453,Kestrel Partners,NA West,Enterprise,Energy,36693,333000,R-1027
+A-20454,Ember Retail,NA West,Enterprise,Technology,58846,552000,R-1027
+A-20455,Marlow Media,NA West,Enterprise,Manufacturing,35536,301000,R-1027
+A-20456,Harbor Manufacturing,NA West,Enterprise,Retail,58026,292000,R-1027
+A-20457,Pinecrest Capital,NA West,Enterprise,Manufacturing,47182,449000,R-1028
+A-20458,Ember Energy,NA West,Enterprise,Manufacturing,16891,209000,R-1028
+A-20459,Oakridge Media,NA West,Enterprise,Financial services,34040,469000,R-1028
+A-20460,Marlow Manufacturing,NA West,Enterprise,Manufacturing,51093,333000,R-1028
+A-20461,Tidewater Insurance,NA West,Enterprise,Retail,42435,380000,R-1028
+A-20462,Alder Capital,NA West,Enterprise,Manufacturing,15064,724000,R-1028
+A-20463,Silverline Retail,NA West,Enterprise,Technology,56559,564000,R-1028
+A-20464,Lumen Media,NA West,Enterprise,Retail,12670,313000,R-1028
+A-20465,Yarrow Systems,NA West,Enterprise,Energy,38728,380000,R-1028
+A-20466,Silverline Media,NA West,Enterprise,Logistics,15129,310000,R-1028
+A-20467,Tidewater Manufacturing,NA West,Enterprise,Healthcare,38868,509000,R-1029
+A-20468,Willow Health,NA West,Enterprise,Healthcare,12534,304000,R-1029
+A-20469,Bramble Manufacturing,NA West,Enterprise,Energy,53461,465000,R-1029
+A-20470,Oakridge Insurance,NA West,Enterprise,Healthcare,7064,373000,R-1029
+A-20471,Alder Energy,NA West,Enterprise,Manufacturing,49883,491000,R-1029
+A-20472,Harbor Labs,NA West,Enterprise,Technology,19856,407000,R-1029
+A-20473,Ironleaf Health,NA West,Enterprise,Manufacturing,56028,409000,R-1029
+A-20474,Redfern Health,NA West,Enterprise,Logistics,36772,218000,R-1029
+A-20475,Ironleaf Media,NA West,Enterprise,Public sector,19495,489000,R-1029
+A-20476,Lumen Systems,NA West,Enterprise,Technology,25147,539000,R-1030
+A-20477,Marlow Energy,NA West,Enterprise,Manufacturing,49440,338000,R-1030
+A-20478,Redfern Foods,NA West,Enterprise,Technology,36792,690000,R-1030
+A-20479,Pinecrest Labs,NA West,Enterprise,Retail,44131,590000,R-1030
+A-20480,Ember Freight,NA West,Enterprise,Financial services,11754,434000,R-1030
+A-20481,Cedar Logistics,NA West,Enterprise,Public sector,12031,492000,R-1030
+A-20482,Yarrow Retail,NA West,Enterprise,Technology,56025,618000,R-1030
+A-20483,Dunlin Partners,NA West,Enterprise,Technology,18394,348000,R-1030
+A-20484,Alder Logistics,NA West,Enterprise,Manufacturing,21182,371000,R-1030
+A-20485,Silverline Capital,NA West,Enterprise,Manufacturing,36169,564000,R-1030
+A-20486,Alder Logistics,NA West,Enterprise,Public sector,41942,349000,R-1031
+A-20487,Ironleaf Freight,NA West,Enterprise,Technology,11659,343000,R-1031
+A-20488,Bramble Freight,NA West,Enterprise,Manufacturing,11410,380000,R-1031
+A-20489,Yarrow Logistics,NA West,Enterprise,Retail,14441,299000,R-1031
+A-20490,Cobalt Manufacturing,NA West,Enterprise,Financial services,29804,321000,R-1031
+A-20491,Lumen Health,NA West,Enterprise,Financial services,8439,491000,R-1031
+A-20492,Kestrel Logistics,NA West,Enterprise,Energy,11012,237000,R-1031
+A-20493,Zephyr Analytics,NA West,Enterprise,Technology,55278,637000,R-1031
+A-20494,Yarrow Labs,NA West,Enterprise,Energy,46273,441000,R-1031
+A-20495,Vantage Media,NA West,Enterprise,Retail,33126,267000,R-1031
+A-20496,Tidewater Energy,NA West,Mid-market,Manufacturing,3983,100000,R-1032
+A-20497,Tidewater Partners,NA West,Mid-market,Manufacturing,2485,98000,R-1032
+A-20498,Willow Manufacturing,NA West,Mid-market,Healthcare,2698,112000,R-1032
+A-20499,Silverline Partners,NA West,Mid-market,Manufacturing,3209,99000,R-1032
+A-20500,Ember Manufacturing,NA West,Mid-market,Public sector,1718,153000,R-1032
+A-20501,Silverline Energy,NA West,Mid-market,Retail,4699,137000,R-1032
+A-20502,Cobalt Systems,NA West,Mid-market,Manufacturing,4936,110000,R-1032
+A-20503,Dunlin Partners,NA West,Mid-market,Retail,1344,145000,R-1032
+A-20504,Dunlin Insurance,NA West,Mid-market,Healthcare,3664,124000,R-1032
+A-20505,Driftwood Energy,NA West,Mid-market,Technology,4937,245000,R-1032
+A-20506,Harbor Health,NA West,Mid-market,Financial services,3686,203000,R-1032
+A-20507,Granite Partners,NA West,Mid-market,Public sector,882,239000,R-1032
+A-20508,Quarry Freight,NA West,Mid-market,Healthcare,3527,186000,R-1032
+A-20509,Juniper Analytics,NA West,Mid-market,Manufacturing,2795,195000,R-1032
+A-20510,Basalt Labs,NA West,Mid-market,Manufacturing,2867,180000,R-1032
+A-20511,Vantage Foods,NA West,Mid-market,Public sector,3945,145000,R-1032
+A-20512,Basalt Energy,NA West,Mid-market,Financial services,1996,86000,R-1033
+A-20513,Oakridge Media,NA West,Mid-market,Financial services,2317,216000,R-1033
+A-20514,Marlow Manufacturing,NA West,Mid-market,Manufacturing,1074,134000,R-1033
+A-20515,Cobalt Media,NA West,Mid-market,Retail,1652,120000,R-1033
+A-20516,Northgate Labs,NA West,Mid-market,Energy,2558,101000,R-1033
+A-20517,Lumen Freight,NA West,Mid-market,Public sector,4263,164000,R-1033
+A-20518,Yarrow Logistics,NA West,Mid-market,Retail,1079,130000,R-1033
+A-20519,Willow Energy,NA West,Mid-market,Manufacturing,669,164000,R-1033
+A-20520,Elm Labs,NA West,Mid-market,Financial services,1839,119000,R-1033
+A-20521,Marlow Retail,NA West,Mid-market,Manufacturing,1208,224000,R-1033
+A-20522,Driftwood Manufacturing,NA West,Mid-market,Technology,2517,206000,R-1033
+A-20523,Driftwood Analytics,NA West,Mid-market,Logistics,838,146000,R-1033
+A-20524,Redfern Labs,NA West,Mid-market,Logistics,2285,234000,R-1033
+A-20525,Juniper Telecom,NA West,Mid-market,Energy,1618,163000,R-1033
+A-20526,Basalt Systems,NA West,Mid-market,Manufacturing,3967,122000,R-1033
+A-20527,Cobalt Logistics,NA West,Mid-market,Energy,4750,166000,R-1034
+A-20528,Lumen Insurance,NA West,Mid-market,Financial services,3669,159000,R-1034
+A-20529,Juniper Foods,NA West,Mid-market,Logistics,2045,184000,R-1034
+A-20530,Arden Foods,NA West,Mid-market,Financial services,736,131000,R-1034
+A-20531,Granite Insurance,NA West,Mid-market,Retail,1260,162000,R-1034
+A-20532,Lumen Capital,NA West,Mid-market,Financial services,1177,173000,R-1034
+A-20533,Northgate Energy,NA West,Mid-market,Financial services,604,128000,R-1034
+A-20534,Tidewater Freight,NA West,Mid-market,Technology,4777,150000,R-1034
+A-20535,Quarry Manufacturing,NA West,Mid-market,Retail,3227,210000,R-1034
+A-20536,Marlow Logistics,NA West,Mid-market,Healthcare,3003,108000,R-1034
+A-20537,Marlow Manufacturing,NA West,Mid-market,Manufacturing,3351,161000,R-1034
+A-20538,Lumen Energy,NA West,Mid-market,Logistics,3043,131000,R-1034
+A-20539,Silverline Foods,NA West,Mid-market,Manufacturing,3389,114000,R-1034
+A-20540,Bramble Telecom,NA West,Mid-market,Manufacturing,3218,161000,R-1034
+A-20541,Marlow Freight,NA West,Mid-market,Manufacturing,4140,161000,R-1034
+A-20542,Driftwood Freight,NA West,Mid-market,Manufacturing,2881,142000,R-1034
+A-20543,Northgate Retail,NA West,Mid-market,Public sector,4694,175000,R-1034
+A-20544,Quarry Analytics,NA West,Mid-market,Public sector,2390,145000,R-1035
+A-20545,Zephyr Capital,NA West,Mid-market,Manufacturing,4785,109000,R-1035
+A-20546,Kestrel Analytics,NA West,Mid-market,Manufacturing,1537,175000,R-1035
+A-20547,Kestrel Energy,NA West,Mid-market,Logistics,3807,154000,R-1035
+A-20548,Quarry Logistics,NA West,Mid-market,Energy,4530,103000,R-1035
+A-20549,Elm Retail,NA West,Mid-market,Healthcare,3675,87000,R-1035
+A-20550,Alder Partners,NA West,Mid-market,Retail,1028,124000,R-1035
+A-20551,Kestrel Analytics,NA West,Mid-market,Manufacturing,3871,195000,R-1035
+A-20552,Tidewater Capital,NA West,Mid-market,Healthcare,4789,136000,R-1035
+A-20553,Redfern Health,NA West,Mid-market,Public sector,1322,155000,R-1035
+A-20554,Upland Health,NA West,Mid-market,Financial services,2539,165000,R-1035
+A-20555,Quarry Manufacturing,NA West,Mid-market,Technology,3130,104000,R-1035
+A-20556,Quarry Media,NA West,Mid-market,Manufacturing,2769,104000,R-1035
+A-20557,Vantage Insurance,NA West,Mid-market,Energy,583,146000,R-1035
+A-20558,Northgate Capital,NA West,Mid-market,Manufacturing,1727,181000,R-1035
+A-20559,Elm Energy,NA West,Mid-market,Public sector,1436,157000,R-1036
+A-20560,Foxglove Capital,NA West,Mid-market,Technology,4769,136000,R-1036
+A-20561,Juniper Manufacturing,NA West,Mid-market,Manufacturing,4136,147000,R-1036
+A-20562,Cedar Labs,NA West,Mid-market,Logistics,4296,125000,R-1036
+A-20563,Alder Insurance,NA West,Mid-market,Financial services,1189,118000,R-1036
+A-20564,Bramble Analytics,NA West,Mid-market,Logistics,4672,174000,R-1036
+A-20565,Elm Manufacturing,NA West,Mid-market,Manufacturing,1971,107000,R-1036
+A-20566,Upland Analytics,NA West,Mid-market,Financial services,1782,157000,R-1036
+A-20567,Cobalt Labs,NA West,Mid-market,Energy,2179,176000,R-1036
+A-20568,Willow Media,NA West,Mid-market,Technology,1946,194000,R-1036
+A-20569,Lumen Labs,NA West,Mid-market,Manufacturing,761,177000,R-1036
+A-20570,Ember Freight,NA West,Mid-market,Energy,4687,215000,R-1036
+A-20571,Cobalt Telecom,NA West,Mid-market,Healthcare,1673,199000,R-1036
+A-20572,Lumen Media,NA West,Mid-market,Energy,3290,119000,R-1036
+A-20573,Pinecrest Energy,NA West,Mid-market,Financial services,3080,110000,R-1036
+A-20574,Zephyr Logistics,NA West,Mid-market,Manufacturing,2629,221000,R-1036
+A-20575,Arden Capital,NA West,Mid-market,Public sector,4352,231000,R-1037
+A-20576,Alder Manufacturing,NA West,Mid-market,Technology,4649,186000,R-1037
+A-20577,Cobalt Energy,NA West,Mid-market,Manufacturing,529,124000,R-1037
+A-20578,Oakridge Energy,NA West,Mid-market,Logistics,2478,212000,R-1037
+A-20579,Ember Insurance,NA West,Mid-market,Manufacturing,2125,158000,R-1037
+A-20580,Driftwood Freight,NA West,Mid-market,Healthcare,4141,148000,R-1037
+A-20581,Tidewater Capital,NA West,Mid-market,Technology,1489,129000,R-1037
+A-20582,Lumen Freight,NA West,Mid-market,Energy,1377,130000,R-1037
+A-20583,Alder Capital,NA West,Mid-market,Energy,1315,194000,R-1037
+A-20584,Elm Partners,NA West,Mid-market,Retail,1652,254000,R-1037
+A-20585,Kestrel Logistics,NA West,Mid-market,Energy,3331,121000,R-1037
+A-20586,Redfern Insurance,NA West,Mid-market,Healthcare,4056,115000,R-1037
+A-20587,Harbor Labs,NA West,Mid-market,Financial services,2112,202000,R-1037
+A-20588,Harbor Systems,NA West,Mid-market,Energy,1477,105000,R-1037
+A-20589,Redfern Systems,NA West,Mid-market,Manufacturing,2261,130000,R-1037
+A-20590,Arden Analytics,NA West,Mid-market,Public sector,1577,118000,R-1037
+A-20591,Tidewater Manufacturing,NA West,Mid-market,Retail,4572,192000,R-1038
+A-20592,Dunlin Foods,NA West,Mid-market,Manufacturing,2981,177000,R-1038
+A-20593,Northgate Freight,NA West,Mid-market,Retail,2475,137000,R-1038
+A-20594,Quarry Capital,NA West,Mid-market,Energy,4361,139000,R-1038
+A-20595,Zephyr Logistics,NA West,Mid-market,Healthcare,4112,139000,R-1038
+A-20596,Ironleaf Telecom,NA West,Mid-market,Energy,638,197000,R-1038
+A-20597,Cedar Logistics,NA West,Mid-market,Public sector,3711,134000,R-1038
+A-20598,Basalt Retail,NA West,Mid-market,Logistics,2619,179000,R-1038
+A-20599,Silverline Health,NA West,Mid-market,Financial services,3261,207000,R-1038
+A-20600,Ember Media,NA West,Mid-market,Energy,1201,132000,R-1038
+A-20601,Yarrow Systems,NA West,Mid-market,Energy,2778,122000,R-1038
+A-20602,Marlow Retail,NA West,Mid-market,Healthcare,1442,148000,R-1038
+A-20603,Zephyr Telecom,NA West,Mid-market,Financial services,1613,144000,R-1038
+A-20604,Granite Manufacturing,NA West,Mid-market,Energy,675,245000,R-1038
+A-20605,Willow Logistics,NA West,Mid-market,Retail,2827,191000,R-1038
+A-20606,Arden Telecom,NA West,Mid-market,Public sector,3042,142000,R-1038
+A-20607,Oakridge Manufacturing,NA West,Mid-market,Financial services,3936,194000,R-1038
+A-20608,Lumen Retail,NA West,Mid-market,Technology,553,84000,R-1039
+A-20609,Alder Manufacturing,NA West,Mid-market,Financial services,2736,157000,R-1039
+A-20610,Tidewater Manufacturing,NA West,Mid-market,Public sector,2059,272000,R-1039
+A-20611,Ironleaf Insurance,NA West,Mid-market,Financial services,4689,135000,R-1039
+A-20612,Juniper Health,NA West,Mid-market,Manufacturing,2791,201000,R-1039
+A-20613,Granite Labs,NA West,Mid-market,Technology,3974,215000,R-1039
+A-20614,Dunlin Health,NA West,Mid-market,Logistics,662,183000,R-1039
+A-20615,Basalt Health,NA West,Mid-market,Technology,1997,105000,R-1039
+A-20616,Upland Capital,NA West,Mid-market,Public sector,2341,160000,R-1039
+A-20617,Lumen Manufacturing,NA West,Mid-market,Healthcare,566,137000,R-1039
+A-20618,Silverline Logistics,NA West,Mid-market,Technology,4209,173000,R-1039
+A-20619,Vantage Insurance,NA West,Mid-market,Financial services,3479,167000,R-1039
+A-20620,Harbor Telecom,NA West,Mid-market,Retail,749,254000,R-1039
+A-20621,Zephyr Retail,NA West,Mid-market,Retail,1925,113000,R-1039
+A-20622,Pinecrest Media,NA West,Mid-market,Logistics,2539,105000,R-1040
+A-20623,Kestrel Freight,NA West,Mid-market,Financial services,1051,159000,R-1040
+A-20624,Granite Foods,NA West,Mid-market,Healthcare,1105,138000,R-1040
+A-20625,Harbor Energy,NA West,Mid-market,Technology,1309,201000,R-1040
+A-20626,Kestrel Systems,NA West,Mid-market,Energy,4462,88000,R-1040
+A-20627,Tidewater Retail,NA West,Mid-market,Technology,1987,104000,R-1040
+A-20628,Willow Insurance,NA West,Mid-market,Manufacturing,3584,178000,R-1040
+A-20629,Basalt Analytics,NA West,Mid-market,Financial services,1706,139000,R-1040
+A-20630,Redfern Capital,NA West,Mid-market,Energy,3831,138000,R-1040
+A-20631,Elm Retail,NA West,Mid-market,Retail,2470,94000,R-1040
+A-20632,Basalt Labs,NA West,Mid-market,Energy,1401,237000,R-1040
+A-20633,Harbor Partners,NA West,Mid-market,Technology,1945,166000,R-1040
+A-20634,Vantage Foods,NA West,Mid-market,Financial services,3825,183000,R-1040
+A-20635,Quarry Telecom,NA West,Mid-market,Manufacturing,1703,72000,R-1040
+A-20636,Marlow Health,NA West,Commercial,Healthcare,153,67000,R-1041
+A-20637,Ember Systems,NA West,Commercial,Technology,213,99000,R-1041
+A-20638,Kestrel Media,NA West,Commercial,Manufacturing,423,89000,R-1041
+A-20639,Zephyr Systems,NA West,Commercial,Technology,151,77000,R-1041
+A-20640,Quarry Analytics,NA West,Commercial,Healthcare,271,62000,R-1041
+A-20641,Granite Insurance,NA West,Commercial,Healthcare,268,42000,R-1041
+A-20642,Kestrel Retail,NA West,Commercial,Retail,136,82000,R-1041
+A-20643,Vantage Foods,NA West,Commercial,Financial services,287,44000,R-1041
+A-20644,Northgate Freight,NA West,Commercial,Healthcare,492,63000,R-1041
+A-20645,Elm Freight,NA West,Commercial,Public sector,409,42000,R-1041
+A-20646,Dunlin Health,NA West,Commercial,Manufacturing,403,46000,R-1041
+A-20647,Juniper Partners,NA West,Commercial,Energy,138,120000,R-1041
+A-20648,Tidewater Manufacturing,NA West,Commercial,Logistics,176,54000,R-1041
+A-20649,Oakridge Partners,NA West,Commercial,Financial services,234,76000,R-1041
+A-20650,Quarry Health,NA West,Commercial,Financial services,236,68000,R-1041
+A-20651,Yarrow Telecom,NA West,Commercial,Retail,457,99000,R-1041
+A-20652,Ironleaf Labs,NA West,Commercial,Financial services,441,73000,R-1041
+A-20653,Driftwood Energy,NA West,Commercial,Healthcare,143,48000,R-1041
+A-20654,Willow Capital,NA West,Commercial,Public sector,92,56000,R-1041
+A-20655,Quarry Retail,NA West,Commercial,Healthcare,81,78000,R-1041
+A-20656,Alder Freight,NA West,Commercial,Manufacturing,349,106000,R-1041
+A-20657,Tidewater Manufacturing,NA West,Commercial,Public sector,429,93000,R-1041
+A-20658,Cedar Foods,NA West,Commercial,Manufacturing,238,63000,R-1041
+A-20659,Upland Manufacturing,NA West,Commercial,Logistics,448,102000,R-1042
+A-20660,Pinecrest Health,NA West,Commercial,Public sector,170,79000,R-1042
+A-20661,Foxglove Analytics,NA West,Commercial,Manufacturing,83,105000,R-1042
+A-20662,Kestrel Partners,NA West,Commercial,Logistics,76,120000,R-1042
+A-20663,Dunlin Foods,NA West,Commercial,Energy,415,98000,R-1042
+A-20664,Willow Freight,NA West,Commercial,Technology,119,56000,R-1042
+A-20665,Ironleaf Retail,NA West,Commercial,Energy,321,136000,R-1042
+A-20666,Harbor Systems,NA West,Commercial,Technology,361,104000,R-1042
+A-20667,Arden Labs,NA West,Commercial,Financial services,316,95000,R-1042
+A-20668,Yarrow Systems,NA West,Commercial,Energy,164,107000,R-1042
+A-20669,Elm Freight,NA West,Commercial,Technology,480,99000,R-1042
+A-20670,Dunlin Insurance,NA West,Commercial,Manufacturing,247,78000,R-1042
+A-20671,Pinecrest Labs,NA West,Commercial,Energy,231,69000,R-1042
+A-20672,Silverline Capital,NA West,Commercial,Retail,494,55000,R-1042
+A-20673,Basalt Health,NA West,Commercial,Logistics,372,58000,R-1042
+A-20674,Lumen Analytics,NA West,Commercial,Financial services,67,121000,R-1042
+A-20675,Driftwood Freight,NA West,Commercial,Technology,346,157000,R-1042
+A-20676,Vantage Labs,NA West,Commercial,Healthcare,118,114000,R-1042
+A-20677,Silverline Energy,NA West,Commercial,Energy,72,73000,R-1042
+A-20678,Granite Manufacturing,NA West,Commercial,Logistics,479,112000,R-1042
+A-20679,Northgate Media,NA West,Commercial,Manufacturing,323,63000,R-1042
+A-20680,Ironleaf Retail,NA West,Commercial,Logistics,263,98000,R-1042
+A-20681,Granite Foods,NA West,Commercial,Healthcare,350,71000,R-1042
+A-20682,Willow Logistics,NA West,Commercial,Energy,219,78000,R-1042
+A-20683,Alder Freight,NA West,Commercial,Financial services,415,73000,R-1043
+A-20684,Quarry Energy,NA West,Commercial,Manufacturing,159,67000,R-1043
+A-20685,Granite Energy,NA West,Commercial,Logistics,138,52000,R-1043
+A-20686,Cedar Health,NA West,Commercial,Logistics,484,61000,R-1043
+A-20687,Oakridge Health,NA West,Commercial,Retail,274,80000,R-1043
+A-20688,Alder Telecom,NA West,Commercial,Healthcare,223,92000,R-1043
+A-20689,Quarry Insurance,NA West,Commercial,Energy,112,60000,R-1043
+A-20690,Pinecrest Partners,NA West,Commercial,Financial services,220,59000,R-1043
+A-20691,Cobalt Retail,NA West,Commercial,Public sector,291,76000,R-1043
+A-20692,Silverline Freight,NA West,Commercial,Financial services,408,67000,R-1043
+A-20693,Northgate Health,NA West,Commercial,Financial services,252,58000,R-1043
+A-20694,Granite Analytics,NA West,Commercial,Financial services,327,53000,R-1043
+A-20695,Upland Systems,NA West,Commercial,Retail,81,54000,R-1043
+A-20696,Granite Partners,NA West,Commercial,Energy,85,75000,R-1043
+A-20697,Quarry Logistics,NA West,Commercial,Energy,455,97000,R-1043
+A-20698,Harbor Systems,NA West,Commercial,Healthcare,58,87000,R-1043
+A-20699,Pinecrest Systems,NA West,Commercial,Manufacturing,375,98000,R-1043
+A-20700,Harbor Systems,NA West,Commercial,Energy,473,120000,R-1043
+A-20701,Driftwood Telecom,NA West,Commercial,Healthcare,326,52000,R-1043
+A-20702,Ironleaf Foods,NA West,Commercial,Retail,309,60000,R-1043
+A-20703,Ember Media,NA West,Commercial,Manufacturing,167,64000,R-1043
+A-20704,Driftwood Labs,NA West,Commercial,Financial services,447,100000,R-1043
+A-20705,Silverline Energy,NA West,Commercial,Logistics,399,122000,R-1044
+A-20706,Yarrow Logistics,NA West,Commercial,Healthcare,246,74000,R-1044
+A-20707,Willow Retail,NA West,Commercial,Logistics,219,93000,R-1044
+A-20708,Alder Analytics,NA West,Commercial,Healthcare,147,104000,R-1044
+A-20709,Cobalt Manufacturing,NA West,Commercial,Healthcare,168,75000,R-1044
+A-20710,Granite Energy,NA West,Commercial,Retail,321,81000,R-1044
+A-20711,Vantage Foods,NA West,Commercial,Public sector,479,65000,R-1044
+A-20712,Yarrow Manufacturing,NA West,Commercial,Technology,333,54000,R-1044
+A-20713,Vantage Partners,NA West,Commercial,Financial services,111,95000,R-1044
+A-20714,Zephyr Logistics,NA West,Commercial,Healthcare,74,144000,R-1044
+A-20715,Vantage Labs,NA West,Commercial,Logistics,326,73000,R-1044
+A-20716,Harbor Telecom,NA West,Commercial,Financial services,203,72000,R-1044
+A-20717,Tidewater Partners,NA West,Commercial,Logistics,138,95000,R-1044
+A-20718,Cedar Insurance,NA West,Commercial,Energy,186,93000,R-1044
+A-20719,Basalt Telecom,NA West,Commercial,Logistics,444,44000,R-1044
+A-20720,Kestrel Freight,NA West,Commercial,Technology,84,148000,R-1044
+A-20721,Dunlin Retail,NA West,Commercial,Energy,382,133000,R-1044
+A-20722,Elm Insurance,NA West,Commercial,Healthcare,276,105000,R-1044
+A-20723,Willow Freight,NA West,Commercial,Logistics,473,102000,R-1044
+A-20724,Northgate Partners,NA West,Commercial,Retail,451,69000,R-1044
+A-20725,Bramble Retail,NA West,Commercial,Healthcare,60,88000,R-1044
+A-20726,Ember Health,NA West,Commercial,Healthcare,447,67000,R-1045
+A-20727,Dunlin Capital,NA West,Commercial,Retail,425,90000,R-1045
+A-20728,Ember Retail,NA West,Commercial,Healthcare,54,63000,R-1045
+A-20729,Foxglove Analytics,NA West,Commercial,Public sector,218,81000,R-1045
+A-20730,Upland Partners,NA West,Commercial,Public sector,468,93000,R-1045
+A-20731,Cedar Health,NA West,Commercial,Logistics,303,80000,R-1045
+A-20732,Juniperhill Systems,NA West,Commercial,Financial services,410,122000,R-1045
+A-20733,Vantage Manufacturing,NA West,Commercial,Retail,274,111000,R-1045
+A-20734,Driftwood Manufacturing,NA West,Commercial,Financial services,245,64000,R-1045
+A-20735,Northgate Telecom,NA West,Commercial,Energy,453,46000,R-1045
+A-20736,Willow Manufacturing,NA West,Commercial,Manufacturing,79,116000,R-1045
+A-20737,Redfern Health,NA West,Commercial,Financial services,483,45000,R-1045
+A-20738,Zephyr Labs,NA West,Commercial,Manufacturing,160,140000,R-1045
+A-20739,Ember Labs,NA West,Commercial,Retail,362,61000,R-1045
+A-20740,Cobalt Manufacturing,NA West,Commercial,Logistics,280,100000,R-1045
+A-20741,Zephyr Foods,NA West,Commercial,Technology,354,48000,R-1045
+A-20742,Ember Partners,NA West,Commercial,Logistics,274,62000,R-1045
+A-20743,Kestrel Insurance,NA West,Commercial,Retail,472,48000,R-1045
+A-20744,Elm Capital,NA West,Commercial,Energy,274,124000,R-1045
+A-20745,Pinecrest Partners,NA West,Commercial,Logistics,309,91000,R-1045
+A-20746,Lumen Insurance,NA West,Commercial,Financial services,337,56000,R-1045
+A-20747,Lumen Partners,NA West,Commercial,Financial services,257,59000,R-1045
+A-20748,Basalt Labs,NA West,Commercial,Retail,281,78000,R-1046
+A-20749,Yarrow Manufacturing,NA West,Commercial,Technology,117,43000,R-1046
+A-20750,Alder Labs,NA West,Commercial,Retail,128,125000,R-1046
+A-20751,Basalt Retail,NA West,Commercial,Retail,151,102000,R-1046
+A-20752,Cedar Retail,NA West,Commercial,Logistics,324,83000,R-1046
+A-20753,Arden Insurance,NA West,Commercial,Technology,139,96000,R-1046
+A-20754,Arden Freight,NA West,Commercial,Financial services,102,85000,R-1046
+A-20755,Silverline Foods,NA West,Commercial,Retail,443,68000,R-1046
+A-20756,Tidewater Energy,NA West,Commercial,Retail,479,138000,R-1046
+A-20757,Basalt Capital,NA West,Commercial,Logistics,313,77000,R-1046
+A-20758,Zephyr Freight,NA West,Commercial,Healthcare,465,117000,R-1046
+A-20759,Tidewell Logistics,NA West,Commercial,Logistics,142,94000,R-1046
+A-20760,Quarry Capital,NA West,Commercial,Retail,370,49000,R-1046
+A-20761,Lumen Health,NA West,Commercial,Energy,212,58000,R-1046
+A-20762,Arden Manufacturing,NA West,Commercial,Energy,284,88000,R-1046
+A-20763,Willow Health,NA West,Commercial,Retail,422,120000,R-1046
+A-20764,Silverline Systems,NA West,Commercial,Public sector,263,61000,R-1046
+A-20765,Driftwood Partners,NA West,Commercial,Manufacturing,139,107000,R-1046
+A-20766,Ember Systems,NA West,Commercial,Financial services,326,46000,R-1046
+A-20767,Juniper Capital,NA West,Commercial,Logistics,282,96000,R-1046
+A-20768,Silverline Foods,NA West,Commercial,Retail,335,74000,R-1046
+A-20769,Tidewater Foods,NA West,Commercial,Financial services,150,104000,R-1046
+A-20770,Zephyr Logistics,NA West,Commercial,Logistics,198,73000,R-1047
+A-20771,Kestrel Insurance,NA West,Commercial,Technology,56,51000,R-1047
+A-20772,Elm Energy,NA West,Commercial,Logistics,349,100000,R-1047
+A-20773,Tidewater Telecom,NA West,Commercial,Public sector,301,82000,R-1047
+A-20774,Northgate Systems,NA West,Commercial,Logistics,282,50000,R-1047
+A-20775,Silverline Insurance,NA West,Commercial,Energy,397,75000,R-1047
+A-20776,Bramble Retail,NA West,Commercial,Logistics,493,68000,R-1047
+A-20777,Oakridge Capital,NA West,Commercial,Logistics,192,73000,R-1047
+A-20778,Zephyr Foods,NA West,Commercial,Technology,348,115000,R-1047
+A-20779,Ember Insurance,NA West,Commercial,Healthcare,333,100000,R-1047
+A-20780,Basalt Logistics,NA West,Commercial,Technology,86,62000,R-1047
+A-20781,Kestrel Analytics,NA West,Commercial,Healthcare,424,139000,R-1047
+A-20782,Upland Partners,NA West,Commercial,Technology,180,68000,R-1047
+A-20783,Willow Retail,NA West,Commercial,Logistics,310,61000,R-1047
+A-20784,Upland Energy,NA West,Commercial,Retail,143,42000,R-1047
+A-20785,Tidewater Analytics,NA West,Commercial,Manufacturing,399,59000,R-1047
+A-20786,Marlow Capital,NA West,Commercial,Manufacturing,254,80000,R-1047
+A-20787,Arden Logistics,NA West,Commercial,Logistics,214,64000,R-1047
+A-20788,Granite Insurance,NA West,Commercial,Logistics,199,60000,R-1047
+A-20789,Juniper Health,NA West,Commercial,Technology,400,73000,R-1047
+A-20790,Arden Manufacturing,NA West,Commercial,Technology,378,51000,R-1047
+A-20791,Alder Systems,NA West,Commercial,Retail,160,89000,R-1048
+A-20792,Arden Analytics,NA West,Commercial,Public sector,350,89000,R-1048
+A-20793,Cedar Foods,NA West,Commercial,Manufacturing,189,116000,R-1048
+A-20794,Driftwood Systems,NA West,Commercial,Healthcare,489,121000,R-1048
+A-20795,Marlow Manufacturing,NA West,Commercial,Public sector,377,74000,R-1048
+A-20796,Northgate Health,NA West,Commercial,Retail,133,109000,R-1048
+A-20797,Zephyr Systems,NA West,Commercial,Technology,494,75000,R-1048
+A-20798,Ember Partners,NA West,Commercial,Financial services,274,63000,R-1048
+A-20799,Alder Manufacturing,NA West,Commercial,Healthcare,401,111000,R-1048
+A-20800,Basalt Partners,NA West,Commercial,Manufacturing,112,88000,R-1048
+A-20801,Tidewater Insurance,NA West,Commercial,Healthcare,172,78000,R-1048
+A-20802,Pinecrest Logistics,NA West,Commercial,Healthcare,166,92000,R-1048
+A-20803,Upland Foods,NA West,Commercial,Healthcare,341,78000,R-1048
+A-20804,Kestrel Insurance,NA West,Commercial,Retail,418,72000,R-1048
+A-20805,Marlow Media,NA West,Commercial,Financial services,108,80000,R-1048
+A-20806,Silverline Health,NA West,Commercial,Financial services,465,195000,R-1048
+A-20807,Ember Capital,NA West,Commercial,Retail,246,60000,R-1048
+A-20808,Elm Systems,NA West,Commercial,Retail,178,62000,R-1048
+A-20809,Northgate Partners,NA West,Commercial,Healthcare,124,54000,R-1048
+A-20810,Foxglove Analytics,NA West,Commercial,Public sector,124,45000,R-1048
+A-20811,Ironleaf Systems,NA West,Commercial,Healthcare,91,46000,R-1048
+A-20812,Bramble Logistics,NA West,Commercial,Logistics,291,74000,R-1048
+A-20813,Harbor Media,NA West,Commercial,Financial services,185,100000,R-1048
+A-20814,Zephyr Media,NA West,Commercial,Manufacturing,339,64000,R-1048
+A-20815,Northgate Manufacturing,NA West,Commercial,Logistics,396,74000,R-1049
+A-20816,Lumen Freight,NA West,Commercial,Manufacturing,388,99000,R-1049
+A-20817,Redfern Media,NA West,Commercial,Public sector,248,57000,R-1049
+A-20818,Granite Manufacturing,NA West,Commercial,Energy,214,85000,R-1049
+A-20819,Juniper Freight,NA West,Commercial,Retail,325,68000,R-1049
+A-20820,Juniper Insurance,NA West,Commercial,Technology,380,72000,R-1049
+A-20821,Juniper Retail,NA West,Commercial,Financial services,388,77000,R-1049
+A-20822,Northgate Foods,NA West,Commercial,Logistics,116,110000,R-1049
+A-20823,Dunlin Telecom,NA West,Commercial,Healthcare,373,85000,R-1049
+A-20824,Arden Insurance,NA West,Commercial,Manufacturing,277,91000,R-1049
+A-20825,Vantage Analytics,NA West,Commercial,Healthcare,83,102000,R-1049
+A-20826,Driftwood Labs,NA West,Commercial,Financial services,278,91000,R-1049
+A-20827,Upland Insurance,NA West,Commercial,Energy,73,57000,R-1049
+A-20828,Redfern Telecom,NA West,Commercial,Financial services,64,57000,R-1049
+A-20829,Silverline Logistics,NA West,Commercial,Energy,381,90000,R-1049
+A-20830,Willow Capital,NA West,Commercial,Financial services,388,54000,R-1049
+A-20831,Upland Systems,NA West,Commercial,Public sector,396,74000,R-1049
+A-20832,Lumen Logistics,NA West,Commercial,Healthcare,371,96000,R-1049
+A-20833,Cobalt Analytics,NA West,Commercial,Healthcare,86,66000,R-1049
+A-20834,Marlow Retail,NA West,Commercial,Technology,116,54000,R-1049
+A-20835,Ember Labs,NA West,Commercial,Technology,179,115000,R-1049
+A-20836,Basalt Systems,NA West,Commercial,Manufacturing,207,86000,R-1049
+A-20837,Tidewater Telecom,EMEA,Enterprise,Healthcare,16596,460000,R-1050
+A-20838,Elm Energy,EMEA,Enterprise,Technology,42913,517000,R-1050
+A-20839,Elm Telecom,EMEA,Enterprise,Financial services,7702,390000,R-1050
+A-20840,Marlow Systems,EMEA,Enterprise,Healthcare,48534,730000,R-1050
+A-20841,Yarrow Insurance,EMEA,Enterprise,Technology,44022,575000,R-1050
+A-20842,Northgate Media,EMEA,Enterprise,Technology,26925,391000,R-1050
+A-20843,Ember Energy,EMEA,Enterprise,Manufacturing,37715,450000,R-1050
+A-20844,Silverline Media,EMEA,Enterprise,Manufacturing,33566,347000,R-1050
+A-20845,Ironleaf Media,EMEA,Enterprise,Logistics,22369,389000,R-1050
+A-20846,Basalt Insurance,EMEA,Enterprise,Energy,59366,463000,R-1050
+A-20847,Juniper Health,EMEA,Enterprise,Healthcare,22042,315000,R-1050
+A-20848,Juniper Retail,EMEA,Enterprise,Technology,10562,653000,R-1051
+A-20849,Silverline Health,EMEA,Enterprise,Manufacturing,30124,341000,R-1051
+A-20850,Quarry Capital,EMEA,Enterprise,Financial services,36053,711000,R-1051
+A-20851,Alder Telecom,EMEA,Enterprise,Retail,52549,668000,R-1051
+A-20852,Redfern Analytics,EMEA,Enterprise,Technology,27012,448000,R-1051
+A-20853,Kestrel Logistics,EMEA,Enterprise,Energy,42217,737000,R-1051
+A-20854,Tidewater Insurance,EMEA,Enterprise,Financial services,52360,420000,R-1051
+A-20855,Harbor Systems,EMEA,Enterprise,Retail,25572,397000,R-1051
+A-20856,Silverline Analytics,EMEA,Enterprise,Technology,39411,708000,R-1051
+A-20857,Granite Foods,EMEA,Enterprise,Retail,14636,514000,R-1051
+A-20858,Lumen Analytics,EMEA,Enterprise,Logistics,27966,404000,R-1052
+A-20859,Elm Partners,EMEA,Enterprise,Energy,17056,483000,R-1052
+A-20860,Upland Energy,EMEA,Enterprise,Financial services,9108,507000,R-1052
+A-20861,Marlow Insurance,EMEA,Enterprise,Technology,47134,389000,R-1052
+A-20862,Zephyr Retail,EMEA,Enterprise,Energy,8265,372000,R-1052
+A-20863,Ironleaf Partners,EMEA,Enterprise,Financial services,52409,565000,R-1052
+A-20864,Ember Logistics,EMEA,Enterprise,Logistics,6364,431000,R-1052
+A-20865,Alder Analytics,EMEA,Enterprise,Retail,35545,442000,R-1052
+A-20866,Arden Energy,EMEA,Enterprise,Retail,32319,536000,R-1052
+A-20867,Upland Manufacturing,EMEA,Enterprise,Logistics,16075,402000,R-1052
+A-20868,Redfern Capital,EMEA,Enterprise,Technology,20280,501000,R-1052
+A-20869,Upland Capital,EMEA,Enterprise,Manufacturing,11772,374000,R-1052
+A-20870,Redfern Freight,EMEA,Enterprise,Energy,35408,456000,R-1052
+A-20871,Quarry Media,EMEA,Enterprise,Public sector,16387,175000,R-1053
+A-20872,Willow Media,EMEA,Enterprise,Public sector,6240,326000,R-1053
+A-20873,Silverline Logistics,EMEA,Enterprise,Logistics,36588,330000,R-1053
+A-20874,Lumen Capital,EMEA,Enterprise,Healthcare,49278,422000,R-1053
+A-20875,Zephyr Logistics,EMEA,Enterprise,Logistics,8790,667000,R-1053
+A-20876,Cobalt Retail,EMEA,Enterprise,Financial services,5801,382000,R-1053
+A-20877,Dunlin Analytics,EMEA,Enterprise,Manufacturing,36295,687000,R-1053
+A-20878,Arden Partners,EMEA,Enterprise,Public sector,42226,303000,R-1053
+A-20879,Kestrel Insurance,EMEA,Enterprise,Manufacturing,41456,616000,R-1053
+A-20880,Alder Media,EMEA,Enterprise,Technology,40768,358000,R-1054
+A-20881,Elm Telecom,EMEA,Enterprise,Financial services,7648,414000,R-1054
+A-20882,Dunlin Retail,EMEA,Enterprise,Logistics,29980,394000,R-1054
+A-20883,Cedar Logistics,EMEA,Enterprise,Energy,6917,473000,R-1054
+A-20884,Basalt Capital,EMEA,Enterprise,Logistics,52718,348000,R-1054
+A-20885,Marlow Telecom,EMEA,Enterprise,Manufacturing,35485,488000,R-1054
+A-20886,Marlow Health,EMEA,Mid-market,Energy,2228,138000,R-1055
+A-20887,Silverline Partners,EMEA,Mid-market,Manufacturing,4747,271000,R-1055
+A-20888,Foxglove Health,EMEA,Mid-market,Technology,774,267000,R-1055
+A-20889,Upland Telecom,EMEA,Mid-market,Healthcare,2158,241000,R-1055
+A-20890,Pinecrest Foods,EMEA,Mid-market,Logistics,2258,276000,R-1055
+A-20891,Pinecrest Partners,EMEA,Mid-market,Energy,3191,218000,R-1055
+A-20892,Elm Systems,EMEA,Mid-market,Technology,4537,313000,R-1055
+A-20893,Alder Media,EMEA,Mid-market,Energy,3987,182000,R-1055
+A-20894,Marlow Logistics,EMEA,Mid-market,Financial services,4638,175000,R-1055
+A-20895,Tidewater Telecom,EMEA,Mid-market,Technology,4978,213000,R-1055
+A-20896,Yarrow Media,EMEA,Mid-market,Technology,632,131000,R-1055
+A-20897,Harbor Labs,EMEA,Mid-market,Public sector,2818,206000,R-1055
+A-20898,Basalt Analytics,EMEA,Mid-market,Logistics,4269,135000,R-1055
+A-20899,Juniper Analytics,EMEA,Mid-market,Financial services,2467,164000,R-1055
+A-20900,Northgate Foods,EMEA,Mid-market,Energy,4071,226000,R-1055
+A-20901,Pinecrest Analytics,EMEA,Mid-market,Logistics,1860,227000,R-1055
+A-20902,Kestrel Capital,EMEA,Mid-market,Logistics,3348,138000,R-1055
+A-20903,Basalt Capital,EMEA,Mid-market,Financial services,4385,174000,R-1055
+A-20904,Zephyr Analytics,EMEA,Mid-market,Energy,1605,157000,R-1055
+A-20905,Foxglove Telecom,EMEA,Mid-market,Healthcare,4623,177000,R-1055
+A-20906,Zephyr Telecom,EMEA,Mid-market,Energy,4305,120000,R-1055
+A-20907,Harbor Partners,EMEA,Mid-market,Public sector,4044,138000,R-1055
+A-20908,Silverline Foods,EMEA,Mid-market,Logistics,803,151000,R-1055
+A-20909,Tidewater Media,EMEA,Mid-market,Manufacturing,4024,206000,R-1055
+A-20910,Lumen Foods,EMEA,Mid-market,Technology,1713,139000,R-1055
+A-20911,Tidewater Health,EMEA,Mid-market,Healthcare,944,110000,R-1056
+A-20912,Marlow Labs,EMEA,Mid-market,Retail,1344,122000,R-1056
+A-20913,Pinecrest Energy,EMEA,Mid-market,Retail,3788,82000,R-1056
+A-20914,Kestrel Systems,EMEA,Mid-market,Energy,738,114000,R-1056
+A-20915,Yarrow Foods,EMEA,Mid-market,Manufacturing,1181,102000,R-1056
+A-20916,Cedar Media,EMEA,Mid-market,Manufacturing,2815,85000,R-1056
+A-20917,Willow Health,EMEA,Mid-market,Energy,660,88000,R-1056
+A-20918,Zephyr Health,EMEA,Mid-market,Manufacturing,1041,186000,R-1056
+A-20919,Oakridge Media,EMEA,Mid-market,Manufacturing,1791,145000,R-1056
+A-20920,Dunlin Retail,EMEA,Mid-market,Retail,2592,137000,R-1056
+A-20921,Upland Analytics,EMEA,Mid-market,Logistics,2017,150000,R-1056
+A-20922,Vantage Health,EMEA,Mid-market,Public sector,4367,118000,R-1057
+A-20923,Vantage Logistics,EMEA,Mid-market,Public sector,2607,216000,R-1057
+A-20924,Oakridge Insurance,EMEA,Mid-market,Financial services,642,142000,R-1057
+A-20925,Driftwood Energy,EMEA,Mid-market,Healthcare,3612,209000,R-1057
+A-20926,Dunlin Foods,EMEA,Mid-market,Energy,3084,233000,R-1057
+A-20927,Arden Health,EMEA,Mid-market,Financial services,3607,122000,R-1057
+A-20928,Arden Analytics,EMEA,Mid-market,Retail,3624,172000,R-1057
+A-20929,Cobalt Logistics,EMEA,Mid-market,Retail,4729,302000,R-1057
+A-20930,Vantage Partners,EMEA,Mid-market,Financial services,3133,285000,R-1057
+A-20931,Quarry Telecom,EMEA,Mid-market,Logistics,1347,145000,R-1057
+A-20932,Redfern Health,EMEA,Mid-market,Manufacturing,1296,163000,R-1057
+A-20933,Driftwood Telecom,EMEA,Mid-market,Energy,1885,218000,R-1057
+A-20934,Silverline Manufacturing,EMEA,Mid-market,Manufacturing,4960,297000,R-1057
+A-20935,Granite Health,EMEA,Mid-market,Manufacturing,1007,144000,R-1057
+A-20936,Tidewell Logistics,EMEA,Mid-market,Energy,4981,161000,R-1057
+A-20937,Bramble Partners,EMEA,Mid-market,Logistics,2586,182000,R-1057
+A-20938,Lumen Energy,EMEA,Mid-market,Technology,2328,202000,R-1058
+A-20939,Cedar Media,EMEA,Mid-market,Manufacturing,4568,126000,R-1058
+A-20940,Harbor Logistics,EMEA,Mid-market,Technology,1879,91000,R-1058
+A-20941,Ember Health,EMEA,Mid-market,Healthcare,4660,188000,R-1058
+A-20942,Cobalt Manufacturing,EMEA,Mid-market,Retail,988,120000,R-1058
+A-20943,Elm Analytics,EMEA,Mid-market,Healthcare,2865,258000,R-1058
+A-20944,Dunlin Freight,EMEA,Mid-market,Financial services,4919,135000,R-1058
+A-20945,Redfern Freight,EMEA,Mid-market,Energy,2132,249000,R-1058
+A-20946,Ironleaf Telecom,EMEA,Mid-market,Retail,2016,160000,R-1058
+A-20947,Cobalt Insurance,EMEA,Mid-market,Energy,1637,168000,R-1058
+A-20948,Cobalt Freight,EMEA,Mid-market,Logistics,4228,252000,R-1058
+A-20949,Redfern Labs,EMEA,Mid-market,Manufacturing,4117,143000,R-1058
+A-20950,Cedar Freight,EMEA,Mid-market,Financial services,4687,203000,R-1058
+A-20951,Tidewater Labs,EMEA,Mid-market,Energy,2805,166000,R-1058
+A-20952,Cedar Systems,EMEA,Mid-market,Financial services,993,202000,R-1058
+A-20953,Basalt Foods,EMEA,Mid-market,Financial services,1820,318000,R-1058
+A-20954,Arden Partners,EMEA,Mid-market,Retail,1986,109000,R-1058
+A-20955,Zephyr Labs,EMEA,Mid-market,Public sector,2848,113000,R-1058
+A-20956,Quarry Logistics,EMEA,Mid-market,Financial services,1915,130000,R-1058
+A-20957,Vantage Health,EMEA,Mid-market,Healthcare,2655,137000,R-1059
+A-20958,Oakridge Foods,EMEA,Mid-market,Manufacturing,2852,170000,R-1059
+A-20959,Kestrel Foods,EMEA,Mid-market,Retail,514,188000,R-1059
+A-20960,Cedar Systems,EMEA,Mid-market,Retail,1338,258000,R-1059
+A-20961,Marlow Capital,EMEA,Mid-market,Financial services,678,142000,R-1059
+A-20962,Elm Health,EMEA,Mid-market,Logistics,4906,123000,R-1059
+A-20963,Pinecrest Labs,EMEA,Mid-market,Retail,1612,137000,R-1059
+A-20964,Basalt Freight,EMEA,Mid-market,Logistics,2385,149000,R-1059
+A-20965,Tidewater Telecom,EMEA,Mid-market,Retail,2836,142000,R-1059
+A-20966,Tidewater Health,EMEA,Mid-market,Financial services,2594,185000,R-1059
+A-20967,Marlow Manufacturing,EMEA,Mid-market,Technology,4850,95000,R-1059
+A-20968,Northgate Analytics,EMEA,Mid-market,Financial services,3155,155000,R-1059
+A-20969,Vantage Analytics,EMEA,Mid-market,Financial services,2330,193000,R-1059
+A-20970,Foxglove Partners,EMEA,Mid-market,Manufacturing,1531,124000,R-1059
+A-20971,Juniper Energy,EMEA,Mid-market,Financial services,3066,168000,R-1060
+A-20972,Cobalt Analytics,EMEA,Mid-market,Public sector,1208,175000,R-1060
+A-20973,Cedar Capital,EMEA,Mid-market,Financial services,754,121000,R-1060
+A-20974,Northgate Insurance,EMEA,Mid-market,Retail,3362,146000,R-1060
+A-20975,Oakridge Retail,EMEA,Mid-market,Logistics,4640,152000,R-1060
+A-20976,Quarry Logistics,EMEA,Mid-market,Retail,500,153000,R-1060
+A-20977,Tidewater Insurance,EMEA,Mid-market,Manufacturing,3226,332000,R-1060
+A-20978,Juniper Labs,EMEA,Mid-market,Technology,3466,128000,R-1060
+A-20979,Willow Capital,EMEA,Mid-market,Technology,927,193000,R-1060
+A-20980,Juniper Partners,EMEA,Mid-market,Retail,4840,60000,R-1060
+A-20981,Cedar Media,EMEA,Mid-market,Public sector,4226,102000,R-1060
+A-20982,Pinecrest Media,EMEA,Mid-market,Technology,4774,100000,R-1060
+A-20983,Marlow Health,EMEA,Mid-market,Technology,3939,112000,R-1060
+A-20984,Dunlin Media,EMEA,Mid-market,Financial services,4239,209000,R-1060
+A-20985,Kestrel Logistics,EMEA,Mid-market,Energy,1139,122000,R-1060
+A-20986,Quarry Systems,EMEA,Mid-market,Healthcare,4909,287000,R-1061
+A-20987,Kestrel Partners,EMEA,Mid-market,Technology,1540,122000,R-1061
+A-20988,Marlow Retail,EMEA,Mid-market,Financial services,1396,125000,R-1061
+A-20989,Vantage Manufacturing,EMEA,Mid-market,Technology,3250,205000,R-1061
+A-20990,Arden Capital,EMEA,Mid-market,Public sector,1873,89000,R-1061
+A-20991,Driftwood Health,EMEA,Mid-market,Technology,3262,167000,R-1061
+A-20992,Vantage Freight,EMEA,Mid-market,Healthcare,1369,170000,R-1061
+A-20993,Northgate Partners,EMEA,Mid-market,Financial services,3288,99000,R-1061
+A-20994,Dunlin Labs,EMEA,Mid-market,Manufacturing,3304,171000,R-1061
+A-20995,Dunlin Freight,EMEA,Mid-market,Energy,4121,210000,R-1061
+A-20996,Arden Partners,EMEA,Mid-market,Energy,4393,102000,R-1061
+A-20997,Granite Partners,EMEA,Mid-market,Healthcare,3480,208000,R-1061
+A-20998,Granite Logistics,EMEA,Mid-market,Financial services,4668,103000,R-1061
+A-20999,Vantage Manufacturing,EMEA,Mid-market,Healthcare,4159,133000,R-1061
+A-21000,Zephyr Media,EMEA,Mid-market,Technology,896,183000,R-1061
+A-21001,Ironleaf Partners,EMEA,Mid-market,Energy,4289,163000,R-1061
+A-21002,Harrowgate Freight,EMEA,Mid-market,Public sector,4824,136000,R-1061
+A-21003,Bramble Health,EMEA,Mid-market,Public sector,3430,128000,R-1061
+A-21004,Basalt Health,EMEA,Mid-market,Manufacturing,4438,176000,R-1061
+A-21005,Oakridge Systems,EMEA,Mid-market,Energy,3315,200000,R-1062
+A-21006,Kestrel Health,EMEA,Mid-market,Energy,2821,169000,R-1062
+A-21007,Marlow Labs,EMEA,Mid-market,Manufacturing,840,173000,R-1062
+A-21008,Marlow Health,EMEA,Mid-market,Public sector,4816,279000,R-1062
+A-21009,Marlow Systems,EMEA,Mid-market,Energy,2982,174000,R-1062
+A-21010,Ironleaf Analytics,EMEA,Mid-market,Manufacturing,2427,144000,R-1062
+A-21011,Ember Manufacturing,EMEA,Mid-market,Logistics,2417,155000,R-1062
+A-21012,Willow Insurance,EMEA,Mid-market,Public sector,1414,150000,R-1062
+A-21013,Redfern Labs,EMEA,Mid-market,Technology,2546,195000,R-1062
+A-21014,Dunlin Insurance,EMEA,Mid-market,Financial services,4089,264000,R-1062
+A-21015,Upland Media,EMEA,Mid-market,Technology,2156,135000,R-1062
+A-21016,Driftwood Logistics,EMEA,Mid-market,Retail,3145,156000,R-1062
+A-21017,Vantage Partners,EMEA,Mid-market,Manufacturing,702,203000,R-1062
+A-21018,Arden Health,EMEA,Mid-market,Public sector,1890,359000,R-1062
+A-21019,Northgate Labs,EMEA,Mid-market,Logistics,3309,144000,R-1062
+A-21020,Cobalt Health,EMEA,Mid-market,Logistics,4875,214000,R-1062
+A-21021,Tidewater Freight,EMEA,Mid-market,Healthcare,2106,108000,R-1062
+A-21022,Northgate Foods,EMEA,Mid-market,Public sector,4236,185000,R-1062
+A-21023,Driftwood Energy,EMEA,Mid-market,Logistics,2194,227000,R-1062
+A-21024,Yarrow Energy,EMEA,Mid-market,Financial services,3212,114000,R-1062
+A-21025,Alder Foods,EMEA,Mid-market,Energy,1928,230000,R-1062
+A-21026,Harbor Systems,EMEA,Mid-market,Manufacturing,3447,164000,R-1062
+A-21027,Foxglove Media,EMEA,Mid-market,Technology,2157,199000,R-1062
+A-21028,Pinecrest Health,EMEA,Mid-market,Public sector,4181,262000,R-1062
+A-21029,Basalt Insurance,EMEA,Commercial,Logistics,53,83000,R-1063
+A-21030,Lumen Media,EMEA,Commercial,Financial services,114,64000,R-1063
+A-21031,Willow Capital,EMEA,Commercial,Healthcare,206,80000,R-1063
+A-21032,Yarrow Manufacturing,EMEA,Commercial,Manufacturing,83,89000,R-1063
+A-21033,Basalt Partners,EMEA,Commercial,Manufacturing,167,71000,R-1063
+A-21034,Juniperhill Systems,EMEA,Commercial,Logistics,359,70000,R-1063
+A-21035,Redfern Analytics,EMEA,Commercial,Energy,226,48000,R-1063
+A-21036,Bramble Foods,EMEA,Commercial,Public sector,224,44000,R-1063
+A-21037,Juniper Analytics,EMEA,Commercial,Logistics,290,32000,R-1063
+A-21038,Dunlin Capital,EMEA,Commercial,Technology,162,48000,R-1063
+A-21039,Oakridge Analytics,EMEA,Commercial,Retail,266,103000,R-1063
+A-21040,Bramble Manufacturing,EMEA,Commercial,Retail,327,38000,R-1063
+A-21041,Silverline Manufacturing,EMEA,Commercial,Financial services,338,61000,R-1063
+A-21042,Zephyr Manufacturing,EMEA,Commercial,Public sector,376,94000,R-1063
+A-21043,Redfern Foods,EMEA,Commercial,Retail,258,65000,R-1063
+A-21044,Pinecrest Partners,EMEA,Commercial,Manufacturing,243,90000,R-1064
+A-21045,Foxglove Telecom,EMEA,Commercial,Financial services,62,88000,R-1064
+A-21046,Redfern Manufacturing,EMEA,Commercial,Manufacturing,494,59000,R-1064
+A-21047,Zephyr Freight,EMEA,Commercial,Financial services,269,57000,R-1064
+A-21048,Ironleaf Foods,EMEA,Commercial,Retail,334,108000,R-1064
+A-21049,Marlow Foods,EMEA,Commercial,Retail,445,53000,R-1064
+A-21050,Harbor Logistics,EMEA,Commercial,Energy,248,60000,R-1064
+A-21051,Zephyr Telecom,EMEA,Commercial,Energy,136,87000,R-1064
+A-21052,Granite Partners,EMEA,Commercial,Financial services,253,104000,R-1064
+A-21053,Willow Partners,EMEA,Commercial,Energy,451,39000,R-1064
+A-21054,Quarry Partners,EMEA,Commercial,Logistics,465,92000,R-1064
+A-21055,Dunlin Manufacturing,EMEA,Commercial,Public sector,237,72000,R-1064
+A-21056,Basalt Manufacturing,EMEA,Commercial,Manufacturing,175,109000,R-1064
+A-21057,Bramble Manufacturing,EMEA,Commercial,Public sector,432,57000,R-1064
+A-21058,Granite Logistics,EMEA,Commercial,Retail,221,144000,R-1064
+A-21059,Dunlin Systems,EMEA,Commercial,Logistics,120,78000,R-1064
+A-21060,Harbor Capital,EMEA,Commercial,Manufacturing,217,88000,R-1064
+A-21061,Marlow Freight,EMEA,Commercial,Retail,170,75000,R-1064
+A-21062,Elm Energy,EMEA,Commercial,Healthcare,280,101000,R-1064
+A-21063,Juniper Freight,EMEA,Commercial,Financial services,95,65000,R-1064
+A-21064,Tidewater Analytics,EMEA,Commercial,Manufacturing,155,87000,R-1064
+A-21065,Tidewater Foods,EMEA,Commercial,Technology,269,91000,R-1064
+A-21066,Pinecrest Foods,EMEA,Commercial,Public sector,399,105000,R-1064
+A-21067,Zephyr Health,EMEA,Commercial,Energy,293,163000,R-1064
+A-21068,Juniper Capital,EMEA,Commercial,Healthcare,420,64000,R-1064
+A-21069,Quarry Labs,EMEA,Commercial,Logistics,257,92000,R-1064
+A-21070,Lumen Partners,EMEA,Commercial,Logistics,428,71000,R-1064
+A-21071,Bramble Health,EMEA,Commercial,Public sector,396,94000,R-1064
+A-21072,Zephyr Manufacturing,EMEA,Commercial,Energy,71,88000,R-1064
+A-21073,Driftwood Logistics,EMEA,Commercial,Retail,497,86000,R-1064
+A-21074,Arden Logistics,EMEA,Commercial,Retail,264,106000,R-1065
+A-21075,Basalt Manufacturing,EMEA,Commercial,Public sector,246,113000,R-1065
+A-21076,Willow Logistics,EMEA,Commercial,Public sector,305,41000,R-1065
+A-21077,Arden Insurance,EMEA,Commercial,Financial services,155,82000,R-1065
+A-21078,Silverline Systems,EMEA,Commercial,Manufacturing,248,41000,R-1065
+A-21079,Elm Analytics,EMEA,Commercial,Logistics,233,70000,R-1065
+A-21080,Redfern Analytics,EMEA,Commercial,Retail,175,66000,R-1065
+A-21081,Juniper Logistics,EMEA,Commercial,Technology,315,54000,R-1065
+A-21082,Ember Logistics,EMEA,Commercial,Manufacturing,186,57000,R-1065
+A-21083,Elm Energy,EMEA,Commercial,Energy,278,51000,R-1065
+A-21084,Cobalt Insurance,EMEA,Commercial,Technology,458,95000,R-1065
+A-21085,Lumen Capital,EMEA,Commercial,Retail,458,108000,R-1065
+A-21086,Ember Telecom,EMEA,Commercial,Energy,312,101000,R-1065
+A-21087,Elm Partners,EMEA,Commercial,Energy,171,55000,R-1065
+A-21088,Redfern Energy,EMEA,Commercial,Logistics,371,75000,R-1065
+A-21089,Tidewater Media,EMEA,Commercial,Financial services,231,84000,R-1065
+A-21090,Silverline Freight,EMEA,Commercial,Technology,491,65000,R-1065
+A-21091,Zephyr Insurance,EMEA,Commercial,Manufacturing,461,63000,R-1065
+A-21092,Bramble Energy,EMEA,Commercial,Technology,93,78000,R-1065
+A-21093,Juniperhill Systems,EMEA,Commercial,Technology,265,62000,R-1066
+A-21094,Oakridge Logistics,EMEA,Commercial,Technology,409,53000,R-1066
+A-21095,Kestrel Retail,EMEA,Commercial,Energy,356,81000,R-1066
+A-21096,Foxglove Health,EMEA,Commercial,Technology,301,79000,R-1066
+A-21097,Silverline Insurance,EMEA,Commercial,Logistics,135,80000,R-1066
+A-21098,Vantage Telecom,EMEA,Commercial,Energy,159,87000,R-1066
+A-21099,Elm Analytics,EMEA,Commercial,Manufacturing,180,60000,R-1066
+A-21100,Harbor Insurance,EMEA,Commercial,Retail,93,60000,R-1066
+A-21101,Ironleaf Energy,EMEA,Commercial,Energy,224,83000,R-1066
+A-21102,Granite Insurance,EMEA,Commercial,Healthcare,85,71000,R-1066
+A-21103,Quarry Retail,EMEA,Commercial,Manufacturing,72,58000,R-1066
+A-21104,Redfern Freight,EMEA,Commercial,Technology,79,54000,R-1066
+A-21105,Ironleaf Labs,EMEA,Commercial,Technology,378,86000,R-1066
+A-21106,Foxglove Media,EMEA,Commercial,Logistics,367,71000,R-1066
+A-21107,Lumen Health,EMEA,Commercial,Healthcare,367,54000,R-1066
+A-21108,Upland Capital,EMEA,Commercial,Technology,401,57000,R-1066
+A-21109,Vantmoor Energy,EMEA,Commercial,Technology,146,78000,R-1066
+A-21110,Arden Labs,EMEA,Commercial,Manufacturing,56,78000,R-1066
+A-21111,Willow Telecom,EMEA,Commercial,Energy,490,86000,R-1066
+A-21112,Arden Telecom,EMEA,Commercial,Financial services,113,67000,R-1066
+A-21113,Juniper Media,EMEA,Commercial,Technology,99,78000,R-1067
+A-21114,Granite Foods,EMEA,Commercial,Technology,222,70000,R-1067
+A-21115,Kestrel Foods,EMEA,Commercial,Retail,156,86000,R-1067
+A-21116,Foxglove Insurance,EMEA,Commercial,Public sector,196,58000,R-1067
+A-21117,Cedar Energy,EMEA,Commercial,Public sector,276,64000,R-1067
+A-21118,Driftwood Manufacturing,EMEA,Commercial,Healthcare,333,61000,R-1067
+A-21119,Harbor Logistics,EMEA,Commercial,Healthcare,412,52000,R-1067
+A-21120,Willow Foods,EMEA,Commercial,Financial services,100,68000,R-1067
+A-21121,Tidewater Foods,EMEA,Commercial,Logistics,81,73000,R-1067
+A-21122,Tidewater Freight,EMEA,Commercial,Financial services,393,71000,R-1067
+A-21123,Cobalt Telecom,EMEA,Commercial,Healthcare,124,40000,R-1067
+A-21124,Upland Systems,EMEA,Commercial,Technology,443,77000,R-1067
+A-21125,Tidewater Labs,EMEA,Commercial,Public sector,362,82000,R-1067
+A-21126,Silverline Telecom,EMEA,Commercial,Public sector,103,90000,R-1067
+A-21127,Basalt Capital,EMEA,Commercial,Logistics,195,117000,R-1068
+A-21128,Alder Media,EMEA,Commercial,Manufacturing,479,159000,R-1068
+A-21129,Harbor Telecom,EMEA,Commercial,Healthcare,306,114000,R-1068
+A-21130,Lumen Capital,EMEA,Commercial,Healthcare,381,79000,R-1068
+A-21131,Willow Logistics,EMEA,Commercial,Technology,453,113000,R-1068
+A-21132,Arden Insurance,EMEA,Commercial,Technology,103,129000,R-1068
+A-21133,Alder Foods,EMEA,Commercial,Healthcare,247,66000,R-1068
+A-21134,Tidewater Analytics,EMEA,Commercial,Manufacturing,136,154000,R-1068
+A-21135,Tidewater Systems,EMEA,Commercial,Healthcare,281,81000,R-1068
+A-21136,Juniper Analytics,EMEA,Commercial,Technology,457,149000,R-1068
+A-21137,Foxglove Foods,EMEA,Commercial,Technology,486,120000,R-1068
+A-21138,Northgate Partners,EMEA,Commercial,Energy,83,109000,R-1068
+A-21139,Upland Energy,EMEA,Commercial,Energy,374,168000,R-1068
+A-21140,Marlow Telecom,EMEA,Commercial,Manufacturing,334,49000,R-1068
+A-21141,Bramble Systems,EMEA,Commercial,Healthcare,484,92000,R-1068
+A-21142,Granite Partners,EMEA,Commercial,Financial services,255,98000,R-1068
+A-21143,Elm Manufacturing,EMEA,Commercial,Financial services,130,76000,R-1068
+A-21144,Yarrow Energy,EMEA,Commercial,Public sector,160,107000,R-1068
+A-21145,Juniper Retail,EMEA,Commercial,Technology,213,118000,R-1068
+A-21146,Driftwood Telecom,EMEA,Commercial,Public sector,288,145000,R-1068
+A-21147,Dunlin Logistics,EMEA,Commercial,Healthcare,388,123000,R-1068
+A-21148,Yarrow Manufacturing,EMEA,Commercial,Public sector,495,106000,R-1068
+A-21149,Cobalt Manufacturing,EMEA,Commercial,Manufacturing,306,76000,R-1068
+A-21150,Upland Partners,EMEA,Commercial,Technology,487,117000,R-1068
+A-21151,Marlow Labs,EMEA,Commercial,Healthcare,398,72000,R-1068
+A-21152,Harbor Logistics,EMEA,Commercial,Manufacturing,490,142000,R-1068
+A-21153,Vantage Analytics,EMEA,Commercial,Retail,138,104000,R-1068
+A-21154,Juniper Analytics,EMEA,Commercial,Financial services,336,153000,R-1068
+A-21155,Kestrel Systems,EMEA,Commercial,Retail,197,118000,R-1068
+A-21156,Elm Health,EMEA,Commercial,Manufacturing,345,144000,R-1068
+A-21157,Juniper Energy,EMEA,Commercial,Energy,449,143000,R-1068
+A-21158,Marlow Telecom,EMEA,Commercial,Technology,82,145000,R-1068
+A-21159,Oakridge Systems,EMEA,Commercial,Technology,212,164000,R-1068
+A-21160,Bramble Manufacturing,EMEA,Commercial,Energy,133,50000,R-1068
+A-21161,Quarry Health,EMEA,Commercial,Manufacturing,126,103000,R-1068
+A-21162,Upland Telecom,EMEA,Commercial,Healthcare,471,93000,R-1068
+A-21163,Alder Capital,EMEA,Commercial,Financial services,300,74000,R-1068
+A-21164,Vantage Manufacturing,EMEA,Commercial,Financial services,72,110000,R-1068
+A-21165,Driftwood Media,EMEA,Commercial,Public sector,104,116000,R-1068
+A-21166,Foxglove Analytics,EMEA,Commercial,Public sector,410,51000,R-1069
+A-21167,Bramble Freight,EMEA,Commercial,Financial services,390,70000,R-1069
+A-21168,Ember Manufacturing,EMEA,Commercial,Healthcare,337,56000,R-1069
+A-21169,Silverline Labs,EMEA,Commercial,Public sector,414,40000,R-1069
+A-21170,Northgate Media,EMEA,Commercial,Financial services,372,43000,R-1069
+A-21171,Tidewater Insurance,EMEA,Commercial,Logistics,243,70000,R-1069
+A-21172,Redfern Systems,EMEA,Commercial,Logistics,140,49000,R-1069
+A-21173,Yarrow Analytics,EMEA,Commercial,Financial services,356,57000,R-1069
+A-21174,Driftwood Foods,EMEA,Commercial,Manufacturing,212,34000,R-1069
+A-21175,Ember Partners,EMEA,Commercial,Public sector,184,62000,R-1069
+A-21176,Harbor Systems,EMEA,Commercial,Healthcare,54,68000,R-1069
+A-21177,Driftwood Insurance,EMEA,Commercial,Retail,495,43000,R-1069
+A-21178,Ironleaf Energy,EMEA,Commercial,Logistics,491,40000,R-1069
+A-21179,Arden Health,EMEA,Commercial,Technology,355,73000,R-1069
+A-21180,Graniteview Telecom,EMEA,Commercial,Public sector,146,74000,R-1069
+A-21181,Cobalt Freight,EMEA,Commercial,Retail,452,75000,R-1070
+A-21182,Basalt Telecom,EMEA,Commercial,Logistics,164,58000,R-1070
+A-21183,Tidewater Systems,EMEA,Commercial,Public sector,241,49000,R-1070
+A-21184,Harbor Health,EMEA,Commercial,Retail,261,65000,R-1070
+A-21185,Northgate Freight,EMEA,Commercial,Retail,114,49000,R-1070
+A-21186,Arden Freight,EMEA,Commercial,Healthcare,276,74000,R-1070
+A-21187,Silverline Retail,EMEA,Commercial,Healthcare,497,74000,R-1070
+A-21188,Cedar Logistics,EMEA,Commercial,Healthcare,273,66000,R-1070
+A-21189,Alder Labs,EMEA,Commercial,Technology,287,102000,R-1070
+A-21190,Upland Systems,EMEA,Commercial,Healthcare,269,69000,R-1070
+A-21191,Pinecrest Health,EMEA,Commercial,Technology,155,66000,R-1070
+A-21192,Dunlin Foods,EMEA,Commercial,Logistics,205,112000,R-1070
+A-21193,Driftwood Capital,EMEA,Commercial,Logistics,69,54000,R-1070
+A-21194,Willow Media,EMEA,Commercial,Logistics,136,50000,R-1070
+A-21195,Cedar Partners,EMEA,Commercial,Retail,304,90000,R-1070
+A-21196,Upland Health,EMEA,Commercial,Healthcare,393,89000,R-1070
+A-21197,Juniper Freight,EMEA,Commercial,Logistics,146,44000,R-1070
+A-21198,Oakridge Freight,EMEA,Commercial,Public sector,467,106000,R-1070
+A-21199,Cobalt Analytics,EMEA,Commercial,Public sector,449,83000,R-1070
+A-21200,Oakridge Analytics,EMEA,Commercial,Healthcare,170,70000,R-1070
+A-21201,Granite Systems,EMEA,Commercial,Manufacturing,243,58000,R-1070
+A-21202,Zephyr Labs,APAC,Enterprise,Healthcare,18891,498000,R-1071
+A-21203,Silverline Systems,APAC,Enterprise,Logistics,36565,444000,R-1071
+A-21204,Zephyrine Energy,APAC,Enterprise,Technology,15549,639000,R-1071
+A-21205,Graniteview Telecom,APAC,Enterprise,Public sector,33389,354000,R-1071
+A-21206,Redfern Insurance,APAC,Enterprise,Technology,37683,352000,R-1071
+A-21207,Northgate Logistics,APAC,Enterprise,Retail,6923,478000,R-1071
+A-21208,Lumen Freight,APAC,Enterprise,Energy,58054,338000,R-1071
+A-21209,Northgate Labs,APAC,Enterprise,Logistics,56218,301000,R-1071
+A-21210,Granite Freight,APAC,Enterprise,Financial services,53231,225000,R-1071
+A-21211,Redfern Systems,APAC,Enterprise,Healthcare,32161,570000,R-1071
+A-21212,Zephyr Manufacturing,APAC,Enterprise,Public sector,36776,347000,R-1071
+A-21213,Basalt Manufacturing,APAC,Enterprise,Healthcare,23152,575000,R-1072
+A-21214,Dunlin Energy,APAC,Enterprise,Retail,58269,405000,R-1072
+A-21215,Alder Insurance,APAC,Enterprise,Healthcare,9518,590000,R-1072
+A-21216,Cedar Manufacturing,APAC,Enterprise,Financial services,55665,426000,R-1072
+A-21217,Quarry Retail,APAC,Enterprise,Manufacturing,10934,440000,R-1072
+A-21218,Basalt Energy,APAC,Enterprise,Retail,47863,349000,R-1072
+A-21219,Redfern Manufacturing,APAC,Enterprise,Manufacturing,42941,332000,R-1072
+A-21220,Silverline Freight,APAC,Enterprise,Logistics,23518,528000,R-1072
+A-21221,Pinecrest Logistics,APAC,Enterprise,Healthcare,23899,341000,R-1072
+A-21222,Granite Energy,APAC,Enterprise,Retail,15809,374000,R-1072
+A-21223,Willow Logistics,APAC,Enterprise,Public sector,18549,850000,R-1073
+A-21224,Cedar Freight,APAC,Enterprise,Financial services,27863,884000,R-1073
+A-21225,Oakridge Energy,APAC,Enterprise,Energy,55441,310000,R-1073
+A-21226,Cobalt Analytics,APAC,Enterprise,Public sector,50737,469000,R-1073
+A-21227,Granite Freight,APAC,Enterprise,Retail,14312,335000,R-1073
+A-21228,Cobalt Health,APAC,Enterprise,Public sector,19831,561000,R-1073
+A-21229,Kestrel Logistics,APAC,Enterprise,Healthcare,17661,386000,R-1073
+A-21230,Ember Health,APAC,Enterprise,Public sector,51623,909000,R-1073
+A-21231,Elm Energy,APAC,Enterprise,Manufacturing,47701,377000,R-1073
+A-21232,Yarrow Foods,APAC,Enterprise,Healthcare,29441,552000,R-1074
+A-21233,Upland Health,APAC,Enterprise,Manufacturing,40670,492000,R-1074
+A-21234,Alder Health,APAC,Enterprise,Logistics,45028,542000,R-1074
+A-21235,Pinecrest Energy,APAC,Enterprise,Public sector,7591,307000,R-1074
+A-21236,Oakridge Capital,APAC,Enterprise,Financial services,12125,614000,R-1074
+A-21237,Granite Energy,APAC,Enterprise,Manufacturing,51415,765000,R-1074
+A-21238,Yarrow Health,APAC,Enterprise,Energy,48562,507000,R-1074
+A-21239,Vantage Analytics,APAC,Enterprise,Manufacturing,22017,620000,R-1074
+A-21240,Tidewater Partners,APAC,Enterprise,Logistics,33445,362000,R-1074
+A-21241,Lumenfield Telecom,APAC,Enterprise,Manufacturing,14923,398000,R-1074
+A-21242,Arden Logistics,APAC,Mid-market,Financial services,1457,224000,R-1075
+A-21243,Marlow Health,APAC,Mid-market,Healthcare,1744,140000,R-1075
+A-21244,Tidewater Systems,APAC,Mid-market,Logistics,4469,217000,R-1075
+A-21245,Bramble Labs,APAC,Mid-market,Manufacturing,727,201000,R-1075
+A-21246,Northgate Partners,APAC,Mid-market,Retail,3615,280000,R-1075
+A-21247,Northgate Partners,APAC,Mid-market,Energy,3204,88000,R-1075
+A-21248,Quarry Analytics,APAC,Mid-market,Manufacturing,1336,237000,R-1075
+A-21249,Bramble Labs,APAC,Mid-market,Logistics,2059,197000,R-1075
+A-21250,Foxglove Systems,APAC,Mid-market,Technology,3514,148000,R-1075
+A-21251,Quarry Freight,APAC,Mid-market,Retail,696,106000,R-1075
+A-21252,Pinecrest Systems,APAC,Mid-market,Technology,3267,158000,R-1075
+A-21253,Cobalt Capital,APAC,Mid-market,Public sector,1858,152000,R-1075
+A-21254,Marlow Insurance,APAC,Mid-market,Public sector,2873,204000,R-1075
+A-21255,Yarrow Insurance,APAC,Mid-market,Healthcare,3483,110000,R-1075
+A-21256,Harbor Telecom,APAC,Mid-market,Financial services,2686,107000,R-1075
+A-21257,Quarry Partners,APAC,Mid-market,Logistics,4763,129000,R-1075
+A-21258,Kestrel Labs,APAC,Mid-market,Public sector,3600,79000,R-1076
+A-21259,Yarrow Foods,APAC,Mid-market,Energy,2534,132000,R-1076
+A-21260,Driftwood Retail,APAC,Mid-market,Energy,1558,129000,R-1076
+A-21261,Upland Partners,APAC,Mid-market,Financial services,4445,124000,R-1076
+A-21262,Oakridge Retail,APAC,Mid-market,Logistics,3262,206000,R-1076
+A-21263,Zephyr Analytics,APAC,Mid-market,Manufacturing,3498,234000,R-1076
+A-21264,Cedar Energy,APAC,Mid-market,Retail,619,99000,R-1076
+A-21265,Tidewater Systems,APAC,Mid-market,Healthcare,2674,203000,R-1076
+A-21266,Cobalt Analytics,APAC,Mid-market,Public sector,1921,157000,R-1076
+A-21267,Ember Telecom,APAC,Mid-market,Healthcare,1226,154000,R-1076
+A-21268,Cobalt Telecom,APAC,Mid-market,Manufacturing,4793,190000,R-1076
+A-21269,Redfern Energy,APAC,Mid-market,Technology,3678,123000,R-1076
+A-21270,Vantage Capital,APAC,Mid-market,Logistics,2367,150000,R-1076
+A-21271,Foxglove Capital,APAC,Mid-market,Manufacturing,4839,144000,R-1077
+A-21272,Basalt Logistics,APAC,Mid-market,Energy,4841,122000,R-1077
+A-21273,Zephyr Analytics,APAC,Mid-market,Logistics,1579,128000,R-1077
+A-21274,Marlow Retail,APAC,Mid-market,Financial services,3001,98000,R-1077
+A-21275,Cedar Foods,APAC,Mid-market,Healthcare,4999,248000,R-1077
+A-21276,Alder Analytics,APAC,Mid-market,Energy,1519,82000,R-1077
+A-21277,Kestrel Foods,APAC,Mid-market,Energy,3048,336000,R-1077
+A-21278,Arden Media,APAC,Mid-market,Financial services,3409,87000,R-1077
+A-21279,Ironleaf Foods,APAC,Mid-market,Financial services,2660,99000,R-1077
+A-21280,Ember Systems,APAC,Mid-market,Technology,2975,114000,R-1077
+A-21281,Zephyr Retail,APAC,Mid-market,Healthcare,1696,206000,R-1077
+A-21282,Arden Health,APAC,Mid-market,Energy,3393,89000,R-1077
+A-21283,Cedar Freight,APAC,Mid-market,Financial services,1373,191000,R-1077
+A-21284,Dunlin Telecom,APAC,Mid-market,Public sector,1869,150000,R-1077
+A-21285,Elm Systems,APAC,Mid-market,Logistics,3263,91000,R-1077
+A-21286,Northgate Freight,APAC,Mid-market,Energy,2280,167000,R-1077
+A-21287,Cedar Health,APAC,Mid-market,Technology,3870,149000,R-1078
+A-21288,Quarry Systems,APAC,Mid-market,Energy,769,154000,R-1078
+A-21289,Lumen Capital,APAC,Mid-market,Retail,859,130000,R-1078
+A-21290,Dunlin Foods,APAC,Mid-market,Energy,4941,117000,R-1078
+A-21291,Northgate Retail,APAC,Mid-market,Retail,2868,154000,R-1078
+A-21292,Dunlin Telecom,APAC,Mid-market,Public sector,1997,162000,R-1078
+A-21293,Juniper Energy,APAC,Mid-market,Manufacturing,4873,98000,R-1078
+A-21294,Juniper Insurance,APAC,Mid-market,Technology,2603,173000,R-1078
+A-21295,Basalt Labs,APAC,Mid-market,Retail,572,127000,R-1078
+A-21296,Driftwood Health,APAC,Mid-market,Technology,3291,114000,R-1078
+A-21297,Ember Labs,APAC,Mid-market,Healthcare,1864,167000,R-1078
+A-21298,Alder Labs,APAC,Mid-market,Technology,4609,222000,R-1078
+A-21299,Dunlin Logistics,APAC,Mid-market,Retail,4629,116000,R-1078
+A-21300,Redfern Foods,APAC,Mid-market,Healthcare,1621,160000,R-1078
+A-21301,Zephyr Health,APAC,Mid-market,Manufacturing,3541,162000,R-1079
+A-21302,Bramble Partners,APAC,Mid-market,Public sector,2624,185000,R-1079
+A-21303,Kestrel Logistics,APAC,Mid-market,Retail,1243,127000,R-1079
+A-21304,Zephyr Analytics,APAC,Mid-market,Public sector,1717,178000,R-1079
+A-21305,Elm Labs,APAC,Mid-market,Energy,4402,202000,R-1079
+A-21306,Pinecrest Media,APAC,Mid-market,Energy,4351,144000,R-1079
+A-21307,Oakridge Partners,APAC,Mid-market,Energy,3617,113000,R-1079
+A-21308,Dunlin Retail,APAC,Mid-market,Public sector,2570,156000,R-1079
+A-21309,Ironleaf Media,APAC,Mid-market,Energy,3227,169000,R-1079
+A-21310,Granite Freight,APAC,Mid-market,Logistics,2520,171000,R-1079
+A-21311,Kestrel Insurance,APAC,Mid-market,Healthcare,3259,200000,R-1079
+A-21312,Vantage Analytics,APAC,Mid-market,Technology,4774,125000,R-1079
+A-21313,Foxglove Analytics,APAC,Mid-market,Public sector,2400,134000,R-1079
+A-21314,Pinecrest Telecom,APAC,Mid-market,Logistics,2900,89000,R-1079
+A-21315,Elm Logistics,APAC,Mid-market,Healthcare,3395,224000,R-1079
+A-21316,Basalt Partners,APAC,Mid-market,Energy,815,144000,R-1079
+A-21317,Juniper Capital,APAC,Mid-market,Financial services,4012,183000,R-1080
+A-21318,Ironleaf Foods,APAC,Mid-market,Healthcare,1136,84000,R-1080
+A-21319,Alder Insurance,APAC,Mid-market,Financial services,2311,111000,R-1080
+A-21320,Juniper Health,APAC,Mid-market,Energy,4212,224000,R-1080
+A-21321,Tidewell Logistics,APAC,Mid-market,Financial services,958,97000,R-1080
+A-21322,Ironleaf Retail,APAC,Mid-market,Manufacturing,3956,233000,R-1080
+A-21323,Granite Media,APAC,Mid-market,Public sector,3410,170000,R-1080
+A-21324,Silverline Systems,APAC,Mid-market,Financial services,1300,113000,R-1080
+A-21325,Redfern Manufacturing,APAC,Mid-market,Energy,2571,141000,R-1080
+A-21326,Willow Foods,APAC,Mid-market,Public sector,4585,118000,R-1080
+A-21327,Basalt Foods,APAC,Mid-market,Technology,4501,191000,R-1080
+A-21328,Elm Capital,APAC,Mid-market,Financial services,2416,202000,R-1080
+A-21329,Pinecrest Analytics,APAC,Mid-market,Technology,731,295000,R-1080
+A-21330,Alder Systems,APAC,Mid-market,Technology,3504,107000,R-1080
+A-21331,Cedar Analytics,APAC,Mid-market,Healthcare,4239,155000,R-1080
+A-21332,Kestrel Logistics,APAC,Mid-market,Technology,3781,108000,R-1080
+A-21333,Cobalt Partners,APAC,Commercial,Technology,80,106000,R-1081
+A-21334,Vantage Telecom,APAC,Commercial,Public sector,447,93000,R-1081
+A-21335,Driftwood Retail,APAC,Commercial,Manufacturing,61,94000,R-1081
+A-21336,Foxglove Capital,APAC,Commercial,Manufacturing,360,72000,R-1081
+A-21337,Harbor Manufacturing,APAC,Commercial,Technology,111,84000,R-1081
+A-21338,Cobalt Media,APAC,Commercial,Retail,135,112000,R-1081
+A-21339,Cedar Insurance,APAC,Commercial,Technology,308,45000,R-1081
+A-21340,Foxglove Retail,APAC,Commercial,Manufacturing,281,93000,R-1081
+A-21341,Willow Energy,APAC,Commercial,Technology,183,98000,R-1081
+A-21342,Willow Partners,APAC,Commercial,Logistics,393,66000,R-1081
+A-21343,Bramble Capital,APAC,Commercial,Technology,243,62000,R-1081
+A-21344,Ironleaf Media,APAC,Commercial,Healthcare,224,88000,R-1081
+A-21345,Ironleaf Energy,APAC,Commercial,Logistics,358,54000,R-1081
+A-21346,Granite Retail,APAC,Commercial,Manufacturing,335,74000,R-1081
+A-21347,Tidewater Partners,APAC,Commercial,Technology,319,118000,R-1081
+A-21348,Alder Retail,APAC,Commercial,Healthcare,430,112000,R-1081
+A-21349,Harbor Telecom,APAC,Commercial,Public sector,275,92000,R-1081
+A-21350,Upland Systems,APAC,Commercial,Logistics,373,71000,R-1081
+A-21351,Ember Manufacturing,APAC,Commercial,Logistics,341,57000,R-1081
+A-21352,Quarry Logistics,APAC,Commercial,Retail,344,48000,R-1082
+A-21353,Cedar Health,APAC,Commercial,Technology,429,63000,R-1082
+A-21354,Willow Analytics,APAC,Commercial,Energy,453,75000,R-1082
+A-21355,Basalt Logistics,APAC,Commercial,Energy,308,60000,R-1082
+A-21356,Lumen Analytics,APAC,Commercial,Retail,363,74000,R-1082
+A-21357,Juniper Freight,APAC,Commercial,Manufacturing,402,95000,R-1082
+A-21358,Dunlin Foods,APAC,Commercial,Public sector,338,98000,R-1082
+A-21359,Silverline Labs,APAC,Commercial,Manufacturing,418,72000,R-1082
+A-21360,Redfern Capital,APAC,Commercial,Technology,134,122000,R-1082
+A-21361,Basalt Logistics,APAC,Commercial,Technology,372,144000,R-1082
+A-21362,Bramble Partners,APAC,Commercial,Financial services,469,60000,R-1082
+A-21363,Zephyr Manufacturing,APAC,Commercial,Logistics,319,52000,R-1082
+A-21364,Cobalt Energy,APAC,Commercial,Technology,443,86000,R-1082
+A-21365,Cobalt Labs,APAC,Commercial,Technology,266,118000,R-1082
+A-21366,Kestrel Partners,APAC,Commercial,Manufacturing,388,52000,R-1082
+A-21367,Ironleaf Capital,APAC,Commercial,Logistics,67,76000,R-1082
+A-21368,Ember Labs,APAC,Commercial,Financial services,121,87000,R-1082
+A-21369,Kestrel Telecom,APAC,Commercial,Energy,366,80000,R-1082
+A-21370,Cobalt Foods,APAC,Commercial,Manufacturing,285,60000,R-1082
+A-21371,Zephyr Manufacturing,APAC,Commercial,Public sector,281,86000,R-1082
+A-21372,Juniper Health,APAC,Commercial,Public sector,339,76000,R-1082
+A-21373,Northgate Capital,APAC,Commercial,Retail,433,60000,R-1082
+A-21374,Granite Manufacturing,APAC,Commercial,Energy,447,41000,R-1082
+A-21375,Juniper Energy,APAC,Commercial,Healthcare,243,97000,R-1083
+A-21376,Lumen Insurance,APAC,Commercial,Energy,458,109000,R-1083
+A-21377,Upland Labs,APAC,Commercial,Energy,437,73000,R-1083
+A-21378,Northgate Systems,APAC,Commercial,Public sector,477,65000,R-1083
+A-21379,Pinecrest Energy,APAC,Commercial,Healthcare,128,60000,R-1083
+A-21380,Silverline Freight,APAC,Commercial,Retail,458,64000,R-1083
+A-21381,Zephyr Freight,APAC,Commercial,Public sector,197,102000,R-1083
+A-21382,Granite Insurance,APAC,Commercial,Public sector,362,50000,R-1083
+A-21383,Oakridge Foods,APAC,Commercial,Public sector,186,112000,R-1083
+A-21384,Juniper Retail,APAC,Commercial,Technology,272,71000,R-1083
+A-21385,Tidewater Foods,APAC,Commercial,Manufacturing,468,76000,R-1083
+A-21386,Oakridge Telecom,APAC,Commercial,Energy,270,85000,R-1083
+A-21387,Upland Retail,APAC,Commercial,Public sector,150,78000,R-1083
+A-21388,Ember Insurance,APAC,Commercial,Financial services,218,82000,R-1083
+A-21389,Foxglove Telecom,APAC,Commercial,Retail,406,99000,R-1083
+A-21390,Juniper Manufacturing,APAC,Commercial,Retail,303,61000,R-1083
+A-21391,Yarrow Manufacturing,APAC,Commercial,Financial services,247,57000,R-1083
+A-21392,Oakridge Capital,APAC,Commercial,Public sector,307,93000,R-1083
+A-21393,Driftwood Manufacturing,APAC,Commercial,Healthcare,366,93000,R-1083
+A-21394,Silverline Telecom,APAC,Commercial,Manufacturing,342,44000,R-1083
+A-21395,Willow Capital,APAC,Commercial,Energy,432,75000,R-1083
+A-21396,Ember Freight,APAC,Commercial,Technology,138,72000,R-1083
+A-21397,Ember Freight,APAC,Commercial,Manufacturing,498,89000,R-1083
+A-21398,Lumen Capital,APAC,Commercial,Technology,305,66000,R-1084
+A-21399,Willow Retail,APAC,Commercial,Retail,155,52000,R-1084
+A-21400,Redfern Freight,APAC,Commercial,Healthcare,261,62000,R-1084
+A-21401,Driftwood Manufacturing,APAC,Commercial,Energy,201,167000,R-1084
+A-21402,Elm Retail,APAC,Commercial,Financial services,347,117000,R-1084
+A-21403,Vantage Freight,APAC,Commercial,Manufacturing,487,171000,R-1084
+A-21404,Quarry Telecom,APAC,Commercial,Public sector,157,39000,R-1084
+A-21405,Oakridge Freight,APAC,Commercial,Energy,344,118000,R-1084
+A-21406,Ironleaf Foods,APAC,Commercial,Manufacturing,163,78000,R-1084
+A-21407,Driftwood Freight,APAC,Commercial,Retail,83,69000,R-1084
+A-21408,Yarrow Systems,APAC,Commercial,Logistics,128,99000,R-1084
+A-21409,Foxglove Health,APAC,Commercial,Logistics,470,84000,R-1084
+A-21410,Ember Labs,APAC,Commercial,Public sector,281,62000,R-1084
+A-21411,Lumen Health,APAC,Commercial,Financial services,434,110000,R-1084
+A-21412,Pinecrest Capital,APAC,Commercial,Financial services,237,96000,R-1084
+A-21413,Zephyr Freight,APAC,Commercial,Logistics,466,49000,R-1084
+A-21414,Redfern Logistics,APAC,Commercial,Retail,452,68000,R-1084
+A-21415,Tidewell Logistics,APAC,Commercial,Technology,89,122000,R-1084
+A-21416,Driftwood Retail,APAC,Commercial,Healthcare,62,124000,R-1084
+A-21417,Cedar Health,APAC,Commercial,Public sector,157,77000,R-1084
+A-21418,Yarrow Telecom,APAC,Commercial,Logistics,303,62000,R-1084
+A-21419,Foxglove Manufacturing,APAC,Commercial,Energy,250,76000,R-1085
+A-21420,Harbor Manufacturing,APAC,Commercial,Logistics,232,79000,R-1085
+A-21421,Quarry Retail,APAC,Commercial,Technology,294,71000,R-1085
+A-21422,Tidewater Telecom,APAC,Commercial,Logistics,420,76000,R-1085
+A-21423,Bramble Insurance,APAC,Commercial,Financial services,50,75000,R-1085
+A-21424,Ember Retail,APAC,Commercial,Manufacturing,156,120000,R-1085
+A-21425,Dunlin Logistics,APAC,Commercial,Public sector,400,120000,R-1085
+A-21426,Silverline Capital,APAC,Commercial,Retail,368,54000,R-1085
+A-21427,Ironleaf Logistics,APAC,Commercial,Healthcare,113,95000,R-1085
+A-21428,Ironleaf Telecom,APAC,Commercial,Energy,362,64000,R-1085
+A-21429,Ironleaf Insurance,APAC,Commercial,Technology,480,55000,R-1085
+A-21430,Redfern Partners,APAC,Commercial,Manufacturing,424,114000,R-1085
+A-21431,Dunlin Capital,APAC,Commercial,Public sector,226,76000,R-1085
+A-21432,Dunlin Freight,APAC,Commercial,Financial services,451,54000,R-1085
+A-21433,Pinecrest Media,APAC,Commercial,Healthcare,337,80000,R-1085
+A-21434,Zephyr Systems,APAC,Commercial,Financial services,477,84000,R-1085
+A-21435,Pinecrest Insurance,APAC,Commercial,Retail,163,44000,R-1085
+A-21436,Silverline Retail,APAC,Commercial,Retail,478,75000,R-1085
+A-21437,Cobalt Freight,APAC,Commercial,Retail,346,56000,R-1085
+A-21438,Northgate Capital,APAC,Commercial,Financial services,223,68000,R-1085
+A-21439,Basalt Freight,APAC,Commercial,Manufacturing,349,80000,R-1085

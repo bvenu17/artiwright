@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package artiwright.v1;
+
+import "artiwright/v1/presentation.proto";
+import "artiwright/v1/spreadsheet.proto";
+
+option csharp_namespace = "Artiwright.Model.V1";
+
+// Envelope for every document passed between the SDK, the engine and sessions.
+message Document {
+  string id = 1;
+  uint32 schema_version = 2;
+  oneof body {
+    Presentation presentation = 10;
+    Workbook workbook = 11;
+  }
+}
