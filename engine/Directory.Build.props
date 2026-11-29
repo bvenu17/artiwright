@@ -6,7 +6,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <!-- Nullable warnings fail the build (engine and tests alike). -->
     <WarningsAsErrors>nullable</WarningsAsErrors>
-    <Version>0.13.17</Version>
+    <Version>0.13.18</Version>
     <Authors>Venugopal Balaji</Authors>
     <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
     <!-- Built files name sources as /_/…, never by the folder they were built in. -->

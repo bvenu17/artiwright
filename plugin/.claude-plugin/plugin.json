@@ -2,7 +2,7 @@
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "artiwright",
   "displayName": "Artiwright",
-  "version": "0.13.17",
+  "version": "0.13.18",
   "description": "Create PowerPoint decks and Excel workbooks with live charts, tables and formulas.",
   "author": {
     "name": "Venugopal Balaji",
@@ -28,7 +28,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "artiwright@0.13.17",
+        "artiwright@0.13.18",
         "mcp"
       ]
     }

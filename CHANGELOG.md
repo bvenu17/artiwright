@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.13.18 (2026-11-29): published from CI
+
+- **npm releases come from the release workflow**, through npm's trusted publishing, so each version
+  carries a provenance attestation that ties it to this repository, the commit and the workflow run
+  that built it. 0.13.17 was published by hand and has none. No code changes.
+
 ## v0.13.17 (2026-11-25): security fixes and packaging
 
 - **No native addon loads in the sandbox after start-up.** The renderer's addon loads before any
