@@ -16,6 +16,11 @@
   Finalize checks the file in the sandbox and the server only copies it into your folder. Results
   are the same as before; a session's first such call starts its sandbox process (about a second),
   as its first run did. Custom executors can do the same with `Executor.task` and `runTask`.
+- **Finalize saves on Node 24.22 and later.** From 24.22, Node's permission model refuses
+  `fsync` in the sandbox, and finalize stopped with "Publishing failed (ERR_ACCESS_DENIED)". The
+  flush is now best-effort there; the file is still checked against its hash before it's saved.
+- **Docker images** on GitHub's registry: `ghcr.io/bvenu17/artiwright-mcp` (Node.js 26) and
+  `ghcr.io/bvenu17/artiwright-python` (Python 3.12), tagged with the version and `latest`.
 - **A session's status is read again after another process writes it.** The server and the
   sandbox each kept their own copy of `session.json`, so one could drop what the other recorded
   (a finalized file, the theme) when it next wrote.
