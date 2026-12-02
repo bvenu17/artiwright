@@ -80,7 +80,8 @@ so it runs without network.
 
 1. Set the version in `packages/artiwright/package.json`, `python/pyproject.toml`,
    `python/src/artiwright/__init__.py`, `engine/Directory.Build.props` and
-   `engine/src/Artiwright.Engine/EngineInfo.cs`.
+   `engine/src/Artiwright.Engine/EngineInfo.cs`, and both versions in `server.json` (the MCP
+   Registry entry). Then `pnpm plugin`.
    Building the Python package then updates the version in `python/uv.lock`; commit it with the rest.
 2. Add the entry at the top of `CHANGELOG.md`: what changed, for the people who use it.
 3. `node scripts/check-versions.mjs` (CI runs it too), then `pnpm verify`.
@@ -89,7 +90,8 @@ so it runs without network.
 5. Publish: start the `release` workflow (Actions → release → Run workflow) with the tag. It builds
    and tests both packages from the tag, then waits for approval in the `release` environment and
    publishes to npm and PyPI with trusted publishing, so each package carries provenance from this
-   repository. No registry tokens are stored anywhere.
+   repository. After npm, it publishes `server.json` to the MCP Registry, signed in as this
+   workflow. No registry tokens are stored anywhere.
 
 ## Office checks (optional, macOS)
 

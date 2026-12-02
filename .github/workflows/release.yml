@@ -9,7 +9,8 @@ name: release
 # - It only runs when started by hand (Actions → release → Run workflow) with an existing tag.
 # - The publish jobs wait in the "release" environment, which needs a reviewer's approval
 #   (Settings → Environments → release → Required reviewers).
-# - npm and PyPI accept it only from this repository, set up as their trusted publisher.
+# - npm and PyPI accept it only from this repository, set up as their trusted publisher, and the
+#   MCP Registry accepts names under io.github.bvenu17/ only from bvenu17's repositories.
 on:
   workflow_dispatch:
     inputs:
@@ -104,6 +105,45 @@ jobs:
       - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
         with:
           skip-existing: true # a rerun only publishes what is missing
+
+  # Lists the release in the official MCP Registry (registry.modelcontextprotocol.io). It runs after
+  # npm because the registry checks that the npm version in server.json exists and names
+  # io.github.bvenu17/artiwright in mcpName. It signs in with this workflow's GitHub identity (OIDC),
+  # which may publish under io.github.<repository owner>/ only; no token is stored. A rerun of a
+  # version already listed fails at the publish step and changes nothing: a listed version is final.
+  mcp-registry:
+    needs: npm
+    runs-on: ubuntu-latest
+    environment: release
+    permissions:
+      id-token: write # sign in to the MCP Registry
+    env:
+      # Pinned and signature-checked; update it on purpose, never to "latest".
+      MCP_PUBLISHER_VERSION: v1.8.21
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: refs/tags/${{ inputs.tag }}
+          persist-credentials: false
+      - uses: sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532 # v4.1.3
+      - name: Download and verify mcp-publisher
+        run: |
+          set -euo pipefail
+          archive="mcp-publisher_linux_amd64.tar.gz"
+          base="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
+          curl --fail --location --silent --show-error --output "$archive" "$base/$archive"
+          curl --fail --location --silent --show-error --output "$archive.sigstore.json" "$base/$archive.sigstore.json"
+          cosign verify-blob \
+            --bundle "$archive.sigstore.json" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+            "$archive"
+          tar xzf "$archive" mcp-publisher
+      - name: Publish server.json
+        run: |
+          ./mcp-publisher validate
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish
 
   # The images are built from the release's own tarball and wheel, smoke-tested locked down, then
   # pushed with the version tag and latest. A rerun pushes the same tags again.

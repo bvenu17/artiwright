@@ -16,6 +16,9 @@ const found = {
     read("engine/src/Artiwright.Engine/EngineInfo.cs"),
   )?.[1],
   "CHANGELOG.md": /^## v(\S+)/m.exec(read("CHANGELOG.md"))?.[1],
+  // The MCP Registry entry: its own version and the npm version it points at.
+  "server.json": JSON.parse(read("server.json")).version,
+  "server.json (npm package)": JSON.parse(read("server.json")).packages[0].version,
 };
 const versions = new Set(Object.values(found));
 if (versions.size !== 1) {

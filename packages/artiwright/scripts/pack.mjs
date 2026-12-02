@@ -125,6 +125,9 @@ writeFileSync(
     {
       name: "artiwright",
       version,
+      // The MCP Registry lists the server under this name and checks it here to confirm that whoever
+      // publishes server.json also owns this package.
+      mcpName: self.mcpName,
       description: self.description,
       license: "Apache-2.0 AND OFL-1.1",
       author: self.author,

@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.13.20 (2026-12-02): listed in the MCP Registry
+
+- **Artiwright's MCP server is listed in the official MCP Registry** as `io.github.bvenu17/artiwright`,
+  so MCP clients and directories that read the registry can find and install it. The npm package
+  names it in `mcpName`, and the release workflow publishes `server.json` to the registry after npm,
+  signing in with the workflow's own GitHub identity. No code changes.
+
 ## v0.13.19 (2026-11-29): Python 3.11 or newer
 
 - **The Python package needs Python 3.11 or newer.** Python 3.10 reached its end of life in
