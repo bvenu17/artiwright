@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bvenu17/artiwright",
+  "title": "Artiwright",
+  "description": "Create PowerPoint decks and Excel workbooks with live charts, tables and formulas.",
+  "websiteUrl": "https://artiwright.com",
+  "icons": [
+    {
+      "src": "https://artiwright.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    },
+    {
+      "src": "https://artiwright.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/bvenu17/artiwright",
+    "source": "github"
+  },
+  "version": "0.13.20",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "artiwright",
+      "version": "0.13.20",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}
