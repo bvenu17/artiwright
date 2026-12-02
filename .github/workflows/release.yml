@@ -139,6 +139,21 @@ jobs:
             --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
             "$archive"
           tar xzf "$archive" mcp-publisher
+      # npm takes a few minutes to serve a version it has just accepted, and until it does the
+      # registry rejects server.json. Wait up to 15 minutes for it.
+      - name: Wait for npm to serve the version
+        run: |
+          set -euo pipefail
+          version=$(jq -r '.packages[0].version' server.json)
+          for _ in $(seq 1 60); do
+            if curl --fail --silent --output /dev/null "https://registry.npmjs.org/artiwright/$version"; then
+              echo "npm serves artiwright@$version."
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "::error::npm still does not serve artiwright@$version after 15 minutes."
+          exit 1
       - name: Publish server.json
         run: |
           ./mcp-publisher validate
