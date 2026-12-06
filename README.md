@@ -29,6 +29,8 @@
   <a href="CHANGELOG.md">Changelog</a>
 </p>
 
+https://github.com/user-attachments/assets/73bb990d-cf3b-4d78-b6a1-d77adbf95746
+
 <p align="center">
   <img src="docs/images/powerpoint-slide.png" width="49%" alt="A slide made with Artiwright, shown in PowerPoint: a native column chart of new ARR by segment with key takeaways">
   <img src="docs/images/excel-workbook.png" width="49%" alt="A workbook made with Artiwright, shown in Excel: a twelve-month forecast with live formulas, a table and a native line chart">
