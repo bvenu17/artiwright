@@ -2,7 +2,8 @@
   <a href="https://artiwright.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bvenu17/artiwright/main/docs/images/artiwright-logo-animated-dark.svg">
-      <img src="https://raw.githubusercontent.com/bvenu17/artiwright/main/docs/images/artiwright-logo-animated.svg" width="420" alt="Artiwright">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bvenu17/artiwright/main/docs/images/artiwright-logo-animated.svg">
+      <img src="https://raw.githubusercontent.com/bvenu17/artiwright/main/docs/images/artiwright-logo-animated.gif" width="420" alt="Artiwright">
     </picture>
   </a>
 </p>
