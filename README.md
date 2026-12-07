@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://artiwright.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/images/artiwright-logo-animated-dark.svg">
-      <img src="docs/images/artiwright-logo-animated.svg" width="420" alt="Artiwright">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bvenu17/artiwright/main/docs/images/artiwright-logo-animated-dark.svg">
+      <img src="https://raw.githubusercontent.com/bvenu17/artiwright/main/docs/images/artiwright-logo-animated.svg" width="420" alt="Artiwright">
     </picture>
   </a>
 </p>
@@ -29,11 +29,14 @@
   <a href="CHANGELOG.md">Changelog</a>
 </p>
 
-https://github.com/user-attachments/assets/73bb990d-cf3b-4d78-b6a1-d77adbf95746
+<p align="center">
+  <a href="https://artiwright.com/video/launch.mp4"><img src="https://raw.githubusercontent.com/bvenu17/artiwright/main/docs/images/overview.gif" width="100%" alt="A clip from Artiwright's overview film: a deck with a native, editable chart, then the workbook behind it with live formulas"></a>
+</p>
+<p align="center"><a href="https://artiwright.com/video/launch.mp4">▶ Watch the 30-second film</a></p>
 
 <p align="center">
-  <img src="docs/images/powerpoint-slide.png" width="49%" alt="A slide made with Artiwright, shown in PowerPoint: a native column chart of new ARR by segment with key takeaways">
-  <img src="docs/images/excel-workbook.png" width="49%" alt="A workbook made with Artiwright, shown in Excel: a twelve-month forecast with live formulas, a table and a native line chart">
+  <img src="https://raw.githubusercontent.com/bvenu17/artiwright/main/docs/images/powerpoint-slide.png" width="49%" alt="A slide made with Artiwright, shown in PowerPoint: a native column chart of new ARR by segment with key takeaways">
+  <img src="https://raw.githubusercontent.com/bvenu17/artiwright/main/docs/images/excel-workbook.png" width="49%" alt="A workbook made with Artiwright, shown in Excel: a twelve-month forecast with live formulas, a table and a native line chart">
 </p>
 <p align="center"><em>Made by Artiwright, as PowerPoint and Excel show them. The charts, the table and the formulas are native and editable.</em></p>
 
