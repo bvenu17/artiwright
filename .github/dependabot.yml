@@ -30,6 +30,10 @@ updates:
     schedule: { interval: weekly }
     groups:
       example-npm: { patterns: ["*"], update-types: [minor, patch] }
+    ignore:
+      # TypeScript 7 drops options the example's tsconfig uses (baseUrl); move to it on purpose.
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: pip
     directory: /examples/business-review-app
     schedule: { interval: weekly }
