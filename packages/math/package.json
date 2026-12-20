@@ -23,6 +23,6 @@
   "dependencies": {
     "@artiwright/presentation": "workspace:*",
     "@artiwright/tokens": "workspace:*",
-    "temml": "0.14.0"
+    "temml": "0.14.1"
   }
 }
