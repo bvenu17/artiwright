@@ -20,13 +20,13 @@
     "url": "https://github.com/bvenu17/artiwright",
     "source": "github"
   },
-  "version": "0.13.20",
+  "version": "0.13.21",
   "packages": [
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "artiwright",
-      "version": "0.13.20",
+      "version": "0.13.21",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
