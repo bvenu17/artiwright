@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.13.21 (2026-12-20): a bare `npx artiwright` starts the MCP server
+
+- **A bare `npx artiwright` starts the MCP server** when an app or directory runs it with piped
+  stdio, as MCP directories do when they test a server. Before, it printed the usage text and exited
+  with code 1, so testers saw a failed handshake and no tools. Typed in a terminal, it still prints
+  the usage text. The CLI tests and the packed-tarball smoke test now check a bare start.
+
 ## v0.13.20 (2026-12-02): listed in the MCP Registry
 
 - **Artiwright's MCP server is listed in the official MCP Registry** as `io.github.bvenu17/artiwright`,
