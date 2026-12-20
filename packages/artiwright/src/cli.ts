@@ -50,6 +50,13 @@ export default async ({ Presentation }) => { const deck = await Presentation.ope
 
 async function main(argv: string[]): Promise<number> {
   const [command, ...rest] = argv;
+  if (!command && !process.stdin.isTTY) {
+    // Started with no command and piped stdio, as MCP directories and some apps start
+    // `npx artiwright`: serve MCP instead of printing usage and failing the handshake.
+    console.error('No command given, so starting the MCP server on stdio (same as "artiwright mcp").');
+    hookImports();
+    return mcp([]);
+  }
   if (!command || command === "--help" || command === "-h") {
     console.log(USAGE);
     return command ? 0 : 1;

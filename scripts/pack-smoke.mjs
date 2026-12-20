@@ -51,4 +51,18 @@ console.log("ok");
 `,
 );
 console.log(`artiwright mcp: ${sh("node", ["mcp-check.mjs"]).trim()}`);
+// A bare start, as MCP directories run `npx artiwright`: it must answer the handshake and list tools.
+writeFileSync(
+  join(dir, "mcp-bare-check.mjs"),
+  `import { Client } from "@modelcontextprotocol/sdk/client/index.js";
+import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js";
+const client = new Client({ name: "smoke", version: "1" });
+await client.connect(new StdioClientTransport({ command: "npx", args: ["--no-install", "artiwright"], env: { ...process.env, XDG_DATA_HOME: "data" } }));
+const tools = (await client.listTools()).tools.map((t) => t.name);
+if (!tools.includes("artiwright_run")) throw new Error("Bare start listed no artiwright_run: " + tools.join(", "));
+await client.close();
+console.log("ok (" + tools.length + " tools)");
+`,
+);
+console.log(`artiwright (no command): ${sh("node", ["mcp-bare-check.mjs"]).trim()}`);
 console.log(`Smoke test passed in ${dir}`);

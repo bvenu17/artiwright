@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.13.21 (2026-12-20): a bare `npx artiwright` starts the MCP server, dependency updates
+
+- **A bare `npx artiwright` starts the MCP server** when an app or directory runs it with piped
+  stdio, as MCP directories do when they test a server. Before, it printed the usage text and exited
+  with code 1, so testers saw a failed handshake and no tools. Typed in a terminal, it still prints
+  the usage text. The CLI tests and the packed-tarball smoke test now check a bare start.
+- **Updated dependencies in the published packages.** The engine uses Google.Protobuf 3.37.0, the
+  math package Temml 0.14.1 and the renderer skia-canvas 4.0.2. Nothing else changes for people who
+  use Artiwright.
+- **Security fixes in the repository's own tooling.** unzipper 0.12.5 and glob 14 replace versions
+  with known advisories (GHSA-2756-j7rr-9464 and GHSA-c6wh-w8c3-cv3g). They came in through ExcelJS
+  in the evals, which neither package includes.
+
 ## v0.13.20 (2026-12-02): listed in the MCP Registry
 
 - **Artiwright's MCP server is listed in the official MCP Registry** as `io.github.bvenu17/artiwright`,

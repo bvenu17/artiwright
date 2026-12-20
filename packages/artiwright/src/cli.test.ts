@@ -88,7 +88,7 @@ describe.runIf(ready)("artiwright CLI", () => {
     expect(unknown.code).toBe(2);
     expect(unknown.err).toMatch(/nothing called "zzqx"/);
     expect(cliRun(dir, "finalize", "missing.json", "--output", "x.pptx").code).toBe(2);
-    expect(cliRun(dir).out).toMatch(/Usage: artiwright/);
+    expect(cliRun(dir, "--help").out).toMatch(/Usage: artiwright/);
   });
 
   it("keeps the terminal note out of an MCP client's way", { timeout: 60_000 }, () => {
@@ -98,6 +98,36 @@ describe.runIf(ready)("artiwright CLI", () => {
     expect(r.status).toBe(0);
     expect(r.stderr).not.toContain("Artiwright's MCP server");
   });
+
+  it(
+    "serves MCP when started with no command, as MCP directories start it",
+    { timeout: 120_000 },
+    async () => {
+      // A bare `npx artiwright` with piped stdio must answer the handshake, not print usage and exit.
+      const dir = realpathSync(mkdtempSync(join(tmpdir(), "aw-cli-bare-")));
+      const client = new Client({ name: "cli-test", version: "1" });
+      await client.connect(
+        new StdioClientTransport({
+          command: process.execPath,
+          args: [cli],
+          cwd: dir,
+          env: {
+            ...(process.env as Record<string, string>),
+            HOME: dir,
+            USERPROFILE: dir,
+            XDG_DATA_HOME: join(dir, "share"),
+            LOCALAPPDATA: join(dir, "local"),
+          },
+        }),
+      );
+      try {
+        const tools = (await client.listTools()).tools.map((t) => t.name);
+        expect(tools).toContain("artiwright_run");
+      } finally {
+        await client.close();
+      }
+    },
+  );
 
   it("serves MCP over stdio", { timeout: 120_000 }, async () => {
     const dir = realpathSync(mkdtempSync(join(tmpdir(), "aw-cli-mcp-")));
