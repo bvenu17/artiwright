@@ -49,7 +49,7 @@
     "artiwright": "./dist/cli.js"
   },
   "devDependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "esbuild": "0.28.2"
   }
 }
